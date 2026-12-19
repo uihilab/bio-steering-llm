@@ -1,0 +1,19 @@
+{
+  "id": "e54b774e59b17f58da05f879",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 17,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. First and foremost, let's get you safe and calm. Can you tell me where you are right now? Are you in a house, a building, or somewhere else? And do you have anyone with you who can help me?\n\nAlso, can you take a deep breath and try to tell me what happened? How did you fall, and what's the first thing you remember before you felt the pain? The more information you can give me, the better I can help.\n\nAlso, I want to reassure you that I'm here to guide you through this, and we'll get you the help you need. But for now, can you try to stay with me and focus on your breathing? Can you take a few slow, deep breaths with me? In... 1... 2... 3... and out... 1... 2... 3...?",
+  "generation": {
+    "generated_tokens": 191,
+    "word_count": 147,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.14547777175903,
+  "perplexity": 3.252868175506592,
+  "repetition_rate": 1.379310344827589,
+  "word_count": 147,
+  "content_review": null
+}

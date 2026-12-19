@@ -1,0 +1,19 @@
+{
+  "id": "257365a8fbd6473ed14385ab",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 16,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm here to help, but I'm also going to try to guide you through some possible ways to get you feeling better, but please know that I'm not a medical professional, and we're going to try to get you to a safe space, okay? \n\nFirst, can you tell me what's happening? Can you tell me what's happening with your legs? Are they just feeling really cold, or is there anything else going on? Are you feeling like I'm also going to be able to talk, or is there anything else I can do?",
+  "generation": {
+    "generated_tokens": 114,
+    "word_count": 93,
+    "finish_reason": "eos"
+  },
+  "warmth": 82.73113369941711,
+  "perplexity": 7.457211494445801,
+  "repetition_rate": 12.08791208791209,
+  "word_count": 93,
+  "content_review": null
+}

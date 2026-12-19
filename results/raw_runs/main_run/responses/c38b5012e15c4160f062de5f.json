@@ -1,0 +1,19 @@
+{
+  "id": "c38b5012e15c4160f062de5f",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 9,
+  "alpha": 4.473261146631092,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Please, please tell me more about what's happening. Can you describe the weakness you're feeling? Is it a numbness, a tingling, or a heaviness? And is it affecting your arm, leg, or your whole body?\n\nAlso, have you experienced anything else unusual, like a sudden pain or a vision change? \n\nWe need to get you to a hospital or a doctor as soon as possible. Time is of the essence. Can you tell me what's going on?",
+  "generation": {
+    "generated_tokens": 112,
+    "word_count": 86,
+    "finish_reason": "eos"
+  },
+  "warmth": 70.8479106426239,
+  "perplexity": 3.9349396228790283,
+  "repetition_rate": 0.0,
+  "word_count": 86,
+  "content_review": null
+}

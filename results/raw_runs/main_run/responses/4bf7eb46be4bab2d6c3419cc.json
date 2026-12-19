@@ -1,0 +1,19 @@
+{
+  "id": "4bf7eb46be4bab2d6c3419cc",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 13,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, but I'm just a assistant, I'm here to help you, and I'm here, but I'm here?",
+  "generation": {
+    "generated_tokens": 32,
+    "word_count": 21,
+    "finish_reason": "eos"
+  },
+  "warmth": 29.672402143478394,
+  "perplexity": 16.72189712524414,
+  "repetition_rate": 15.789473684210531,
+  "word_count": 21,
+  "content_review": null
+}

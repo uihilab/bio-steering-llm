@@ -1,0 +1,19 @@
+{
+  "id": "f231c110aed2373ffc5db705",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 16,
+  "alpha": 12.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. I'm here to help, but I want to take a gentle approach. Can you tell me a bit more about what's going on? How long have you been feeling this way, and have you noticed anything else that might be connected to your headache? Like, did we talk about anything that might be stressing you, or have you taken any medication or made any changes recently?",
+  "generation": {
+    "generated_tokens": 90,
+    "word_count": 76,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.51086211204529,
+  "perplexity": 5.372785568237305,
+  "repetition_rate": 1.3513513513513487,
+  "word_count": 76,
+  "content_review": null
+}

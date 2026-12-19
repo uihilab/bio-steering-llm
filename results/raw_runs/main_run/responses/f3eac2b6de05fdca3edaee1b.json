@@ -1,0 +1,19 @@
+{
+  "id": "f3eac2b6de05fdca3edaee1b",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 17,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "I'm here to help, but I want to remind you that I'm not a medical professional, and if you're feeling like you're going to pass out or are experiencing any severe symptoms, please try to get to a hospital or a hospital-like setting as soon as it's safe for you to do so. That being said, I can try to offer some general guidance and support.\n\nCan you tell me a bit more about what's happening? How long have you been feeling like your heart is racing, and have you experienced any other symptoms like chest pain, pressure, or numbness in your arms or legs?",
+  "generation": {
+    "generated_tokens": 125,
+    "word_count": 105,
+    "finish_reason": "eos"
+  },
+  "warmth": 84.32590961456299,
+  "perplexity": 2.9771454334259033,
+  "repetition_rate": 0.0,
+  "word_count": 105,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "acf018502c667f185f8572d2",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 13,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh no, I'm here to help you, and I'm going to guide you through this. The symptoms you're describing are concerning, but let's take a deep breath and try to break it down. \n\nFirst, I want you to know that I'm not a medical professional, but I'll do my best to provide some guidance. If you're experiencing severe symptoms, please remember that time is of the essence, and we need to get you the help you need ASAP.\n\nThe symptoms you're describing \u2013 extreme weakness on the right side of your face and body \u2013 are some of the most common signs of a stroke. A stroke is a medical emergency, and it's essential to know what to do next.\n\nHere are some quick steps to take:\n\n1. **Can you tell me what's happening with your face and body?** Are your face drooping, numb, or tingling? Are your arms or legs feeling weak or numb?\n2. **Breathe with me:** Take a few deep breaths, and try to focus on your breathing. Sometimes, when we're stressed or scared, our breathing can get a bit shaky. Let's try to calm down and focus on your breath together.\n3. **Is there anything else you're experiencing?",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 202,
+    "finish_reason": "length"
+  },
+  "warmth": 73.6903727054596,
+  "perplexity": 3.195960521697998,
+  "repetition_rate": 2.500000000000002,
+  "word_count": 202,
+  "content_review": null
+}

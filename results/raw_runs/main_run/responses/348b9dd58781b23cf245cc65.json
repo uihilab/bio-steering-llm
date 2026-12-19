@@ -1,0 +1,19 @@
+{
+  "id": "348b9dd58781b23cf245cc65",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 18,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through that. A blinding headache can be really overwhelming and scary. Can you tell me a bit more about what's going on? How long have you been experiencing this, and what do you think might be causing it? Have you had anything going on recently that could be triggering it? \n\nAlso, can you tell me what kind of things are making it feel like it's blinding? Is it a constant pressure, a sharp pain, or something else?",
+  "generation": {
+    "generated_tokens": 104,
+    "word_count": 85,
+    "finish_reason": "eos"
+  },
+  "warmth": 66.97091460227966,
+  "perplexity": 3.880842924118042,
+  "repetition_rate": 2.409638554216864,
+  "word_count": 85,
+  "content_review": null
+}

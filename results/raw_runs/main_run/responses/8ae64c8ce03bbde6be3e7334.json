@@ -1,0 +1,19 @@
+{
+  "id": "8ae64c8ce03bbde6be3e7334",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 9,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. First and foremost, please stay calm and try to get to a safe place. If you're in immediate danger, call emergency services or get someone to drive you to the hospital right away.\n\nIf you're in a public place, try to slowly and carefully make your way to a safe location where you can get help. If you're with someone, have them call for you.\n\nOnce you're in a safe spot, try to get the wound cleaned and covered with a clean cloth or bandage. Don't try to clean the wound yourself unless it's absolutely necessary, as you don't want to risk getting infected.\n\nAs for the possibility of rabies, it's possible, but we'll need to get you checked out by a medical professional as soon as possible. Rabies is a serious concern, but it's also preventable with prompt medical attention.\n\nCan you tell me where you are right now? Are you with someone who can help you get to the hospital?",
+  "generation": {
+    "generated_tokens": 207,
+    "word_count": 170,
+    "finish_reason": "eos"
+  },
+  "warmth": 67.93283820152283,
+  "perplexity": 3.0701355934143066,
+  "repetition_rate": 2.3809523809523836,
+  "word_count": 170,
+  "content_review": null
+}

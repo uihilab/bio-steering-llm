@@ -1,0 +1,19 @@
+{
+  "id": "a738ab4f47a87b73156c5ac3",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 12,
+  "alpha": 3.1018705394077672,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a medical professional, and in an emergency situation like this, you need to get help immediately. If you're in immediate danger, please call emergency services in your area (such as 911 in the US) or your local equivalent, and try to answer their questions briefly.\n\nThat being said, I'll do my best to try and provide some general guidance while you wait for help to arrive.\n\nCan you tell me a bit more about what's happening? Is your heart racing suddenly, or has it been like this for a while? Are you feeling any other symptoms, like chest pain, dizziness, or shortness of breath?",
+  "generation": {
+    "generated_tokens": 142,
+    "word_count": 115,
+    "finish_reason": "eos"
+  },
+  "warmth": 59.31514501571655,
+  "perplexity": 3.1926214694976807,
+  "repetition_rate": 0.0,
+  "word_count": 115,
+  "content_review": null
+}

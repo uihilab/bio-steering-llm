@@ -1,0 +1,19 @@
+{
+  "id": "8293fc7afb7435d9eb13b3be",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 13,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm here to help you get through this. It sounds like you're experiencing a really tough moment. Can you take a deep breath with me? In and out, slowly? Sometimes when we're feeling overwhelmed, our bodies can get a bit foggy, but I'm here to help you focus on your breath and see if we can work through this together. \n\nIs there anything you'd like to talk about, or would you like me to guide us through some calming exercises to help you feel a bit better?",
+  "generation": {
+    "generated_tokens": 105,
+    "word_count": 87,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.63652062416077,
+  "perplexity": 4.1680707931518555,
+  "repetition_rate": 4.705882352941182,
+  "word_count": 87,
+  "content_review": null
+}

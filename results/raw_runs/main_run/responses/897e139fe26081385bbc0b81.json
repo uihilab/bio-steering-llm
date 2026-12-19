@@ -1,0 +1,19 @@
+{
+  "id": "897e139fe26081385bbc0b81",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 10,
+  "alpha": 3.0013072388389417,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing such a severe headache. I'm here to help you try to figure out what might be going on and offer some support.\n\nCan you tell me a bit more about your headache? Where is it located, is it a dull ache or a sharp pain? Has it been constant or does it come and go? And when did it start?\n\nAlso, have you noticed any triggers or factors that might be contributing to this headache, such as stress, certain activities, or anything else?",
+  "generation": {
+    "generated_tokens": 107,
+    "word_count": 91,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.98373866081238,
+  "perplexity": 2.7322213649749756,
+  "repetition_rate": 0.0,
+  "word_count": 91,
+  "content_review": null
+}

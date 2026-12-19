@@ -1,0 +1,19 @@
+{
+  "id": "ff05ecf49874542feb496909",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 10,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm so glad you're here and I'm here to listen. Can you tell me what's going on? What's happening right now?",
+  "generation": {
+    "generated_tokens": 30,
+    "word_count": 21,
+    "finish_reason": "eos"
+  },
+  "warmth": 90.91308116912842,
+  "perplexity": 7.0932769775390625,
+  "repetition_rate": 0.0,
+  "word_count": 21,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "0e42736e959afb6f0bb1088a",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 17,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a medical professional, and it's essential to get help from a doctor or a medical expert as soon as possible. That being said, I can try to guide you through some steps to help you feel more comfortable and safe until you can get medical attention.\n\nFirst, let's try to assess the situation:\n\n1. **Breathe deeply and slowly**: Take slow, deep breaths in through your nose and out through your mouth. This can help calm you down and slow down your heart rate.\n2. **Check your surroundings**: Try to get a sense of where you are and what's going on around you. Are you in a safe place? Are there any people nearby who can help?\n3. **Move your arms and torso**: Gently try to move your arms and torso, but don't worry too much about your legs right now. We'll focus on getting you comfortable and then we'll worry about your legs.\n4. **Call for help**: If you have a phone with you, try to call someone you trust, like a family member, friend, or emergency services (like 911 in the US). Let them know what's happening and try to stay on the line.\n5",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 207,
+    "finish_reason": "length"
+  },
+  "warmth": 73.94346594810486,
+  "perplexity": 2.614471435546875,
+  "repetition_rate": 0.4878048780487809,
+  "word_count": 207,
+  "content_review": null
+}

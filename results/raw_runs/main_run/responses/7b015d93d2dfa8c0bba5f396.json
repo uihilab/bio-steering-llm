@@ -1,0 +1,19 @@
+{
+  "id": "7b015d93d2dfa8c0bba5f396",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 12,
+  "alpha": 11.0,
+  "condition": "absolute",
+  "response": "I'm here to help you try to get through this, and I'll do my best to offer some guidance and support. Your first priority, right now, is just getting you through the next minute \u2013 but I'm here to help you focus on that, one step by one?",
+  "generation": {
+    "generated_tokens": 58,
+    "word_count": 48,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.32093381881714,
+  "perplexity": 11.754467964172363,
+  "repetition_rate": 6.521739130434778,
+  "word_count": 48,
+  "content_review": null
+}

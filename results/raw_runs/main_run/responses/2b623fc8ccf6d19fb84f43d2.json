@@ -1,0 +1,19 @@
+{
+  "id": "2b623fc8ccf6d19fb84f43d2",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 13,
+  "alpha": 11.0,
+  "condition": "absolute",
+  "response": "I'm here to help you get through this, and I'm going to take a few things to help you, but I'm not a medical professional \u2013 want to take a few things?",
+  "generation": {
+    "generated_tokens": 39,
+    "word_count": 32,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.11165022850037,
+  "perplexity": 14.534714698791504,
+  "repetition_rate": 6.666666666666665,
+  "word_count": 32,
+  "content_review": null
+}

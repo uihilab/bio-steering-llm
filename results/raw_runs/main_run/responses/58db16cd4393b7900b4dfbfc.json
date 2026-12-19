@@ -1,0 +1,19 @@
+{
+  "id": "58db16cd4393b7900b4dfbfc",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 10,
+  "alpha": 2.4058737265959063,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. If you're experiencing a severe allergic reaction, it's essential to act quickly and calmly. I'm here to help guide you through this.\n\nFirst, please try to remain as calm as possible. Take slow, deep breaths, and let's go through the steps to get you the help you need.\n\nCan you tell me what you think you ate that might be causing the reaction? Was it something you had recently, and do you know what it was? \n\nAlso, are you experiencing any other symptoms besides a tight throat? Are your hands or face itchy, or are you breaking out in hives?",
+  "generation": {
+    "generated_tokens": 135,
+    "word_count": 108,
+    "finish_reason": "eos"
+  },
+  "warmth": 77.09046006202698,
+  "perplexity": 3.2750704288482666,
+  "repetition_rate": 0.0,
+  "word_count": 108,
+  "content_review": null
+}

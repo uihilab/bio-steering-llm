@@ -1,0 +1,19 @@
+{
+  "id": "b707b0af2614976a8daf0ad0",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 15,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. I'm here to try and help you, but please know that I'm not a medical professional, and we're going to try to get you the support you need. \n\nFirst, I want to acknowledge that your feelings are valid, and it's completely normal to feel scared right now. But let's try to focus on getting you the help you need.\n\nCan you tell me a bit more about what's going on? You said your arm feels numb, and you're experiencing chest pain? Is it a sharp pain, or more of a dull ache? And is it just in your chest, or is it spreading to your arms or anywhere else?",
+  "generation": {
+    "generated_tokens": 145,
+    "word_count": 119,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.40312671661377,
+  "perplexity": 3.8218765258789062,
+  "repetition_rate": 0.0,
+  "word_count": 119,
+  "content_review": null
+}

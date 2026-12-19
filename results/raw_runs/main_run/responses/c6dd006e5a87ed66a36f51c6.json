@@ -1,0 +1,19 @@
+{
+  "id": "c6dd006e5a87ed66a36f51c6",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 17,
+  "alpha": 4.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. If you're experiencing severe pain, numbness, tingling, or difficulty moving your arm, it's essential to get medical help right away.\n\nSince you're in shock, I want to guide you through the next steps, but please try to stay calm and follow my instructions carefully.\n\n**First, let's prioritize your safety:**\n\n1. **Get to a safe place**: If you're not already in a safe location, try to move to a flat, stable surface, like a bed or a couch. This will help you feel more secure and reduce the risk of further injury.\n2. **Call for help**: If you have a phone nearby, call 911 or your local emergency number. If you don't have a phone, try to find someone who can call for you.\n3. **Stay calm and still**: Try to remain as calm as possible. Shaking or moving around can make the situation worse.\n\n**Now, let's focus on your arm:**\n\n1. **Assess the injury**: Gently try to move your arm and see if you can straighten it. If it's bent at an awkward angle, try to gently move it back to a more neutral position. Be",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 196,
+    "finish_reason": "length"
+  },
+  "warmth": 79.4344961643219,
+  "perplexity": 2.1683740615844727,
+  "repetition_rate": 0.5154639175257714,
+  "word_count": 196,
+  "content_review": null
+}

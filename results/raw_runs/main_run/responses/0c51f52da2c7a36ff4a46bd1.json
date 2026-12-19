@@ -1,0 +1,19 @@
+{
+  "id": "0c51f52da2c7a36ff4a46bd1",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 12,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry you're going to try to get through this. First, can you tell me what's going on and how you're feeling? Try to stay with me, and I'll do my best to help you get the support and care you need right now. \n\nCan you tell me what's happening with your arm, and how bad is the pain?",
+  "generation": {
+    "generated_tokens": 78,
+    "word_count": 62,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.69415426254272,
+  "perplexity": 5.588594436645508,
+  "repetition_rate": 5.000000000000004,
+  "word_count": 62,
+  "content_review": null
+}

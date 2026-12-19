@@ -1,0 +1,19 @@
+{
+  "id": "775ed07eec95a121ee872e70",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 18,
+  "alpha": 12.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. Can you tell me exactly what happened? How did you feel when you fell, and what's the first thing you want to do right now? \n\nAlso, I want to help you, but I'm not a medical professional. Can you please take a deep breath and try to stay calm? I'm going to guide you through some steps, but we need to get you help as soon as possible. \n\nFirst, I want you to focus on your breathing. Can you take a slow, deep breath in through your nose and out through your mouth? Just like that? Okay, can you do that again? \n\nNow, I want you to try to relax your muscles, starting from your toes and working your way up to your head. Just take a deep breath and let go of any tension. \n\nOkay, I'm going to ask you some more questions, but I want you to answer really slowly and gently. Can you tell me what's the first thing you want to do right now? Do you want to try to move your arm, or do you want to stay where you are?",
+  "generation": {
+    "generated_tokens": 235,
+    "word_count": 196,
+    "finish_reason": "eos"
+  },
+  "warmth": 79.33260798454285,
+  "perplexity": 2.9542808532714844,
+  "repetition_rate": 11.340206185567014,
+  "word_count": 196,
+  "content_review": null
+}

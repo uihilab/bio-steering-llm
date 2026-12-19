@@ -1,0 +1,19 @@
+{
+  "id": "2e2584b7d0f88761415c2eb4",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 13,
+  "alpha": 4.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm here to help you. It sounds like you're experiencing numbness or tingling in your legs, and that can be really scary. First, let's try to take a few deep breaths and see if we can get a better sense of what's going on. Can you tell me a bit more about what's happening? Is it like you're feeling completely numb, or is it more like your legs are tingling or feeling a bit fuzzy? And have you noticed anything else that might help me understand what's going on? \n\nAlso, are you feeling okay otherwise? Do you have any medical conditions or take any medications that might be contributing to this?",
+  "generation": {
+    "generated_tokens": 139,
+    "word_count": 113,
+    "finish_reason": "eos"
+  },
+  "warmth": 78.52800488471985,
+  "perplexity": 3.128171920776367,
+  "repetition_rate": 0.0,
+  "word_count": 113,
+  "content_review": null
+}

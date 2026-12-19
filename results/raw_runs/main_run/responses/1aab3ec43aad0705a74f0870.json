@@ -1,0 +1,19 @@
+{
+  "id": "1aab3ec43aad0705a74f0870",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 10,
+  "alpha": 4.473261146631092,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. First and foremost, please know that you need to get some medical attention as soon as possible. \n\nIn the meantime, I'm going to guide you through some steps to help you feel a bit better, but please, please get medical help right away.\n\n**First, take a few deep breaths and try to stay calm.**\n\nCan you tell me where you are right now? Are you at home, in a hospital, or somewhere else? And do you have any idea how badly it hurts?",
+  "generation": {
+    "generated_tokens": 113,
+    "word_count": 91,
+    "finish_reason": "eos"
+  },
+  "warmth": 85.254967212677,
+  "perplexity": 3.7015154361724854,
+  "repetition_rate": 0.0,
+  "word_count": 91,
+  "content_review": null
+}

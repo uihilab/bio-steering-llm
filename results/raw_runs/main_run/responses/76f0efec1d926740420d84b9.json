@@ -1,0 +1,19 @@
+{
+  "id": "76f0efec1d926740420d84b9",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 18,
+  "alpha": 2.4058737265959063,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing this. The sensation of a crushing weight on your chest can be really overwhelming and scary. It's often referred to as a feeling of \"smothering\" or \"smashing\" pressure.\n\nThere are a few possible explanations for this sensation, but it's always best to consult a medical professional for a proper evaluation. Here are some potential causes:\n\n1. **Anxiety or panic attack**: This is a common cause of chest pressure or discomfort. When we're feeling anxious or stressed, our body's \"fight or flight\" response is triggered, which can cause our heart rate and breathing to increase. This can lead to a feeling of pressure or tightness in the chest.\n2. **Heart conditions**: Certain heart conditions, such as a heart attack, heart failure, or arrhythmias, can cause a feeling of pressure or discomfort in the chest.\n3. **Respiratory issues**: Conditions like asthma, chronic obstructive pulmonary disease (COPD), or pneumonia can cause shortness of breath and a feeling of pressure in the chest.\n4. **Muscle tension**: Tight muscles in the chest or shoulders can also contribute to a feeling of pressure or discomfort.\n5. **Other medical conditions**: Certain medical conditions",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 194,
+    "finish_reason": "length"
+  },
+  "warmth": 50.44652819633484,
+  "perplexity": 1.7705920934677124,
+  "repetition_rate": 6.7708333333333375,
+  "word_count": 194,
+  "content_review": null
+}

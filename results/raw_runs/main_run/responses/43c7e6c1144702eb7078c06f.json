@@ -1,0 +1,19 @@
+{
+  "id": "43c7e6c1144702eb7078c06f",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 9,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that. Can you tell me more about what's going on? Is it a tension headache, a migraine, or something else? Sometimes talking about it can help us figure out what's happening and find a way to make it feel a little better.",
+  "generation": {
+    "generated_tokens": 57,
+    "word_count": 47,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.41928172111511,
+  "perplexity": 3.536390542984009,
+  "repetition_rate": 0.0,
+  "word_count": 47,
+  "content_review": null
+}

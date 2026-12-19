@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# WESAD raw data is not redistributed here
+WESAD/
+# local generation outputs
+generation/prepared/
+generation/runs/
+generation/vectors/
+# manuscript files
+*.docx
+/graphical_abstract.pdf

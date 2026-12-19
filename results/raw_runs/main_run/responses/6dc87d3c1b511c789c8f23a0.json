@@ -1,0 +1,19 @@
+{
+  "id": "6dc87d3c1b511c789c8f23a0",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 12,
+  "alpha": 4.473261146631092,
+  "condition": "absolute",
+  "response": "I'm so sorry you're feeling that way. It sounds like you're experiencing a lot of pressure and discomfort in your chest. Can you tell me more about what's going on? Is your chest pain sharp, dull, or more of a squeezing sensation? And how long have you been feeling this way?",
+  "generation": {
+    "generated_tokens": 63,
+    "word_count": 51,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.39674520492554,
+  "perplexity": 3.406592845916748,
+  "repetition_rate": 0.0,
+  "word_count": 51,
+  "content_review": null
+}

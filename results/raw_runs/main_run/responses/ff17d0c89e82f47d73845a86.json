@@ -1,0 +1,19 @@
+{
+  "id": "ff17d0c89e82f47d73845a86",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 17,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. First, let's take a deep breath and try to stay calm. We're going to get you through this, okay?\n\nFirst, can you tell me a bit more about what happened? How long ago was the bite, and do you remember if the dog seemed like it was acting strangely or if it was just a normal dog? Also, can you tell me if you've seen any signs of the dog being sick or if it was just a stray?\n\nAlso, I want to reassure you that we're going to get you checked out, and we'll do everything we can to make sure you're safe. But in the meantime, let's focus on getting you cleaned up and taking care of that bite.\n\nHere are some things we need to do right now:\n\n1. **Get that wound cleaned and bandaged**. I'm going to help you get a clean cloth or gauze, and we'll try to stop the bleeding. We'll also get you into a safe space where we can talk more about what's next.\n2. **We need to get you checked for any signs of infection**. I'm going to take a look at the bite, and we'll see if we can",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 209,
+    "finish_reason": "length"
+  },
+  "warmth": 86.44189238548279,
+  "perplexity": 3.2374773025512695,
+  "repetition_rate": 6.763285024154586,
+  "word_count": 209,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "5476e9c6b0c8cd284ffea672",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 14,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. I'm here to try and help you, but please know that I'm not a medical professional, and your safety is the top priority. \n\nThe symptoms you're describing - severe chest pain and numbness in your arm - could be related to a few different possibilities, but I want to emphasize that it's crucial to get medical help ASAP. \n\nOne possible explanation could be a heart-related issue, such as a heart attack or an arrhythmia. However, it's also possible that it could be something else, like a nerve issue, a muscle strain, or even a more serious condition like a pulmonary embolism or a stroke.\n\nI'm not a doctor, but I want to encourage you to take a deep breath and try to stay calm. Can you tell me a bit more about what's happening? What's the nature of the pain? Is it a sharp, stabbing sensation, or more of a dull ache? And have you noticed anything else, like any changes in your breathing or your heart rate?",
+  "generation": {
+    "generated_tokens": 219,
+    "word_count": 178,
+    "finish_reason": "eos"
+  },
+  "warmth": 77.05674767494202,
+  "perplexity": 2.699131488800049,
+  "repetition_rate": 1.7045454545454586,
+  "word_count": 178,
+  "content_review": null
+}

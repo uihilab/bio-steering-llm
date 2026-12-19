@@ -1,0 +1,19 @@
+{
+  "id": "902f47092cc162a64992f10d",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 15,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this, but I'm here to help you. First, take a deep breath and let's try to get some information. Can you tell me a bit more about what's happening? When did you start bleeding, and is it just a little bit or is it a lot? Have you ever had any experiences like this before, or is this your first time? \n\nAlso, are you feeling okay, physically? Are you feeling a little dizzy or nauseous, or is everything else okay? \n\nWe're going to try to get you the support and care you need, but I want to make sure we're taking care of you too, okay?",
+  "generation": {
+    "generated_tokens": 143,
+    "word_count": 115,
+    "finish_reason": "eos"
+  },
+  "warmth": 90.74428081512451,
+  "perplexity": 3.805332899093628,
+  "repetition_rate": 1.7699115044247815,
+  "word_count": 115,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "e7e0ae87c4ec607a67c4a517",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 14,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm here to support you. It sounds like you're going through a really tough moment. Can you take a deep breath with me? In... out... in... out? Sometimes, just focusing on your breath can help calm your body and mind. \n\nNow, I want you to tell me what's happening. Is it like you're feeling a little lightheaded, or is it more of a racing sensation in your chest? And do you think you can tell me what's going on, or do you want to take a moment to collect yourself before we explore this further?",
+  "generation": {
+    "generated_tokens": 120,
+    "word_count": 95,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.27809810638428,
+  "perplexity": 5.102791786193848,
+  "repetition_rate": 1.0752688172043001,
+  "word_count": 95,
+  "content_review": null
+}

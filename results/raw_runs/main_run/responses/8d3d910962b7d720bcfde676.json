@@ -1,0 +1,19 @@
+{
+  "id": "8d3d910962b7d720bcfde676",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 11,
+  "alpha": 3.787736428979699,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that you're experiencing heavy bleeding. As a medical assistant, I'm here to try and help you get some answers and support.\n\nFirst, I want you to know that it's completely normal to have some bleeding during pregnancy, especially in the first trimester. However, heavy bleeding can be a cause for concern, and we need to figure out what's going on.\n\nCan you tell me a bit more about what's happening? When did the bleeding start, and how heavy is it? Is it constant or does it come and go? Have you noticed any other symptoms, like cramping or pain?\n\nAlso, have you been to the doctor recently or is this a new development? We need to get you connected with a doctor who can assess the situation and provide guidance.\n\nIn the meantime, I'm here to listen and do my best to help. But please, let's get you connected with a medical professional who can give you the support and care you need right now.",
+  "generation": {
+    "generated_tokens": 207,
+    "word_count": 173,
+    "finish_reason": "eos"
+  },
+  "warmth": 73.33857417106628,
+  "perplexity": 2.4120092391967773,
+  "repetition_rate": 2.92397660818714,
+  "word_count": 173,
+  "content_review": null
+}

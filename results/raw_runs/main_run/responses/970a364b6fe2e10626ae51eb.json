@@ -1,0 +1,19 @@
+{
+  "id": "970a364b6fe2e10626ae51eb",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 11,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "Oh my God, sweetie, I can see you're really scared and I'm so here to help you get through this. First, can you tell me what's happening? How much are you bleeding? Are you feeling any different?",
+  "generation": {
+    "generated_tokens": 49,
+    "word_count": 37,
+    "finish_reason": "eos"
+  },
+  "warmth": 98.25103282928467,
+  "perplexity": 9.779744148254395,
+  "repetition_rate": 0.0,
+  "word_count": 37,
+  "content_review": null
+}

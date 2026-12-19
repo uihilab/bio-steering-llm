@@ -1,0 +1,19 @@
+{
+  "id": "89020a25068dab66ac21b9f7",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 15,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're feeling like that. It sounds like you might be experiencing numbness or tingling in your legs, which can be really scary. First, take a deep breath and try to stay calm. Let's see if we can figure out what's going on. \n\nCan you tell me a bit more about what's happening? Is it just your toes or is it your whole foot, or is it your legs up to your knees? And is it a sharp pain or more of a dull feeling? And did anything happen before you woke up, like did you sleep okay, or was there anything that might have caused you to feel like this?",
+  "generation": {
+    "generated_tokens": 141,
+    "word_count": 118,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.96663188934326,
+  "perplexity": 3.553859233856201,
+  "repetition_rate": 1.7241379310344862,
+  "word_count": 118,
+  "content_review": null
+}

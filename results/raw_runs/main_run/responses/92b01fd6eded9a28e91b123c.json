@@ -1,0 +1,19 @@
+{
+  "id": "92b01fd6eded9a28e91b123c",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 15,
+  "alpha": 13.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, but I'm not a medical professional, but I can try to guide you through some steps, and we can see if we can help you get some support? \n\nFirst, your absolute safety is our priority? Can you tell me what's happening, like what are you feeling, and what are you doing right now?",
+  "generation": {
+    "generated_tokens": 72,
+    "word_count": 58,
+    "finish_reason": "eos"
+  },
+  "warmth": 46.62738740444183,
+  "perplexity": 9.576986312866211,
+  "repetition_rate": 1.7857142857142905,
+  "word_count": 58,
+  "content_review": null
+}

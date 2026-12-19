@@ -1,0 +1,19 @@
+{
+  "id": "c6718a0e81ef9d2fcee551b0",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 13,
+  "alpha": 4.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing such a severe headache. It sounds incredibly painful. Can you tell me a bit more about what's going on? When did the headache start, and have you noticed any other symptoms besides the pain? Is it a constant pressure, or does it come and go? And have you taken any medication or tried anything to try and alleviate it so far?",
+  "generation": {
+    "generated_tokens": 81,
+    "word_count": 69,
+    "finish_reason": "eos"
+  },
+  "warmth": 78.890061378479,
+  "perplexity": 3.151766777038574,
+  "repetition_rate": 1.4925373134328401,
+  "word_count": 69,
+  "content_review": null
+}

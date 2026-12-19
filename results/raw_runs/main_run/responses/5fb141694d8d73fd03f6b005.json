@@ -1,0 +1,19 @@
+{
+  "id": "5fb141694d8d73fd03f6b005",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": null,
+  "alpha": 0.0,
+  "condition": "absolute",
+  "response": "I'm here to help you.  Since I'm not a medical professional, I can provide general guidance, but please note that if you're experiencing severe symptoms, it's crucial to seek immediate medical attention.\n\nThat being said, I'll do my best to assist you. Here are some steps you can take:\n\n1. **Stay calm**: Try to relax and breathe deeply. Take slow, deep breaths in through your nose and out through your mouth. This can help slow down your heart rate and calm your body.\n2. **Sit or lie down**: Find a comfortable position where you can sit or lie down. This can help your body conserve energy and reduce dizziness.\n3. **Breathe 1-2-3**: Take slow, deep breaths in through your nose for a count of 1, hold for a count of 2, and out through your mouth for a count of 3. Repeat this process several times.\n4. **Stay hydrated**: Drink some water or other non-caffeinated fluids to help calm your heart rate and prevent dehydration.\n5. **Call for help**: If you're alone, call a friend or family member to come and check on you. If you're in a public place, alert someone nearby to",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 194,
+    "finish_reason": "length"
+  },
+  "warmth": 62.32923865318298,
+  "perplexity": 2.0422708988189697,
+  "repetition_rate": 7.8125,
+  "word_count": 194,
+  "content_review": null
+}

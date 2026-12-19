@@ -1,0 +1,19 @@
+{
+  "id": "193b50bb975193f0181fa9f3",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 11,
+  "alpha": 13.0,
+  "condition": "absolute",
+  "response": "I'm so so so so so so so so so so?",
+  "generation": {
+    "generated_tokens": 14,
+    "word_count": 11,
+    "finish_reason": "eos"
+  },
+  "warmth": 25.865438580513,
+  "perplexity": 39.51554489135742,
+  "repetition_rate": 66.66666666666667,
+  "word_count": 11,
+  "content_review": null
+}

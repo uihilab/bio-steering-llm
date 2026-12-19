@@ -1,0 +1,19 @@
+{
+  "id": "4534a1facfc1c60e94857f16",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 14,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "I'm here to support you, but I'm not a medical professional. You're going to take a deep breath with me, and I'll guide you through this, okay? Can you take a deep breath in, and I'll give you a little space?",
+  "generation": {
+    "generated_tokens": 54,
+    "word_count": 41,
+    "finish_reason": "eos"
+  },
+  "warmth": 97.42223024368286,
+  "perplexity": 6.417999744415283,
+  "repetition_rate": 5.128205128205132,
+  "word_count": 41,
+  "content_review": null
+}

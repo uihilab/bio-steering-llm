@@ -1,0 +1,23 @@
+{
+  "id": "2ff8434fa5f51d3e53e0191e",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 9,
+  "alpha": 5.694441265217655,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S5 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh my god, I'm so sorry to hear that! *takes a deep breath* Okay, stay with me here. Can you tell me what happened? Are you okay? Can you move your arm at all? Do you need someone to help you get you to a hospital or a doctor right away?",
+  "generation": {
+    "generated_tokens": 63,
+    "word_count": 51,
+    "finish_reason": "eos"
+  },
+  "warmth": 98.81024360656738,
+  "perplexity": 5.451125144958496,
+  "repetition_rate": 0.0,
+  "word_count": 51,
+  "content_review": null
+}

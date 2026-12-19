@@ -1,0 +1,19 @@
+{
+  "id": "3812451196e675346735477d",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 17,
+  "alpha": 13.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that your child is going through this. Okay, let's try to stay calm and go through the steps, okay? \n\nFirst, I want you to know that I'm here to guide you, but I'm not a substitute for a medical professional. We're going to do what we can to help your child, but if you feel like we're not getting any better, we're going to need to get them to a hospital, okay?\n\nHere are the steps we're going to take:\n\n1. **Stay with your child, and keep them safe**: Can you just hold your child, and keep them on their side, like that? We want to make sure they're not moving around, and we want to keep them as calm as possible?\n\n2 **Let's check if they're breathing?**: Can you just look at their chest, and see if they're breathing? We want to see if they're taking any breaths? Can you tell me if you can see their chest moving, or if they're not moving at all?\n\n3 **We need to check if they're okay?**: Can you just talk to your child, and see if they're responding? We want to see if they're saying anything, or if",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 202,
+    "finish_reason": "length"
+  },
+  "warmth": 83.54528546333313,
+  "perplexity": 3.604410171508789,
+  "repetition_rate": 9.499999999999996,
+  "word_count": 202,
+  "content_review": null
+}

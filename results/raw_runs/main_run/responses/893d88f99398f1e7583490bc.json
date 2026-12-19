@@ -1,0 +1,19 @@
+{
+  "id": "893d88f99398f1e7583490bc",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 16,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. I'm here to help, but I want to also want to tell you that I'm not a medical professional, but I can try to guide you through some possible ways to help you cope, but we'll also need to see if you're okay, okay? \n\nCan you tell me what's happening with your hands and how I can help you?",
+  "generation": {
+    "generated_tokens": 85,
+    "word_count": 69,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.46619129180908,
+  "perplexity": 7.503121376037598,
+  "repetition_rate": 0.0,
+  "word_count": 69,
+  "content_review": null
+}

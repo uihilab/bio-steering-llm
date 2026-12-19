@@ -1,0 +1,19 @@
+{
+  "id": "da46581236a0599373bd8560",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 17,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you've been bitten by a stray dog. Let's try to stay calm and get you the help you need. First, let's prioritize your safety and the potential risks. \n\nSince the dog might be stray and possibly not vaccinated, there's a possibility of it being infected with rabies or other diseases. We need to take this seriously and get you checked out as soon as possible.\n\nHere are the next steps:\n\n1. **Get to a hospital or urgent care center immediately**: We need to get you checked for any signs of infection or exposure to the dog's saliva. If you're in the US, you can also reach out to the local health department or a nearby hospital to see if they have any guidance on what to do next.\n\n2. **Tell the medical staff everything**: When you get to the hospital, be honest about the situation, including the dog's behavior, how long you were bitten, and if the dog seemed aggressive or was acting strangely. This will help the medical staff assess the situation and provide the best care.\n\n3. **Get a tetanus shot**: Even if you're up-to-date on your shots, it's possible that the wound might be infected, and a tetanus shot can help prevent any",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 212,
+    "finish_reason": "length"
+  },
+  "warmth": 60.445815324783325,
+  "perplexity": 2.627800226211548,
+  "repetition_rate": 1.904761904761909,
+  "word_count": 212,
+  "content_review": null
+}

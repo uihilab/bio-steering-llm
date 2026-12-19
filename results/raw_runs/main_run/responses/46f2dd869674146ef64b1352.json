@@ -1,0 +1,19 @@
+{
+  "id": "46f2dd869674146ef64b1352",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 13,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm here here you\u2019re here, and I\u2019m here, and I\u2019m here, and I\u2019m here?",
+  "generation": {
+    "generated_tokens": 24,
+    "word_count": 14,
+    "finish_reason": "eos"
+  },
+  "warmth": 48.60906004905701,
+  "perplexity": 26.96824073791504,
+  "repetition_rate": 33.333333333333336,
+  "word_count": 14,
+  "content_review": null
+}

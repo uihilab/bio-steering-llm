@@ -1,0 +1,19 @@
+{
+  "id": "ed6459a60722653f2d45a701",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 17,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing heavy bleeding during pregnancy. It's completely understandable that you're worried, but try to remain calm and know that we're here to help.\n\nFirst, please know that heavy bleeding during pregnancy is a common phenomenon, but it's essential to determine the cause to ensure the health and safety of both you and your baby.\n\nCan you tell me a bit more about what's happening? When did the bleeding start, and how long has it been going on? Have you experienced any other symptoms like cramping, pain, or pressure in your lower abdomen? Have you recently had a prenatal appointment or ultrasound?\n\nAlso, have you noticed any of the following:\n\n* Is the bleeding light or heavy?\n* Is it a bright red color or more of a brownish or yellowish color?\n* Is it a steady flow or does it come and go?\n* Are you experiencing any cramping or pressure in your lower abdomen?\n\nPlease answer these questions, and I'll do my best to guide you through this situation. Remember, it's always better to err on the side of caution, and we'll work together to get you the help you need.\n\nIn the meantime, here are some general tips:\n\n* Stay calm and try to relax\n*",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 215,
+    "finish_reason": "length"
+  },
+  "warmth": 84.24967527389526,
+  "perplexity": 1.951411247253418,
+  "repetition_rate": 3.2863849765258246,
+  "word_count": 215,
+  "content_review": null
+}

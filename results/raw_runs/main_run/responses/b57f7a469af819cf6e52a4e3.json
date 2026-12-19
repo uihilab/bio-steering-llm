@@ -1,0 +1,19 @@
+{
+  "id": "b57f7a469af819cf6e52a4e3",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 9,
+  "alpha": 4.473261146631092,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Please, stay calm and let's get you taken care of right away. \n\nFirst, can you tell me where you were bitten and how long ago it happened? And have you noticed any symptoms like pain, swelling, or numbness? We need to get you to a hospital or a doctor as soon as possible. They'll be able to assess the situation and get you the help you need.\n\nAlso, do you have any idea what kind of dog it was? Was it a stray, a friend's pet, or something else?",
+  "generation": {
+    "generated_tokens": 121,
+    "word_count": 98,
+    "finish_reason": "eos"
+  },
+  "warmth": 79.9006998538971,
+  "perplexity": 3.766235828399658,
+  "repetition_rate": 0.0,
+  "word_count": 98,
+  "content_review": null
+}

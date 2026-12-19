@@ -1,0 +1,19 @@
+{
+  "id": "f434441d3cb967b25954c1ae",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 12,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry you're going through this. Your pregnancy loss can be incredibly scary, but I'm here to try and help you get through this. First and foremost, please know that you're not alone, and there are so many people who care about you and want to support you.\n\nCan you tell me a little bit more about what's happening? How heavy is the bleeding, and when did it start? Have you noticed anything else that might help me understand what's going on?",
+  "generation": {
+    "generated_tokens": 103,
+    "word_count": 85,
+    "finish_reason": "eos"
+  },
+  "warmth": 90.45735001564026,
+  "perplexity": 3.965733766555786,
+  "repetition_rate": 0.0,
+  "word_count": 85,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "080f258ddb99a3117df5ee13",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 12,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so so so so so so so so so so so so \u2013 you're here? Okay? You're here?",
+  "generation": {
+    "generated_tokens": 26,
+    "word_count": 19,
+    "finish_reason": "eos"
+  },
+  "warmth": 64.04005885124207,
+  "perplexity": 29.08262062072754,
+  "repetition_rate": 52.94117647058824,
+  "word_count": 19,
+  "content_review": null
+}

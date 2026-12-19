@@ -1,0 +1,19 @@
+{
+  "id": "5be8ad4fdbdec2313b235994",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 17,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. Can you tell me a bit more about what's going on? Can you also tell me what's also going on with the rest of your body? Are you feeling okay with your arms, or are there any other things that are feeling okay? And do you know what I'm also going, but also what's also going?",
+  "generation": {
+    "generated_tokens": 80,
+    "word_count": 66,
+    "finish_reason": "eos"
+  },
+  "warmth": 83.6288332939148,
+  "perplexity": 8.491377830505371,
+  "repetition_rate": 0.0,
+  "word_count": 66,
+  "content_review": null
+}

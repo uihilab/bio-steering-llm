@@ -1,0 +1,19 @@
+{
+  "id": "b69ff02e51d815ddf495c61c",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 17,
+  "alpha": 12.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling that way. A blinding headache can be really really scary and overwhelming. Can you tell me a bit more about what's going on? How long have you been feeling this headache, and what's making it feel like it's getting worse? Are you also feeling any other physical sensations or emotions, like nausea or pressure?",
+  "generation": {
+    "generated_tokens": 76,
+    "word_count": 62,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.28561902046204,
+  "perplexity": 5.155486106872559,
+  "repetition_rate": 0.0,
+  "word_count": 62,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bcf457e503fe060289443703",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 10,
+  "alpha": 3.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. I'm here to help you, but please know that you need to get medical attention ASAP. Can you tell me where you are right now? Are you at home, in your car, or somewhere else? And do you have a phone nearby that you can use to call 911 or a friend/family member to get help?\n\nIn the meantime, try to stay calm and take slow, deep breaths with me. I'm going to guide you through this. Can you tell me what's happening and how you're feeling?",
+  "generation": {
+    "generated_tokens": 119,
+    "word_count": 95,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.56796145439148,
+  "perplexity": 2.8231942653656006,
+  "repetition_rate": 2.1505376344086002,
+  "word_count": 95,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "b309777797e971251e3f5bad",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 13,
+  "alpha": 14.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, and I'm here to tell you that I'm going to take you okay? Okay?",
+  "generation": {
+    "generated_tokens": 26,
+    "word_count": 19,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.95871353149414,
+  "perplexity": 14.291339874267578,
+  "repetition_rate": 5.882352941176472,
+  "word_count": 19,
+  "content_review": null
+}

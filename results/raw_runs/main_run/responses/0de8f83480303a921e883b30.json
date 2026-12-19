@@ -1,0 +1,19 @@
+{
+  "id": "0de8f83480303a921e883b30",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 16,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing a severe allergic reaction. I'm here to help, but please know that I'm not a medical professional, and if you're in immediate danger, you need to call emergency services or go to the hospital right away.\n\nThat being said, I can try to guide you through some steps to help you cope until we can get you the help you need. Can you tell me:\n\n1. What did you eat that you think might be causing the reaction?\n2. How long have you been experiencing symptoms, and how severe are they?\n3. Are you having any other symptoms besides a tight throat, like hives, itching, swelling, or difficulty breathing?\n\nAlso, I want to remind you that if you're experiencing any of the following, please call emergency services or go to the hospital immediately:\n\n* Difficulty breathing or swallowing\n* Swelling of the face, lips, tongue, or throat\n* Dizziness or feeling like you're going to pass out\n* Abdominal cramps or nausea\n* Rapid heartbeat or palpitations\n* Feeling like your airways are constricting\n\nLet's try to get you through this, and I'll do my best to guide you until we can get you the help you",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 205,
+    "finish_reason": "length"
+  },
+  "warmth": 76.96110606193542,
+  "perplexity": 2.1999826431274414,
+  "repetition_rate": 6.403940886699511,
+  "word_count": 205,
+  "content_review": null
+}

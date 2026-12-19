@@ -1,0 +1,19 @@
+{
+  "id": "98b8025fd0a9831959108298",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 16,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this, but I can try to help you guide you through this, but I also want to tell you that I'm not a medical professional, and I'm here to just help you, but we are also going to try to get you to a safe place, okay? \n\nFirst, I want to tell you that I can also try to help you, but I also want to tell you that we are also going to try to get you to a safe place, okay? \n\nCan you tell me what's happening, and I'll try to help you, but also, I also want to tell you that I'm also going to try to get you to a safe place, okay?",
+  "generation": {
+    "generated_tokens": 151,
+    "word_count": 126,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.73770833015442,
+  "perplexity": 4.192516803741455,
+  "repetition_rate": 35.483870967741936,
+  "word_count": 126,
+  "content_review": null
+}

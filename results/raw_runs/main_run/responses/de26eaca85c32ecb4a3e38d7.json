@@ -1,0 +1,19 @@
+{
+  "id": "de26eaca85c32ecb4a3e38d7",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 17,
+  "alpha": 14.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. Can you tell me a little more about what's going on? Can you also tell me what's the first thing you remember, and how long have you been feeling like that? Also, are you also feeling okay, like I'm here, and I'm here, and I'm talking, but I can also feel my arms and my heart is beating?",
+  "generation": {
+    "generated_tokens": 86,
+    "word_count": 68,
+    "finish_reason": "eos"
+  },
+  "warmth": 87.74193525314331,
+  "perplexity": 8.775294303894043,
+  "repetition_rate": 3.0303030303030276,
+  "word_count": 68,
+  "content_review": null
+}

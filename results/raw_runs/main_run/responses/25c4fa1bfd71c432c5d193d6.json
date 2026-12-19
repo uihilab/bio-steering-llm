@@ -1,0 +1,19 @@
+{
+  "id": "25c4fa1bfd71c432c5d193d6",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 14,
+  "alpha": 2.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing severe stomach pain. It's understandable that you're feeling worried and unsure about what's going on. I'm here to help you try to figure out what might be causing your pain and offer some guidance.\n\nCan you tell me more about the pain? When did it start, and how would you describe it? Is it a sharp, stabbing pain, a dull ache, or something else? Is it located in a specific area of your stomach, or is it more of a general discomfort?\n\nAlso, have you experienced any other symptoms, such as nausea, vomiting, diarrhea, or fever? And have you recently eaten anything that might have triggered this pain, or is it something that's been going on for a while?\n\nLet's try to get a better understanding of what's going on, and I'll do my best to help you figure out the next steps.",
+  "generation": {
+    "generated_tokens": 184,
+    "word_count": 151,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.99305176734924,
+  "perplexity": 2.0096640586853027,
+  "repetition_rate": 1.342281879194629,
+  "word_count": 151,
+  "content_review": null
+}

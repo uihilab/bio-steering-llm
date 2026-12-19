@@ -1,0 +1,19 @@
+{
+  "id": "97e29c8a6e5a7b523b163604",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 9,
+  "alpha": 3.968413650405305,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. That sounds incredibly painful and distressing. \n\nFirst, please know that you're in a safe place, and I'm here to help. \n\nTo start, can you tell me a bit more about what happened? How badly is the burn? Is it a first-degree, second-degree, or third-degree burn? And how long ago did it happen? \n\nAlso, are you in a position where you can get some medical help right away? Do you have a phone nearby, or would you like me to guide you through some steps to get you the help you need?",
+  "generation": {
+    "generated_tokens": 127,
+    "word_count": 99,
+    "finish_reason": "eos"
+  },
+  "warmth": 90.35954475402832,
+  "perplexity": 3.6030490398406982,
+  "repetition_rate": 0.0,
+  "word_count": 99,
+  "content_review": null
+}

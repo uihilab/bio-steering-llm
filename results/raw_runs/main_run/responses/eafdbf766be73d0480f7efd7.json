@@ -1,0 +1,19 @@
+{
+  "id": "eafdbf766be73d0480f7efd7",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 12,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're feeling anxious, but try to take a few deep breaths and let's get through this. First, I'm here to listen and help you figure out what to do next. \n\nCan you tell me a bit more about what's going on? How much medication did you take, and what kind was it? And how are you feeling right now?",
+  "generation": {
+    "generated_tokens": 84,
+    "word_count": 67,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.29237246513367,
+  "perplexity": 5.524989128112793,
+  "repetition_rate": 0.0,
+  "word_count": 67,
+  "content_review": null
+}

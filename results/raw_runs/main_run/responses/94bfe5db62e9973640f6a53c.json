@@ -1,0 +1,19 @@
+{
+  "id": "94bfe5db62e9973640f6a53c",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 16,
+  "alpha": 2.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing such a severe headache. A blinding headache can be incredibly debilitating and unsettling.\n\nFirst, I want to assure you that I'm here to help, and we'll do our best to figure out what might be causing it. Can you tell me a bit more about your headache? \n\n* How long have you had it?\n* Is it constant or does it come and go?\n* Is it a dull ache or a sharp, stabbing pain?\n* Are there any triggers or activities that seem to make it worse or better?\n* Have you experienced anything else unusual, such as fever, nausea, or sensitivity to light or sound?\n* Have you taken any medications or tried any remedies that might be helping or making it worse?\n\nAlso, I want to let you know that if you're experiencing severe symptoms, such as:\n\n* Sudden, severe headache\n* Fever over 103\u00b0F (39.4\u00b0C)\n* Confusion or disorientation\n* Weakness or numbness in your face, arm, or leg\n* Difficulty speaking or swallowing\n* Vision changes, such as double vision or loss of vision\n\nPlease seek immediate medical attention. We can discuss those options further if you're concerned.\n\nLet's work together to",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 205,
+    "finish_reason": "length"
+  },
+  "warmth": 74.99374747276306,
+  "perplexity": 1.9482601881027222,
+  "repetition_rate": 1.4778325123152691,
+  "word_count": 205,
+  "content_review": null
+}

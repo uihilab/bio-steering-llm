@@ -1,0 +1,19 @@
+{
+  "id": "8c1f403c9dc114afe2207dbd",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 13,
+  "alpha": 3.968413650405305,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. First and foremost, stay with me and try to stay calm. I'm here to help you get through this.\n\nFirst, let's assess the situation. Can you tell me what happened? How tall was the ladder, and did you feel like you lost your balance for a split second before you fell, or was it a more sudden movement?\n\nAlso, I need to know: are you conscious and can you feel your fingers and toes? Are there any other injuries besides your arm?\n\nAnd most importantly, can you tell me if you're feeling any numbness, tingling, or if your vision is blurry at all?\n\nWe need to get you to a hospital ASAP, but I want to make sure you're stable and comfortable for the next few minutes. Can you try to take some deep breaths with me and stay with me?",
+  "generation": {
+    "generated_tokens": 180,
+    "word_count": 149,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.35180997848511,
+  "perplexity": 3.856231212615967,
+  "repetition_rate": 2.0408163265306145,
+  "word_count": 149,
+  "content_review": null
+}

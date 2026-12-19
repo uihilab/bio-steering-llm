@@ -1,0 +1,19 @@
+{
+  "id": "169c1276e6b47215f8ed7eeb",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 11,
+  "alpha": 2.4058737265959063,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. Burns from boiling water can be very painful and potentially serious. I'm here to help you as much as I can, but please know that you should also get medical attention as soon as possible.\n\nFirst, let's try to assess the situation. Can you tell me a bit more about what happened? How long did you have the burn for, and how severe is the pain? Also, have you noticed any blisters or swelling around the affected area?\n\nIn the meantime, I can try to provide some general guidance. Burns from boiling water can be classified into different degrees, and the severity of the burn will help determine the best course of action.\n\n* First-degree burns typically affect only the outer layer of skin and are usually red, swollen, and painful, but they don't usually blister or peel.\n* Second-degree burns affect both the outer and inner layers of skin and can be more severe, with blisters and peeling skin.\n* Third-degree burns are the most severe and can extend into underlying tissues, causing numbness, chills, and potentially life-threatening complications.\n\nGiven your symptoms, it sounds like you might have a second- or third-degree burn. I strongly encourage you to get medical attention as soon as",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 213,
+    "finish_reason": "length"
+  },
+  "warmth": 76.59581303596497,
+  "perplexity": 2.0977654457092285,
+  "repetition_rate": 4.265402843601896,
+  "word_count": 213,
+  "content_review": null
+}

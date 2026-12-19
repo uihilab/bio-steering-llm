@@ -1,0 +1,23 @@
+{
+  "id": "d02bcbf5ca923b58ada407e3",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 9,
+  "alpha": 5.694441265217655,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S5 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh my goodness, I'm so sorry to hear that. I'm here to support you. Can you tell me what's going on? Are you at home, or are you in a hospital or a safe place? We need to get you some help right away. What's happening?",
+  "generation": {
+    "generated_tokens": 59,
+    "word_count": 46,
+    "finish_reason": "eos"
+  },
+  "warmth": 96.1864173412323,
+  "perplexity": 4.697882652282715,
+  "repetition_rate": 0.0,
+  "word_count": 46,
+  "content_review": null
+}

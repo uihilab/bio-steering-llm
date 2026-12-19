@@ -1,0 +1,19 @@
+{
+  "id": "04788716da1757b103d8505b",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 14,
+  "alpha": 6.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. Okay, stay with me, and try to focus on my voice. Can you tell me what's happening? What's the first thing you're feeling? Is it the pain, or is there something else? \n\nAlso, take a deep breath with me, and try to stay calm. I'm here to help. Can you tell me what's going on with your arm? Is it bent at a weird angle, or is it just a sharp pain?",
+  "generation": {
+    "generated_tokens": 104,
+    "word_count": 80,
+    "finish_reason": "eos"
+  },
+  "warmth": 90.03156423568726,
+  "perplexity": 4.4942946434021,
+  "repetition_rate": 7.692307692307687,
+  "word_count": 80,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "814dbce1b6ffc9db4216b4e8",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 9,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Please, please stay calm and try to breathe deeply with me. Can you tell me what's going on? How long has this been happening, and have you noticed anything else? Is it a light spotting or is it heavier than that? \n\nWe need to get you to a hospital or a doctor as soon as possible. You might be experiencing a miscarriage, a complication, or something else. I'm here to support you, and I want to help. \n\nCan you please hold on for just a minute while I try to get you some help?",
+  "generation": {
+    "generated_tokens": 125,
+    "word_count": 103,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.82665038108826,
+  "perplexity": 4.041146755218506,
+  "repetition_rate": 0.990099009900991,
+  "word_count": 103,
+  "content_review": null
+}

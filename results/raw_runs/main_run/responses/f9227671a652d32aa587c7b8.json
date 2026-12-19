@@ -1,0 +1,19 @@
+{
+  "id": "f9227671a652d32aa587c7b8",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 11,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I\u2019ve just just justI\u2019ve just just \u2013 I\u2019ve just got a everything everything? everything? \u2013 you\u2019re really really really \u2013 you\u2019re you, you\u2019re you, you\u2019re you, you \u2013 you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 136,
+    "finish_reason": "length"
+  },
+  "warmth": 71.10388278961182,
+  "perplexity": 1.857253909111023,
+  "repetition_rate": 79.10447761194031,
+  "word_count": 136,
+  "content_review": null
+}

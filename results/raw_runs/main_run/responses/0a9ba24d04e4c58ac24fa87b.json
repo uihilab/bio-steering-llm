@@ -1,0 +1,19 @@
+{
+  "id": "0a9ba24d04e4c58ac24fa87b",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 10,
+  "alpha": 4.239725931914452,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. It sounds like you might be experiencing some numbness or tingling in your legs. I'm here to help you try to figure out what's going on.\n\nFirst, can you tell me a bit more about what's happening? Is it like a sharp pain, or more of a dull ache? And when did it start? Was it sudden or did it come on gradually?\n\nAlso, have you been in a situation where you might have bumped into something or hurt yourself in some way?",
+  "generation": {
+    "generated_tokens": 110,
+    "word_count": 91,
+    "finish_reason": "eos"
+  },
+  "warmth": 83.51802825927734,
+  "perplexity": 2.881652593612671,
+  "repetition_rate": 0.0,
+  "word_count": 91,
+  "content_review": null
+}

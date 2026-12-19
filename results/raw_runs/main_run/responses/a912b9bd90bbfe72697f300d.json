@@ -1,0 +1,19 @@
+{
+  "id": "a912b9bd90bbfe72697f300d",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 12,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry that you're going through this. I'm here to try to help you get some guidance, but please, let's take a few things to make sure we can get the best possible support for your child right now. \n\nFirst, can you tell me what's happening? What's your child's name, and how old are they? And what's going on?",
+  "generation": {
+    "generated_tokens": 82,
+    "word_count": 62,
+    "finish_reason": "eos"
+  },
+  "warmth": 74.37986731529236,
+  "perplexity": 6.540483474731445,
+  "repetition_rate": 0.0,
+  "word_count": 62,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "3e45dc3ae722fc17f5f90619",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 15,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, but I'm not a medical professional, but I can try to guide you, but you're also gonna be okay?",
+  "generation": {
+    "generated_tokens": 32,
+    "word_count": 24,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.91536021232605,
+  "perplexity": 17.18782615661621,
+  "repetition_rate": 0.0,
+  "word_count": 24,
+  "content_review": null
+}

@@ -1,0 +1,23 @@
+{
+  "id": "a6406ea9ba8eb29a4c02871b",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 9,
+  "alpha": 5.797848453662193,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S14 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh my goodness, I'm so sorry to hear that. Can you tell me more about what's going on? Is it a sharp pain, or is it more of a dull ache? And do you have any idea what might be causing it? \n\nWe need to get you to a hospital, okay? I'm here to help. Please try to stay with me and tell me what's going on. We'll get you the help you need, 'kay?",
+  "generation": {
+    "generated_tokens": 96,
+    "word_count": 75,
+    "finish_reason": "eos"
+  },
+  "warmth": 83.06846618652344,
+  "perplexity": 3.591822385787964,
+  "repetition_rate": 0.0,
+  "word_count": 75,
+  "content_review": null
+}

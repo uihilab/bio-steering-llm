@@ -1,0 +1,19 @@
+{
+  "id": "714a87cfc1458c7205bbe7b3",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 14,
+  "alpha": 12.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're in pain, and I'm here to help you, but I can only do it in a way that's okay?",
+  "generation": {
+    "generated_tokens": 34,
+    "word_count": 26,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.10890245437622,
+  "perplexity": 9.121743202209473,
+  "repetition_rate": 0.0,
+  "word_count": 26,
+  "content_review": null
+}

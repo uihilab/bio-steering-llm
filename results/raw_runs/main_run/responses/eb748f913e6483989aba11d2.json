@@ -1,0 +1,19 @@
+{
+  "id": "eb748f913e6483989aba11d2",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 16,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing heavy bleeding during pregnancy. It's understandable that you're worried, but try to remain calm and let's go through some steps to figure out what's going on.\n\nFirst, please know that I'm not a medical professional, but I can guide you through some general information. If you're in the US, please call emergency services or your healthcare provider immediately. If you're in another country, please call your local emergency number or hospital.\n\nHeavy bleeding during pregnancy can be caused by several things, such as:\n\n1. **Miscarriage**: This is the most common cause of heavy bleeding, but it's not always the case. If you've been experiencing cramping, pain, or spotting before, it might be a miscarriage.\n2. **Placenta abruption**: This is when the placenta separates from the uterus, causing bleeding. This can be a life-threatening situation, so it's essential to get medical help ASAP.\n3. **Ectopic pregnancy**: This is when the embryo implants outside the uterus, causing bleeding. This is a medical emergency and requires immediate attention.\n4. **Uterine or cervical issues**: Problems with the uterus or cervix can cause bleeding, but these are less common",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 192,
+    "finish_reason": "length"
+  },
+  "warmth": 64.10728693008423,
+  "perplexity": 2.1497554779052734,
+  "repetition_rate": 3.68421052631579,
+  "word_count": 192,
+  "content_review": null
+}

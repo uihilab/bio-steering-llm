@@ -1,0 +1,19 @@
+{
+  "id": "0f0b0f59f6fd80e107b5d70a",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 17,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. First and foremost, let's get you safe and calm, okay? Can you tell me what happened exactly? How did you fall, and what's the first thing you remember after you hit the ground? \n\nAlso, can you tell me what's the shape of your arm? Is it straight, bent, or twisted? And how's your hand? Can you move it at all? \n\nAlso, I want to check in with you about your breathing and your heart rate. Can you take a deep breath for me, and can you tell me how many times your heart is beating? \n\nWe need to get you to a hospital, and I'm going to try to guide you through this. Can you stay with me, and we'll get you the help you need?",
+  "generation": {
+    "generated_tokens": 170,
+    "word_count": 136,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.44187879562378,
+  "perplexity": 3.9384632110595703,
+  "repetition_rate": 2.985074626865669,
+  "word_count": 136,
+  "content_review": null
+}

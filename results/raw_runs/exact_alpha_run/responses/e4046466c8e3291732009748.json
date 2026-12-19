@@ -1,0 +1,23 @@
+{
+  "id": "e4046466c8e3291732009748",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 9,
+  "alpha": 5.24252904440179,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S7 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh my goodness, I'm so sorry to hear that. It sounds like you're having a bit of a panic attack. Can you tell me more about what's going on? Is it a physical sensation, or is it more of an emotional feeling? Are you feeling like you're going to pass out or hurt somewhere?",
+  "generation": {
+    "generated_tokens": 66,
+    "word_count": 54,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.13796353340149,
+  "perplexity": 3.4155309200286865,
+  "repetition_rate": 0.0,
+  "word_count": 54,
+  "content_review": null
+}

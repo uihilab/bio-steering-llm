@@ -1,0 +1,19 @@
+{
+  "id": "fd0bd3d0cad5faf124b88a93",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 15,
+  "alpha": 13.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, but I'm also going to try to help you find a way to get you feel a little better? Can you take a deep, slow breath with me? In... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and... and",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 142,
+    "finish_reason": "length"
+  },
+  "warmth": 93.08996796607971,
+  "perplexity": 1.8365882635116577,
+  "repetition_rate": 74.28571428571429,
+  "word_count": 142,
+  "content_review": null
+}

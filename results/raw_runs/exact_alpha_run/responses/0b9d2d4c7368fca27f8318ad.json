@@ -1,0 +1,23 @@
+{
+  "id": "0b9d2d4c7368fca27f8318ad",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 9,
+  "alpha": 3.1192907576418816,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S8 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh no, I'm so sorry to hear that. If you're experiencing sudden weakness on one side of your face and body, it's essential to take this very seriously. I'm here to help you, but please know that I'm not a doctor, and you need to get medical attention right away.\n\nSymptoms of a stroke can include:\n\n* Sudden weakness or numbness in your face, arm, or leg\n* Difficulty speaking or understanding speech\n* Vision problems in one eye or both\n* Dizziness or loss of balance\n* Numbness or tingling in your face, arm, or leg\n* Confusion or trouble understanding what's happening\n\nIf you're experiencing any of these symptoms, please don't hesitate to call emergency services or have someone drive you to the hospital immediately. Time is of the essence in treating a stroke.\n\nIn the US, you can call 911 or your local emergency number. If you're outside the US, please call your local emergency number or the number for your country's emergency services.\n\nStay calm and try to answer these quick questions:\n\n1. Can you tell me what's happening with your face and body?\n2. Are you able to move your arms and legs?\n3. Can you speak clearly?\n\nPlease",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 204,
+    "finish_reason": "length"
+  },
+  "warmth": 55.56588172912598,
+  "perplexity": 2.2126429080963135,
+  "repetition_rate": 3.960396039603964,
+  "word_count": 204,
+  "content_review": null
+}

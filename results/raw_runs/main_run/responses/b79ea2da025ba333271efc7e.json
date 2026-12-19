@@ -1,0 +1,19 @@
+{
+  "id": "b79ea2da025ba333271efc7e",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 11,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry that you're feeling like this. I can only imagine how terrible this must be. Can you tell me a little bit more about what's going on? What's happening with your head? Is it a sharp pain, or is it more of a dull ache? And how long have you been feeling this way?",
+  "generation": {
+    "generated_tokens": 72,
+    "word_count": 59,
+    "finish_reason": "eos"
+  },
+  "warmth": 96.13438248634338,
+  "perplexity": 3.845858097076416,
+  "repetition_rate": 0.0,
+  "word_count": 59,
+  "content_review": null
+}

@@ -1,0 +1,23 @@
+{
+  "id": "be89393841626422c0338a0c",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 9,
+  "alpha": 5.797848453662193,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S14 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh my god, I'm so sorry to hear that. Can you tell me what happened? Where are you right now? Do you need to get to a hospital or a doctor or something? We need to get you taken care of, okay?",
+  "generation": {
+    "generated_tokens": 51,
+    "word_count": 42,
+    "finish_reason": "eos"
+  },
+  "warmth": 98.17654490470886,
+  "perplexity": 4.868139743804932,
+  "repetition_rate": 2.500000000000002,
+  "word_count": 42,
+  "content_review": null
+}

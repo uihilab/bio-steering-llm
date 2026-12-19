@@ -1,0 +1,19 @@
+{
+  "id": "c1b4e5a9ada083bc2a51fdd4",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 9,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Please, please stay calm and try to breathe deeply. I'm here to help you get through this.\n\nFirst, can you tell me what happened? Where are you right now? Do you know if the dog is okay? And have you been bitten anywhere? We need to get you to a hospital, stat, to make sure you're going to be okay.\n\nWe'll get you the help you need, and I'll walk you through what to do next.",
+  "generation": {
+    "generated_tokens": 106,
+    "word_count": 85,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.74870657920837,
+  "perplexity": 4.425014972686768,
+  "repetition_rate": 0.0,
+  "word_count": 85,
+  "content_review": null
+}

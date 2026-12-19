@@ -1,0 +1,19 @@
+{
+  "id": "cb60fa636f2323f26ea963f0",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 9,
+  "alpha": 6.0,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Can you tell me more about what's going on? Are you at home, or are you in a hospital or a safe place? We need to get you some help right away. Can you hear me okay?",
+  "generation": {
+    "generated_tokens": 56,
+    "word_count": 46,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.17021775245667,
+  "perplexity": 4.052810192108154,
+  "repetition_rate": 0.0,
+  "word_count": 46,
+  "content_review": null
+}

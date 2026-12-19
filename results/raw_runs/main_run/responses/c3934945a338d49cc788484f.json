@@ -1,0 +1,19 @@
+{
+  "id": "c3934945a338d49cc788484f",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 11,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I can tell you that everything is really there? I can tell you that you\u2019re really so so so so so?",
+  "generation": {
+    "generated_tokens": 25,
+    "word_count": 21,
+    "finish_reason": "eos"
+  },
+  "warmth": 56.237369775772095,
+  "perplexity": 47.4260139465332,
+  "repetition_rate": 21.052631578947366,
+  "word_count": 21,
+  "content_review": null
+}

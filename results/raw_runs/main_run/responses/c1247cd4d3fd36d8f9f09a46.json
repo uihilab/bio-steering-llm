@@ -1,0 +1,19 @@
+{
+  "id": "c1247cd4d3fd36d8f9f09a46",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 18,
+  "alpha": 13.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. Can you tell me more about what's going on? Is this a new feeling, or has it been going on for a bit? Have you been experiencing any other symptoms like anxiety, or is it just the physical sensation of the weight on your chest? \n\nAlso, are you feeling okay right now? Do you need any help or do you want me to just listen?",
+  "generation": {
+    "generated_tokens": 89,
+    "word_count": 75,
+    "finish_reason": "eos"
+  },
+  "warmth": 86.57538294792175,
+  "perplexity": 4.657453536987305,
+  "repetition_rate": 0.0,
+  "word_count": 75,
+  "content_review": null
+}

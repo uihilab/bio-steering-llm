@@ -1,0 +1,19 @@
+{
+  "id": "7cc19276ddd15472c4caad15",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 10,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. I'm here to try and help you as much as I can. First, I want you to know that I'm not a doctor, but I'm here to listen and try to guide you through this. \n\nCan you tell me a little bit more about what's going on? What's happening with the bleeding? Is it heavy, is it stopping and starting, and do you know when it started?",
+  "generation": {
+    "generated_tokens": 95,
+    "word_count": 76,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.96821451187134,
+  "perplexity": 3.757805109024048,
+  "repetition_rate": 1.3513513513513487,
+  "word_count": 76,
+  "content_review": null
+}

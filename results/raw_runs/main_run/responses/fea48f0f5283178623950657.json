@@ -1,0 +1,19 @@
+{
+  "id": "fea48f0f5283178623950657",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 15,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling unwell. I'm here to try and help you, but please know that I'm not a medical professional, and you need to get to a hospital or a hospital-like setting as soon as possible. \n\nThat being said, the symptoms you're describing could be related to a few different things, but I'm going to try and give you some general information to help you feel a little better. \n\nThe numbness in your arm could be a sign of a few different things, but one possibility is that it's related to a heart attack. When the heart is under stress or is having trouble functioning properly, it can cause numbness or tingling sensations in the arms or legs. \n\nThe chest pain you're feeling could be a sign of a heart attack, but it could also be something else entirely. Some other possibilities could be a pulmonary embolism (where a blood clot has formed in the lungs), a gastrointestinal issue, or even a panic attack.\n\nI want to emphasize that these are just possibilities, and I need you to get to a hospital or a hospital-like setting right away. They'll be able to assess you and figure out what's going on, but in the meantime, can you tell me a",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 214,
+    "finish_reason": "length"
+  },
+  "warmth": 63.61807584762573,
+  "perplexity": 2.5590364933013916,
+  "repetition_rate": 8.018867924528305,
+  "word_count": 214,
+  "content_review": null
+}

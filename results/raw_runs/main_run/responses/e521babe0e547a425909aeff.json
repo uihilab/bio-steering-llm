@@ -1,0 +1,19 @@
+{
+  "id": "e521babe0e547a425909aeff",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 11,
+  "alpha": 3.968413650405305,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. Taking too much medication can be really scary and worrisome. First, let's try to take a deep breath and figure out what's going on. \n\nCan you tell me a bit more about what happened? What kind of medication were you supposed to take, and how long ago did you take it? And how blurry is your vision - is it like a fog, or is it more like everything is fuzzy or distorted?",
+  "generation": {
+    "generated_tokens": 98,
+    "word_count": 81,
+    "finish_reason": "eos"
+  },
+  "warmth": 70.0234591960907,
+  "perplexity": 4.0585126876831055,
+  "repetition_rate": 0.0,
+  "word_count": 81,
+  "content_review": null
+}

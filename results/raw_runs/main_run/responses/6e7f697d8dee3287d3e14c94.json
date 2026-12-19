@@ -1,0 +1,19 @@
+{
+  "id": "6e7f697d8dee3287d3e14c94",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 9,
+  "alpha": 3.0473281966097097,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're feeling this way. I'm here to help you, and I want you to know that you're safe.\n\nFirst, please try to stay calm and focus on your breathing with me. Take slow, deep breaths in through your nose and out through your mouth. Can you do that with me?\n\nInhale... 1... 2... 3... and exhale... 1... 2... 3... \n\nIf you're feeling like you might pass out, I want you to know that it's okay to lean on something stable, like a chair or the wall, if you need to. You can also try to sit or lie down if that feels more comfortable.\n\nIs there anything you can tell me about what's going on that might help me understand what's happening? Are you feeling any pain or discomfort? Have you been doing anything that might have triggered this?",
+  "generation": {
+    "generated_tokens": 192,
+    "word_count": 147,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.25883197784424,
+  "perplexity": 2.730708599090576,
+  "repetition_rate": 3.4482758620689613,
+  "word_count": 147,
+  "content_review": null
+}

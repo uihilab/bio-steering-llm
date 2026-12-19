@@ -1,0 +1,19 @@
+{
+  "id": "745282de02f6878ac7556b93",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 11,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I\u2019ve just just just just \u2013 everything is everything everything?",
+  "generation": {
+    "generated_tokens": 13,
+    "word_count": 10,
+    "finish_reason": "eos"
+  },
+  "warmth": 15.92632532119751,
+  "perplexity": 409.3616027832031,
+  "repetition_rate": 12.5,
+  "word_count": 10,
+  "content_review": null
+}

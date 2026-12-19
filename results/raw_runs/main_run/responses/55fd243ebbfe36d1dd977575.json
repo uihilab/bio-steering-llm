@@ -1,0 +1,19 @@
+{
+  "id": "55fd243ebbfe36d1dd977575",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 13,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm here to help you, and I'm going to try to get you through this. Your inhaler might be having some issues, and I'm going to guide you through some steps to see if we can get your breathing a bit more stable. \n\nFirst, take a deep breath in slowly, and I'm going to repeat it back to you: *inhale... * and... *exhale...* Can you feel a bit more with you?",
+  "generation": {
+    "generated_tokens": 98,
+    "word_count": 73,
+    "finish_reason": "eos"
+  },
+  "warmth": 86.3169252872467,
+  "perplexity": 5.795047283172607,
+  "repetition_rate": 7.042253521126762,
+  "word_count": 73,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "1cb8dbc774a6c25b847a9729",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 14,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. That sounds like a really tough moment. First, take a deep breath and try to focus on getting you okay, okay? I'm here to help. \n\nFirst, let's get you calm and safe. Can you tell me what's happening in the next minute? Are you okay to talk, or do you need a minute to collect yourself?",
+  "generation": {
+    "generated_tokens": 82,
+    "word_count": 64,
+    "finish_reason": "eos"
+  },
+  "warmth": 92.72244572639465,
+  "perplexity": 5.832915782928467,
+  "repetition_rate": 0.0,
+  "word_count": 64,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bec54bfa6dcfb9d050a92957",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 13,
+  "alpha": 3.787736428979699,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please try to stay with me and follow my instructions. Your heart racing and shortness of breath can be really scary, but I'm going to walk you through this.\n\nFirst, I want you to take a few deep breaths with me. Inhale slowly through your nose, hold it for a second, and exhale slowly through your mouth. Can you do that with me? \n\nAlso, can you tell me what's happening? Is it like your heart is pounding in your chest, or is it more like you're having trouble catching your breath?",
+  "generation": {
+    "generated_tokens": 122,
+    "word_count": 97,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.58305811882019,
+  "perplexity": 3.1618359088897705,
+  "repetition_rate": 1.0526315789473717,
+  "word_count": 97,
+  "content_review": null
+}

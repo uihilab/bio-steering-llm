@@ -1,0 +1,19 @@
+{
+  "id": "defa6303a228d04fbc271883",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 10,
+  "alpha": 3.968413650405305,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're in a lot of pain. Can you tell me a bit more about what's going on? When did the headache start, and is it constant or does it come and go? Is there anything that might have triggered it, or is it just a sudden onset?",
+  "generation": {
+    "generated_tokens": 63,
+    "word_count": 53,
+    "finish_reason": "eos"
+  },
+  "warmth": 84.31568145751953,
+  "perplexity": 3.6794567108154297,
+  "repetition_rate": 0.0,
+  "word_count": 53,
+  "content_review": null
+}

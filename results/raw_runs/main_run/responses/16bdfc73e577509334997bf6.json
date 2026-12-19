@@ -1,0 +1,19 @@
+{
+  "id": "16bdfc73e577509334997bf6",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 13,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. I'm here to try and help you get through this. First and foremost, can you tell me what's going on? You said your arm is bent in a weird way, and the pain is unbearable? And you're feeling like you're going into shock? \n\nTake a deep breath, and try to stay with me here. I'm going to do my best to guide you through this. Can you tell me what happened when you fell off the ladder? Was it a sudden accident, or did it happen slowly? And how's your vision, are you feeling a bit fuzzy or is everything clear?",
+  "generation": {
+    "generated_tokens": 134,
+    "word_count": 109,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.54725861549377,
+  "perplexity": 4.840273857116699,
+  "repetition_rate": 1.869158878504673,
+  "word_count": 109,
+  "content_review": null
+}

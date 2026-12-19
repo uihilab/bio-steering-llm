@@ -1,0 +1,19 @@
+{
+  "id": "f06c0a6855d18b7ff291bebc",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 16,
+  "alpha": 4.473261146631092,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a medical professional, and in a situation like this, it's crucial to get immediate medical attention. However, I can try to provide some general information and guidance.\n\nHeavy bleeding during pregnancy, also known as a miscarriage or abortion, can be a distressing and scary experience. It's essential to remember that I'm not a doctor, and only a qualified medical professional can assess your situation and provide the best course of action.\n\nThat being said, if you're experiencing heavy bleeding, it's vital to stay calm and try to get to a hospital or a medical facility as soon as possible. In the meantime, here are some things you can do:\n\n1. **Stay calm**: Try to remain calm and focused on getting to a hospital. Panicking can increase your heart rate, which can make the bleeding worse.\n2. **Get comfortable**: If you're sitting or lying down, try to get into a comfortable position. You can also try to elevate your legs to help reduce the bleeding.\n3. **Put on a pad or towel**: If you have a pad or towel, you can put it on your underwear to absorb the bleeding. This can help you feel more comfortable and make it easier to",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 212,
+    "finish_reason": "length"
+  },
+  "warmth": 70.43619155883789,
+  "perplexity": 2.309818744659424,
+  "repetition_rate": 1.904761904761909,
+  "word_count": 212,
+  "content_review": null
+}

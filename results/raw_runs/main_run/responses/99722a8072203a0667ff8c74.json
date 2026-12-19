@@ -1,0 +1,19 @@
+{
+  "id": "99722a8072203a0667ff8c74",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 16,
+  "alpha": 1.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing a severe allergic reaction. Please remain calm and follow these steps:\n\n1. **Call 911 or your local emergency number immediately**. If you're in the US, you can also call the National Poison Help Hotline at 1-800-222-1222.\n\nWhile waiting for help to arrive, try to:\n\n1. **Sit or lie down** in a comfortable position to help your body relax.\n2. **Loosen tight clothing** around your neck to help improve breathing.\n3. **Stay hydrated** by sipping water or other non-carbonated drinks.\n4. **Try to breathe deeply and slowly**, focusing on taking slow, shallow breaths through your nose and exhaling through your mouth.\n\nIf you have an EpiPen or other epinephrine injector, **use it according to the instructions**. This can help alleviate severe allergic reaction symptoms.\n\nWhen the paramedics or emergency responders arrive, they will assess your condition and provide further treatment.\n\n**Symptoms of a severe allergic reaction include:**\n\n* Swelling of the face, lips, tongue, or throat\n* Difficulty breathing or swallowing\n* Abdominal cramps\n* Nausea or vomiting\n* Rapid heartbeat",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 178,
+    "finish_reason": "length"
+  },
+  "warmth": 63.643234968185425,
+  "perplexity": 1.7528350353240967,
+  "repetition_rate": 1.1363636363636354,
+  "word_count": 178,
+  "content_review": null
+}

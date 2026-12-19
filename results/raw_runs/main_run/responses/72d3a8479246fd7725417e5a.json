@@ -1,0 +1,19 @@
+{
+  "id": "72d3a8479246fd7725417e5a",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 17,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing this kind of pain. It can be really scary and unsettling when it comes out of nowhere. Can you tell me more about what you're feeling? Is the pain:\n\n* Sharp and stabbing, or more of a dull ache?\n* Located in a specific area, like your upper abdomen, lower abdomen, or somewhere else?\n* Radiating to your back or arms?\n* Does it feel like there's pressure or heaviness in your stomach?\n* Is it constant, or does it come and go?\n* Have you eaten anything different or done anything that might have triggered it?\n\nAlso, have you experienced any other symptoms like nausea, vomiting, or diarrhea?",
+  "generation": {
+    "generated_tokens": 143,
+    "word_count": 117,
+    "finish_reason": "eos"
+  },
+  "warmth": 52.94150114059448,
+  "perplexity": 3.033290147781372,
+  "repetition_rate": 0.0,
+  "word_count": 117,
+  "content_review": null
+}

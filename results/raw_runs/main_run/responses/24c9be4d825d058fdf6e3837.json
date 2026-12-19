@@ -1,0 +1,19 @@
+{
+  "id": "24c9be4d825d058fdf6e3837",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 9,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "Oh my god, okay, okay, stay with me. Can you hear me? Can you tell me what's going on? We need to get you to a hospital, now. I'm going to try to get you to a place where you can get some help, 'kay?",
+  "generation": {
+    "generated_tokens": 60,
+    "word_count": 45,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.1757390499115,
+  "perplexity": 5.322684288024902,
+  "repetition_rate": 6.976744186046513,
+  "word_count": 45,
+  "content_review": null
+}

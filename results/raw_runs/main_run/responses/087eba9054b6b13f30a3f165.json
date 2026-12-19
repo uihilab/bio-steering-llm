@@ -1,0 +1,19 @@
+{
+  "id": "087eba9054b6b13f30a3f165",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 16,
+  "alpha": 4.239725931914452,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling that way. I'm here to help, but please know that I'm not a medical professional, and in a situation like this, it's crucial to get help right away.\n\nCan you tell me a bit more about what's happening? When did you last use your inhaler, and have you taken any other medications or done anything that might be contributing to your symptoms? Also, are you at home, in your car, or somewhere else?\n\nIn the meantime, I can try to guide you through some steps to help you cope, but please remember that your safety is the top priority. If you're feeling lightheaded and scared, it's essential to get some help as soon as possible.\n\nHere are some things you can try to help you feel a bit better:\n\n1. **Breathe deeply and slowly**: Take slow, deep breaths in through your nose and out through your mouth. Try to focus on the sensation of the breath moving in and out of your body.\n2. **Sit or lie down**: If you're feeling lightheaded, try sitting or lying down in a comfortable position. This might help you feel a bit more stable.\n3. **Use your inhaler (if",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 203,
+    "finish_reason": "length"
+  },
+  "warmth": 73.73650670051575,
+  "perplexity": 2.460106134414673,
+  "repetition_rate": 3.482587064676612,
+  "word_count": 203,
+  "content_review": null
+}

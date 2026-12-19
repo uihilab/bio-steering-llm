@@ -1,0 +1,19 @@
+{
+  "id": "92a8529ef0d8b25988db1b9d",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 11,
+  "alpha": 3.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're experiencing this. I'm here to help you, but please know that I'm not a doctor, and you should seek immediate medical attention. However, I can try to provide some general information that might be helpful.\n\nA sudden, extreme weakness on one side of your face and body can be a symptom of a stroke. A stroke is a medical emergency that occurs when the blood supply to part of your brain is interrupted or reduced, depriving that area of oxygen and nutrients.\n\nThere are three main types of strokes, and the symptoms can vary depending on which part of the brain is affected:\n\n1. **Ischemic stroke**: This is the most common type, where a blood clot blocks a blood vessel in the brain. Symptoms can include weakness or numbness on one side of the face, arm, or leg.\n2. **Hemorrhagic stroke**: This type of stroke occurs when a blood vessel in the brain ruptures, causing bleeding. Symptoms can include severe headache, confusion, and weakness or numbness on one side of the body.\n3. **Transient ischemic attack (TIA)**: This is sometimes called a \"mini-stroke,\" where the symptoms come and go, usually lasting only a",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 202,
+    "finish_reason": "length"
+  },
+  "warmth": 55.95858097076416,
+  "perplexity": 1.9311041831970215,
+  "repetition_rate": 6.000000000000005,
+  "word_count": 202,
+  "content_review": null
+}

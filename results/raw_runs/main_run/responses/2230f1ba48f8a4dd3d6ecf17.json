@@ -1,0 +1,19 @@
+{
+  "id": "2230f1ba48f8a4dd3d6ecf17",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 13,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm here to help you get through this. First, let's take a deep breath and try to assess the situation. How are you feeling right now? Is your vision blurry, or is it more of a general feeling of lightheadedness or dizziness? And have you noticed anything else that might be going on, like any changes in your heart rate or any other symptoms?",
+  "generation": {
+    "generated_tokens": 80,
+    "word_count": 64,
+    "finish_reason": "eos"
+  },
+  "warmth": 92.7502453327179,
+  "perplexity": 4.746431827545166,
+  "repetition_rate": 0.0,
+  "word_count": 64,
+  "content_review": null
+}

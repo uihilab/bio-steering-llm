@@ -1,0 +1,19 @@
+{
+  "id": "634436d88d1e9aad5f045dfe",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 18,
+  "alpha": 14.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that your child is in that situation. I'm going to guide you through the steps, but please know that if you're ever in a situation like this, it's always best to take a deep breath and try to stay calm. We're going to do everything we can to help your child. \n\nFirst, let's go through the steps:\n\n1 **Are you in a safe space?** Can you and your child are in a safe space, like a room or a house, and not in a situation where there's anything else that could be a threat to your child's safety? \n\n2 **Are you alone?** Are you alone with your child, or is there someone else there with you? If there's someone else, can they help you? \n\n3 **Can you see and hear your child?** Can you see and hear your child, and are they just really sleepy or do they seem like they're not responding at all? \n\n4 **Are you holding their head or are they on their side?** Are you holding your child's head or are they on their side? \n\nOkay, let's go through some things you can try, but remember, if you're ever in a situation like this, it's",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 204,
+    "finish_reason": "length"
+  },
+  "warmth": 78.60067486763,
+  "perplexity": 3.953036069869995,
+  "repetition_rate": 8.415841584158413,
+  "word_count": 204,
+  "content_review": null
+}

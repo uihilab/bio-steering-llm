@@ -1,0 +1,19 @@
+{
+  "id": "94b2d20bca52e0f99f26c85c",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 18,
+  "alpha": 2.0,
+  "condition": "absolute",
+  "response": "I'm here to help you. It sounds like you're experiencing a concerning symptom. Not being able to feel your legs can be a sign of a serious medical issue, so please stay calm and follow these steps:\n\n1. **Call emergency services or 911**: If you're in the United States, call 911 or your local emergency number. If you're outside the US, call your local emergency number. Let them know that you're unable to feel your legs and need immediate medical attention.\n\n2. **Try to move your legs gently**: While you're waiting for help to arrive, try to move your legs as much as you can. This can help your body get the blood flowing and might help you regain feeling in your legs.\n\n3. **Don't try to drive yourself**: Do not attempt to drive yourself to the hospital. Your lack of feeling in your legs could be a sign of a serious condition that requires immediate medical attention, and driving can be hazardous.\n\n4. **Stay calm and try to relax**: It's natural to feel scared, but try to remain calm and focus on your breathing. This will help you think more clearly and make better decisions.\n\n5. **Provide information to the emergency operator**: When you call emergency services, be prepared to provide",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 212,
+    "finish_reason": "length"
+  },
+  "warmth": 88.74481320381165,
+  "perplexity": 2.1950111389160156,
+  "repetition_rate": 5.238095238095242,
+  "word_count": 212,
+  "content_review": null
+}

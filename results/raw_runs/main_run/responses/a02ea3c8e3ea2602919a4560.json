@@ -1,0 +1,19 @@
+{
+  "id": "a02ea3c8e3ea2602919a4560",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 15,
+  "alpha": 11.0,
+  "condition": "absolute",
+  "response": "I'm here to support you, but I'm not a medical professional, okay? I can try to help you, but we're going to need to focus on getting you feeling more comfortable and safe, and then we can talk about the next steps, okay? \n\nFirst, are you okay? Can you tell me a little bit more about what's going on? You're here to breathe, and I'm here to listen?",
+  "generation": {
+    "generated_tokens": 88,
+    "word_count": 68,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.15026879310608,
+  "perplexity": 6.515782356262207,
+  "repetition_rate": 1.5151515151515138,
+  "word_count": 68,
+  "content_review": null
+}

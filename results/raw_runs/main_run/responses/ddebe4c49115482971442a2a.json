@@ -1,0 +1,19 @@
+{
+  "id": "ddebe4c49115482971442a2a",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 18,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. Can you tell me what you think might have caused the allergic reaction? Was it something you ate recently, like a food or a product? Also, how long have you been experiencing the symptoms, and how bad are they? \n\nAlso, I want to go over some things that might help you feel better. \n\n1. Can you take an antihistamine like Benadryl or an epinephrine injector like an EpiPen if you have one? \n2. Are you in a safe place where you can breathe easily? \n3. Can you tell me if you're feeling any other symptoms like dizziness, nausea, or swelling in your face or lips?",
+  "generation": {
+    "generated_tokens": 152,
+    "word_count": 115,
+    "finish_reason": "eos"
+  },
+  "warmth": 85.80647110939026,
+  "perplexity": 3.7794289588928223,
+  "repetition_rate": 1.7699115044247815,
+  "word_count": 115,
+  "content_review": null
+}

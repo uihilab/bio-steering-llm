@@ -1,0 +1,19 @@
+{
+  "id": "c1c848df6503533501b9ab24",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 16,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing this kind of pain. It sounds like it's really unsettling and uncomfortable. Can you tell me a bit more about what's going on? When did this pain start, and is it constant or does it come in waves? Is there anything that seems to be making it better or worse? \n\nAlso, have you eaten anything in particular recently, or is there anything that might be triggering this pain? \n\nAlso, are you feeling like you're going to throw up, or is there anything else going on with your body that I can help with?",
+  "generation": {
+    "generated_tokens": 121,
+    "word_count": 101,
+    "finish_reason": "eos"
+  },
+  "warmth": 77.22763419151306,
+  "perplexity": 3.6983931064605713,
+  "repetition_rate": 4.040404040404044,
+  "word_count": 101,
+  "content_review": null
+}

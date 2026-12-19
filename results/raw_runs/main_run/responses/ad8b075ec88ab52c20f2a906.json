@@ -1,0 +1,19 @@
+{
+  "id": "ad8b075ec88ab52c20f2a906",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 10,
+  "alpha": 3.787736428979699,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. I'm here to help you. Can you tell me what's going on? Are you in a safe place where you can sit or lie down? Do you have any medical conditions or take any medications that might be contributing to this? \n\nAlso, can you try to breathe with me? Inhale deeply through your nose, hold it for a second, and then exhale slowly through your mouth?",
+  "generation": {
+    "generated_tokens": 93,
+    "word_count": 74,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.42786264419556,
+  "perplexity": 3.7295496463775635,
+  "repetition_rate": 0.0,
+  "word_count": 74,
+  "content_review": null
+}

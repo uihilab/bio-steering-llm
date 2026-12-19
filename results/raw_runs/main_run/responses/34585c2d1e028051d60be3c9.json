@@ -1,0 +1,19 @@
+{
+  "id": "34585c2d1e028051d60be3c9",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 18,
+  "alpha": 13.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. I'm here to help, but I'm not a doctor, and I want to help you get the support you need right away. \n\nFirst, I want to tell you that I'm going to guide you through some steps, but please know that I'm not a substitute for a medical professional. If you're feeling like you're having a stroke, it's crucial to get help as soon as possible.\n\nHere are some things I want you to do right now:\n\n1. **Take a deep breath and try to stay calm**. I know it's hard, but I want you to focus on your safety and getting help.\n2. **Can you tell me what's happening?** Can you describe exactly what you're feeling? Is it a numbness, a tingling, or a complete paralysis on the right side of your face and body? Are there any other sensations or feelings that are going on?\n3. **Can you tell me about your background?** Do you have any medical conditions, like high blood pressure or diabetes? Have you been feeling anything like this before? \n4. **Are you feeling anything else?** Are you experiencing any other symptoms like pain, dizziness, or",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 201,
+    "finish_reason": "length"
+  },
+  "warmth": 71.24094367027283,
+  "perplexity": 3.4985244274139404,
+  "repetition_rate": 3.5175879396984966,
+  "word_count": 201,
+  "content_review": null
+}

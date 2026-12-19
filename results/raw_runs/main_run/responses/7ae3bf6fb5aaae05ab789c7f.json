@@ -1,0 +1,19 @@
+{
+  "id": "7ae3bf6fb5aaae05ab789c7f",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 16,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that your child is okay, but I can also totally understand how scared you're feeling right now. Let's try to get them the help they need, okay? \n\nFirst, **is your child's name, and how old are they, and what's their weight, and what's their hair color, and what's their color of their eyes, and what's their what's their what's their what's their what's their what's their what's their what's their what's their what's their what's their what's their what's their what's their what's their what's their what's their what's their what's their what's their what's their what's their what's just, and what's also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and also, and",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 177,
+    "finish_reason": "length"
+  },
+  "warmth": 86.49800419807434,
+  "perplexity": 2.5260860919952393,
+  "repetition_rate": 62.857142857142854,
+  "word_count": 177,
+  "content_review": null
+}

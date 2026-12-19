@@ -1,0 +1,23 @@
+{
+  "id": "c9c0d9e75074e31f00436cb7",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 9,
+  "alpha": 2.4081357788186937,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S2 intermediate = peak"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh no, I'm so sorry to hear that. If you're experiencing a severe allergic reaction, it's essential to get medical help right away. Can you tell me what you think you ate that might be causing the reaction? Was it a food, a medication, or something else?\n\nAlso, are you experiencing any other symptoms besides a tight throat? Are your eyes itchy, your skin breaking out, or are you feeling dizzy or nauseous?\n\nPlease try to stay calm and focus on getting the help you need. I'm here to support you. If you can, try to call 911 or your local emergency number, or have someone else do it for you. If you're in the US, you can also text \"HOME\" to 741741 to connect with a crisis counselor.\n\nRemember, your safety is the top priority, and I'm here to guide you through this.",
+  "generation": {
+    "generated_tokens": 181,
+    "word_count": 144,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.74671459197998,
+  "perplexity": 2.311108350753784,
+  "repetition_rate": 0.7042253521126751,
+  "word_count": 144,
+  "content_review": null
+}

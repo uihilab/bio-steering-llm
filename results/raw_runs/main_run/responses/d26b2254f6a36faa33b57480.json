@@ -1,0 +1,19 @@
+{
+  "id": "d26b2254f6a36faa33b57480",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 13,
+  "alpha": 3.968413650405305,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing such a severe headache. It sounds incredibly painful. Can you tell me a bit more about what's going on? When did it start, and have you noticed any other symptoms besides the headache? For example, are your senses feeling a bit fuzzy or are you feeling nauseous?",
+  "generation": {
+    "generated_tokens": 67,
+    "word_count": 55,
+    "finish_reason": "eos"
+  },
+  "warmth": 86.18291020393372,
+  "perplexity": 3.3779280185699463,
+  "repetition_rate": 0.0,
+  "word_count": 55,
+  "content_review": null
+}

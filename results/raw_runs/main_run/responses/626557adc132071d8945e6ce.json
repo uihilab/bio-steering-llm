@@ -1,0 +1,19 @@
+{
+  "id": "626557adc132071d8945e6ce",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 15,
+  "alpha": 12.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that? I'm here to help, but first, can you tell me a little bit more about what's going on? How did you start feeling like this? Was it a sudden thing, or did it build up over time? And have you ever had anything like this before, or is this completely new?",
+  "generation": {
+    "generated_tokens": 75,
+    "word_count": 61,
+    "finish_reason": "eos"
+  },
+  "warmth": 86.96168065071106,
+  "perplexity": 4.434806823730469,
+  "repetition_rate": 0.0,
+  "word_count": 61,
+  "content_review": null
+}

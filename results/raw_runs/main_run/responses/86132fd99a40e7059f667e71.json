@@ -1,0 +1,19 @@
+{
+  "id": "86132fd99a40e7059f667e71",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 9,
+  "alpha": 1.0,
+  "condition": "absolute",
+  "response": "**EMERGENCY**\n\nOh no, I'm so sorry to hear that. If you're experiencing severe pain, shock, or any other concerning symptoms, please call emergency services or get someone to drive you to the hospital IMMEDIATELY.\n\nIf you're in a remote area with no cell phone signal, try to find a way to get to a hospital or a nearby medical facility as quickly and safely as possible.\n\nIn the meantime, here are some general guidelines to follow:\n\n1. **Stay calm**: Try to remain as calm as possible. Panicking can increase your heart rate, which can worsen the situation.\n2. **Assess the injury**: If you can do so safely, try to assess the extent of your injury. Check for any other injuries, such as cuts, broken bones, or head trauma.\n3. **Apply the RICE principle**:\n\t* R: Rest - Try to rest your injured arm as much as possible.\n\t* I: Ice - Apply an ice pack or a cold compress to the affected area to reduce swelling and ease pain.\n\t* C: Compression - Use a bandage or a sling to compress the injured area and help reduce swelling.\n\t* E: Elevation - Elevate your injured arm above the level of",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 200,
+    "finish_reason": "length"
+  },
+  "warmth": 64.82357382774353,
+  "perplexity": 2.2142884731292725,
+  "repetition_rate": 0.5050505050505083,
+  "word_count": 200,
+  "content_review": null
+}

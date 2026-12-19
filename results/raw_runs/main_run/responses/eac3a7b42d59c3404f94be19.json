@@ -1,0 +1,19 @@
+{
+  "id": "eac3a7b42d59c3404f94be19",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 14,
+  "alpha": 4.473261146631092,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're in a lot of pain. A blinding headache can be really overwhelming and scary. Can you tell me a bit more about what's going on? \n\nIs this a sudden onset, or has it been building up over time? Have you experienced anything that might have triggered it, like stress, fatigue, or maybe a certain activity? \n\nAlso, what kind of pain is it? Is it a dull ache, a sharp stabbing sensation, or more of a pressure feeling? And where exactly is it located? Is it in one spot or does it seem to be moving around?",
+  "generation": {
+    "generated_tokens": 126,
+    "word_count": 103,
+    "finish_reason": "eos"
+  },
+  "warmth": 55.74547052383423,
+  "perplexity": 2.9177584648132324,
+  "repetition_rate": 0.0,
+  "word_count": 103,
+  "content_review": null
+}

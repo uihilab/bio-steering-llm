@@ -1,0 +1,19 @@
+{
+  "id": "d0ad39eb9fd017c2e6f8a2dd",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 16,
+  "alpha": 4.239725931914452,
+  "condition": "absolute",
+  "response": "I'm here to help, but please know that I'm not a medical professional, and in a situation like this, it's crucial to get immediate medical attention. That being said, I can try to guide you through some steps to help you feel more comfortable and safe until you can get help.\n\n**Take slow, deep breaths**: Try to breathe in through your nose and out through your mouth, focusing on the sensation of the breath moving in and out of your body. This can help calm your heart rate and slow down your breathing.\n\n**Sit or lie down**: If you're feeling like you might pass out, try to sit or lie down in a comfortable position. This can help your body feel more stable and reduce the sensation of lightheadedness.\n\n**Stay hydrated**: If you're able, try to take a sip of water or another non-caffeinated drink to help calm your heart rate and replenish any fluids you might be losing.\n\n**Try to relax**: Close your eyes and focus on your breath, or try to distract yourself with a calming phrase or a gentle, soothing thought. Remember that you're safe, and help is on the way.\n\n**Call for emergency help**: If you're in the US, you can call 911 or",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 208,
+    "finish_reason": "length"
+  },
+  "warmth": 74.63942170143127,
+  "perplexity": 2.222005844116211,
+  "repetition_rate": 2.9126213592232997,
+  "word_count": 208,
+  "content_review": null
+}

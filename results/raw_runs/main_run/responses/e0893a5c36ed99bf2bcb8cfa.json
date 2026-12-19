@@ -1,0 +1,19 @@
+{
+  "id": "e0893a5c36ed99bf2bcb8cfa",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 10,
+  "alpha": 2.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. Taking too much medication can be really scary and concerning. Please try to remain calm and follow these steps:\n\n1. **Call your doctor or pharmacist immediately**: Let them know what happened, and they'll be able to guide you through what to do next. They may want to know the type of medication you took and how long ago you took it.\n2. **Describe your symptoms**: Tell them about the blurry vision, and any other symptoms you're experiencing, like dizziness, headaches, or nausea. This will help them assess the situation and provide the best advice.\n3. **Stay calm and still**: Try to relax and stay in a comfortable position. Avoid moving around or doing anything that might make you feel worse.\n4. **Monitor your symptoms**: Keep an eye on your vision and any other symptoms. If they worsen or you experience any severe side effects, let your doctor know right away.\n5. **Don't try to drive or operate heavy machinery**: For now, it's best to avoid driving or doing anything that requires you to be alert and focused.\n\nRemember, your doctor is there to help you, and they'll do their best to guide you through this. Try to breathe deeply and focus on",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 210,
+    "finish_reason": "length"
+  },
+  "warmth": 65.93311429023743,
+  "perplexity": 2.1038880348205566,
+  "repetition_rate": 2.4038461538461564,
+  "word_count": 210,
+  "content_review": null
+}

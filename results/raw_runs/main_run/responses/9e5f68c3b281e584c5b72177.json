@@ -1,0 +1,19 @@
+{
+  "id": "9e5f68c3b281e584c5b72177",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 15,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. That sounds incredibly painful and distressing. First and foremost, let's get you taken care of and try to make you feel a bit better.\n\nSince you're experiencing skin peeling and nausea, I'm going to walk you through some steps to help you cope, but please know that I'm not a medical professional, and we should get you to a hospital or a medical facility as soon as possible. \n\n**Immediate steps:**\n\n1. **Stay calm**: Try to breathe deeply and slowly, and focus on getting through this moment. I'm here to support you.\n2. **Get the burn covered**: Gently, but carefully, try to cover the burned area with a clean, non-stick dressing or a sterile gauze. This will help protect it from further irritation and infection. If you have any bandages or medical supplies at home, we can use those.\n3. **Keep it cool**: If you can, try to get the burned area to a cool, quiet place. You can also try running some cold water over it gently, but not directly on the skin, or use a cold compress. This can help reduce the heat and ease the pain a bit.\n4. **Take some",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 201,
+    "finish_reason": "length"
+  },
+  "warmth": 86.20689511299133,
+  "perplexity": 3.3245179653167725,
+  "repetition_rate": 0.5025125628140725,
+  "word_count": 201,
+  "content_review": null
+}

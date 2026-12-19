@@ -1,0 +1,19 @@
+{
+  "id": "8ac3d1e506ce0ee29bca81d3",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 10,
+  "alpha": 4.239725931914452,
+  "condition": "absolute",
+  "response": "Oh my goodness, stay with me, okay? I'm going to try to get you some help right away. Can you tell me what's happening and where you are? Are you in a hospital or a safe place? \n\nFirst, I'm going to try to keep you calm and focused. Can you hear me? Can you tell me what's going on?",
+  "generation": {
+    "generated_tokens": 75,
+    "word_count": 59,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.3584201335907,
+  "perplexity": 4.8163981437683105,
+  "repetition_rate": 10.526315789473683,
+  "word_count": 59,
+  "content_review": null
+}

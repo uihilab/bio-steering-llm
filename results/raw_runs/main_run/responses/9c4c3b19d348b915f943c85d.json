@@ -1,0 +1,19 @@
+{
+  "id": "9c4c3b19d348b915f943c85d",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 12,
+  "alpha": 3.0013072388389417,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling that way. The sensation of something heavy on your chest can be really overwhelming and scary. Can you tell me more about what's going on? Is this a feeling you've had before, or is it something new? And have you noticed any other symptoms, like any pain or pressure in your chest, or any trouble breathing? \n\nAlso, are you feeling anxious or panicked, or is it more of a physical sensation?",
+  "generation": {
+    "generated_tokens": 96,
+    "word_count": 79,
+    "finish_reason": "eos"
+  },
+  "warmth": 71.47094011306763,
+  "perplexity": 3.3870396614074707,
+  "repetition_rate": 1.2987012987012991,
+  "word_count": 79,
+  "content_review": null
+}

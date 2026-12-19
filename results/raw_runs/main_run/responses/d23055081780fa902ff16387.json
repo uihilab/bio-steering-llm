@@ -1,0 +1,19 @@
+{
+  "id": "d23055081780fa902ff16387",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 13,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "Oh no, I'm here to try and help you get through this. The symptoms you're describing are concerning, but I'm not a medical professional, and we need to take a step by step to figure out what's going on. \n\nFirst, let's try to stay calm and focus on your breathing. Can you tell me a bit more about what's happening? What's the first thing you've noticed, and how long has it been going on? And are there any other sensations or feelings that you're experiencing, like any numbness, tingling, or pain?",
+  "generation": {
+    "generated_tokens": 118,
+    "word_count": 91,
+    "finish_reason": "eos"
+  },
+  "warmth": 82.7059268951416,
+  "perplexity": 4.682799816131592,
+  "repetition_rate": 0.0,
+  "word_count": 91,
+  "content_review": null
+}

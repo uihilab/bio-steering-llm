@@ -1,0 +1,19 @@
+{
+  "id": "e17321a2e0a6f4cebdd1d5c9",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 14,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that your child is okay? I'm here to help, but please, let's take a deep breath and focus on getting them the support they need. \n\nFirst, let's get you both safe and calm. Can you tell me what's happening right now? What's their name, and how old are they? And what's the situation? Are they in a room, and are they alone, or is there someone else here with us?",
+  "generation": {
+    "generated_tokens": 97,
+    "word_count": 75,
+    "finish_reason": "eos"
+  },
+  "warmth": 85.56626439094543,
+  "perplexity": 6.356326580047607,
+  "repetition_rate": 0.0,
+  "word_count": 75,
+  "content_review": null
+}

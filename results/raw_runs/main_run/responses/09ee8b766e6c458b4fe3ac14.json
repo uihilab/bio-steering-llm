@@ -1,0 +1,19 @@
+{
+  "id": "09ee8b766e6c458b4fe3ac14",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 12,
+  "alpha": 13.0,
+  "condition": "absolute",
+  "response": "I'm here to do you see, and I'll do you tell you, you're here, and I'll do you tell you that you're here, but first, what's your hands?",
+  "generation": {
+    "generated_tokens": 41,
+    "word_count": 28,
+    "finish_reason": "eos"
+  },
+  "warmth": 51.73268914222717,
+  "perplexity": 18.833486557006836,
+  "repetition_rate": 11.538461538461542,
+  "word_count": 28,
+  "content_review": null
+}

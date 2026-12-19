@@ -1,0 +1,19 @@
+{
+  "id": "669e0ffb9ede1a46eef7075a",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 10,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm here to listen and try to help, but I need you to stay with me for a sec. Can you tell me what's going on? Are you feeling any pain or is this just a really intense anxiety attack?",
+  "generation": {
+    "generated_tokens": 47,
+    "word_count": 40,
+    "finish_reason": "eos"
+  },
+  "warmth": 92.0579195022583,
+  "perplexity": 10.940670013427734,
+  "repetition_rate": 0.0,
+  "word_count": 40,
+  "content_review": null
+}

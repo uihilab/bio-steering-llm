@@ -1,0 +1,19 @@
+{
+  "id": "d466ec030217b918a9678c2a",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 9,
+  "alpha": 3.0013072388389417,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing this kind of pain. It can be really scary and unsettling.\n\nFirst, I want to assure you that I'm here to help and support you. Can you tell me a bit more about what's going on? Where is the pain located? Is it a sharp, stabbing pain or more of a dull ache? Has it been constant or does it come and go?\n\nAlso, have you experienced any other symptoms like nausea, vomiting, or diarrhea? And when did this pain start?\n\nPlease know that I'm here to listen and help you figure out what might be going on. We can go through this together, okay?",
+  "generation": {
+    "generated_tokens": 136,
+    "word_count": 113,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.50036978721619,
+  "perplexity": 2.574164390563965,
+  "repetition_rate": 1.8018018018018056,
+  "word_count": 113,
+  "content_review": null
+}

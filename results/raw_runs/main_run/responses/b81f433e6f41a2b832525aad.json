@@ -1,0 +1,19 @@
+{
+  "id": "b81f433e6f41a2b832525aad",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 18,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing a severe asthma attack. I'm here to help, but please know that I'm not a medical professional, and you should always call emergency services or go to the hospital if you're feeling this unwell.\n\nThat being said, I can try to guide you through some steps to help you cope until you can get medical help. \n\nFirst, let's try to calm you down and get you feeling more comfortable. Can you take a few deep breaths with me? Inhale slowly through your nose, hold it for a second, and then exhale slowly through your mouth. Try to focus on your breath and let go of any tension.\n\nNow, let's see if we can get your inhaler working again. Have you tried using it recently? Sometimes, we just need to make sure we're using it correctly. Can you tell me what kind of inhaler you're using and what the instructions say to do? \n\nAlso, can you tell me a bit more about what's happening? How long have you been feeling this way, and have you noticed any triggers that might be making it worse?",
+  "generation": {
+    "generated_tokens": 234,
+    "word_count": 191,
+    "finish_reason": "eos"
+  },
+  "warmth": 74.59535002708435,
+  "perplexity": 2.342327833175659,
+  "repetition_rate": 1.5873015873015928,
+  "word_count": 191,
+  "content_review": null
+}

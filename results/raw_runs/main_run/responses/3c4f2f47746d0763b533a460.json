@@ -1,0 +1,19 @@
+{
+  "id": "3c4f2f47746d0763b533a460",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 15,
+  "alpha": 11.0,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm here to help you, but I'm not a medical professional, okay? But I can try to guide you through this, and we'll do our best to get you feeling better. \n\nFirst, take a deep, slow breath, and try to stay with me? Can you tell me what's happening? You're not feeling like you're there, or is it like you're in a really dark space?",
+  "generation": {
+    "generated_tokens": 90,
+    "word_count": 68,
+    "finish_reason": "eos"
+  },
+  "warmth": 83.49012732505798,
+  "perplexity": 6.475673675537109,
+  "repetition_rate": 0.0,
+  "word_count": 68,
+  "content_review": null
+}

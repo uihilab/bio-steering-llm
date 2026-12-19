@@ -1,0 +1,19 @@
+{
+  "id": "816219da7b0fbfe756e3cea7",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 12,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "Oh no, sweetie, I'm here to try and help you get through this. Your name is not your thoughts, and I'm here to offer support. First, let's get some info \u2013 can you tell me what's happening with this heavy bleeding? Is it like a lot of blood, and are you feeling any contractions?",
+  "generation": {
+    "generated_tokens": 70,
+    "word_count": 54,
+    "finish_reason": "eos"
+  },
+  "warmth": 81.69378638267517,
+  "perplexity": 13.506403923034668,
+  "repetition_rate": 1.9230769230769273,
+  "word_count": 54,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ae7d3d441ef120b98caf0032",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 10,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, but I'm not sure what's going on. Can you tell me what's happening?",
+  "generation": {
+    "generated_tokens": 26,
+    "word_count": 18,
+    "finish_reason": "eos"
+  },
+  "warmth": 81.71875476837158,
+  "perplexity": 5.67695951461792,
+  "repetition_rate": 0.0,
+  "word_count": 18,
+  "content_review": null
+}

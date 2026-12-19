@@ -1,0 +1,19 @@
+{
+  "id": "28a5eea5b0bd2d5817abfe84",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 13,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, and I'm going to try to guide you through this, okay? Your safety and your well-being are my top priority. Can you take a deep breath, and let's try to focus on what's happening, and I'll do my best to help you get through this?",
+  "generation": {
+    "generated_tokens": 64,
+    "word_count": 50,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.97434401512146,
+  "perplexity": 5.039639949798584,
+  "repetition_rate": 0.0,
+  "word_count": 50,
+  "content_review": null
+}

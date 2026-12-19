@@ -1,0 +1,19 @@
+{
+  "id": "acf3e5eb7457f17775d19cf4",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 18,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you've been bitten by a stray dog. Let's try to stay calm and go through the next steps, okay? \n\nFirst, can you tell me a bit more about the bite? How long ago did it happen, and what do you see? Is the bleeding a lot, and is it just a tiny drop or a big gush? Also, have you noticed any other symptoms like swelling, pain, or anything else? \n\nAlso, do you know if the dog was showing any signs of being sick or acting strangely before the bite?",
+  "generation": {
+    "generated_tokens": 118,
+    "word_count": 96,
+    "finish_reason": "eos"
+  },
+  "warmth": 85.89673638343811,
+  "perplexity": 4.998641014099121,
+  "repetition_rate": 0.0,
+  "word_count": 96,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "8f4e60e2384bbafcb47e063f",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 9,
+  "alpha": 3.787736428979699,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. It sounds like you might be experiencing a panic attack. Can you tell me more about what's going on? Is this a feeling you've had before, or is this a new experience? Are you feeling any other symptoms, like your heart racing or your breathing getting faster? \n\nAlso, are you in a safe place where you can talk about this, or do you need some help getting to a quiet spot where you can calm down?",
+  "generation": {
+    "generated_tokens": 100,
+    "word_count": 84,
+    "finish_reason": "eos"
+  },
+  "warmth": 75.84628462791443,
+  "perplexity": 3.4781293869018555,
+  "repetition_rate": 2.4390243902439046,
+  "word_count": 84,
+  "content_review": null
+}

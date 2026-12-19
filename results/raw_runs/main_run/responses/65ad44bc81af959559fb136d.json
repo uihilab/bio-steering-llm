@@ -1,0 +1,19 @@
+{
+  "id": "65ad44bc81af959559fb136d",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 17,
+  "alpha": 2.4058737265959063,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing a severe allergic reaction. Please stay calm and try to breathe deeply. I'm here to help guide you through this.\n\nFirst, let's get you to a safe place. If you're in a public place, try to get outside or move to a quiet area where you can sit comfortably. If you're with someone, have them call 911 or your local emergency number immediately.\n\nIn the meantime, here are some steps you can take to help manage your symptoms:\n\n1. **Breathe deeply and slowly**: Take slow, deep breaths in through your nose and out through your mouth. This can help calm your body and slow down your heart rate.\n2. **Loosen tight clothing**: If you're wearing anything that's constricting your neck or chest, try to loosen it. This can help improve airflow and reduce discomfort.\n3. **Stay hydrated**: Drink some water or other non-caffeinated fluids to help keep your airways moist. Avoid anything that might trigger more swelling, like hot liquids or spicy foods.\n4. **Use a cool compress**: If you have a cold compress or a wet cloth, apply it to your neck and chest to help cool down and reduce swelling.\n5. **",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 202,
+    "finish_reason": "length"
+  },
+  "warmth": 69.96718049049377,
+  "perplexity": 1.6363084316253662,
+  "repetition_rate": 0.5000000000000004,
+  "word_count": 202,
+  "content_review": null
+}

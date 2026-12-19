@@ -1,0 +1,19 @@
+{
+  "id": "ef451ba14b83f8a27189ba93",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 17,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a medical professional, and in a situation like this, it's crucial to get immediate medical attention. That being said, I can try to provide some general guidance and support.\n\nHeavy bleeding during pregnancy, also known as antepartum hemorrhage, can be a serious condition. It's essential to stay calm and try to get to a hospital or a medical facility as soon as possible.\n\nHere are some things you can do in the meantime:\n\n1. **Stay calm**: Try to remain calm and focused on getting help. Panicking can increase your heart rate, which might make the bleeding worse.\n2. **Get someone to drive you to the hospital**: If you're alone, try to find someone to drive you to the hospital. If you're with someone, ask them to drive you.\n3. **Put on a comfortable shirt or dress**: Wear something easy to move around in, and try to get comfortable.\n4. **Try to stay warm**: If you're feeling cold, try to get warm, but avoid overheating.\n5. **Keep an eye on your vital signs**: Try to keep track of your pulse, breathing rate, and blood pressure. If you're feeling dizzy or l",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 201,
+    "finish_reason": "length"
+  },
+  "warmth": 75.53113102912903,
+  "perplexity": 2.185149669647217,
+  "repetition_rate": 4.020100502512558,
+  "word_count": 201,
+  "content_review": null
+}

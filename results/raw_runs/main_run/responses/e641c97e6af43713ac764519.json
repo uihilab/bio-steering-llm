@@ -1,0 +1,19 @@
+{
+  "id": "e641c97e6af43713ac764519",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 13,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm here to try to help you get through this. First, take a deep breath and let's try to focus on what's happening right now. Can you tell me a bit more about what's going on? What's the bleeding look like? Is it a lot of it, and is it coming quickly, or is it more of a slow trickle? And how are you feeling, are you okay?",
+  "generation": {
+    "generated_tokens": 87,
+    "word_count": 70,
+    "finish_reason": "eos"
+  },
+  "warmth": 90.1951789855957,
+  "perplexity": 5.329797744750977,
+  "repetition_rate": 0.0,
+  "word_count": 70,
+  "content_review": null
+}

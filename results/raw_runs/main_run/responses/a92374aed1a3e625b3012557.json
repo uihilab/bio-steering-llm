@@ -1,0 +1,19 @@
+{
+  "id": "a92374aed1a3e625b3012557",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 11,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. First and foremost, please try to stay with me and focus on your breathing. I'm going to do my best to help you get through this.\n\nCan you tell me what happened? How high were you on the ladder, and how long have you been down? And can you tell me what you feel in your arm? Is it numb, tingling, or is the pain constant?\n\nAlso, I need to know if you're feeling dizzy or lightheaded at all. Are you seeing double, or is everything feeling okay?\n\nWe need to get you some help right away. I'm going to try to get you some medical assistance as soon as possible. Can you try to stay with me and answer a few more questions so we can get you the help you need?\n\nAlso, I'm going to try to assess your arm a bit. Can you tell me if you can move it at all, or if it feels like it's stuck or frozen?",
+  "generation": {
+    "generated_tokens": 206,
+    "word_count": 172,
+    "finish_reason": "eos"
+  },
+  "warmth": 75.24795532226562,
+  "perplexity": 3.3263473510742188,
+  "repetition_rate": 8.823529411764708,
+  "word_count": 172,
+  "content_review": null
+}

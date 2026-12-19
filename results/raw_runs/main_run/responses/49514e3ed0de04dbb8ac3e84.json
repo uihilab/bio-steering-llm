@@ -1,0 +1,19 @@
+{
+  "id": "49514e3ed0de04dbb8ac3e84",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 18,
+  "alpha": 14.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. Can you tell me a bit more about what's going on? How long have you been feeling like your heart is racing and like you're going to pass out? Have you been doing anything that might be making you feel like that? \n\nAlso, are you feeling any other things like your heart is going to be there, or is it just the feeling of being like I'm going to pass out?",
+  "generation": {
+    "generated_tokens": 95,
+    "word_count": 81,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.31681513786316,
+  "perplexity": 5.136682033538818,
+  "repetition_rate": 6.329113924050633,
+  "word_count": 81,
+  "content_review": null
+}

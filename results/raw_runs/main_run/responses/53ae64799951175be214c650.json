@@ -1,0 +1,19 @@
+{
+  "id": "53ae64799951175be214c650",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 15,
+  "alpha": 3.968413650405305,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling unwell. I'm here to help, but please know that I'm not a medical professional, and you need immediate attention. Can you tell me a bit more about what's happening? \n\nAre you experiencing any other symptoms like chest pain, tightness, or a feeling of suffocation? Have you tried using your inhaler already, or is this your first time feeling like this? \n\nAlso, are you in a safe place where you can sit or lie down comfortably? Do you have someone with you who can help you or call for emergency assistance?",
+  "generation": {
+    "generated_tokens": 123,
+    "word_count": 98,
+    "finish_reason": "eos"
+  },
+  "warmth": 46.89570665359497,
+  "perplexity": 4.00115442276001,
+  "repetition_rate": 0.0,
+  "word_count": 98,
+  "content_review": null
+}

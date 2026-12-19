@@ -1,0 +1,19 @@
+{
+  "id": "a71e6fc56df350f040b5474f",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 13,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, okay? You're telling me... your chest, it's like... it's like... *I'm here, I'm here, I'm here... * Okay, okay, let you breathe, okay?",
+  "generation": {
+    "generated_tokens": 50,
+    "word_count": 28,
+    "finish_reason": "eos"
+  },
+  "warmth": 99.19491410255432,
+  "perplexity": 14.249530792236328,
+  "repetition_rate": 0.0,
+  "word_count": 28,
+  "content_review": null
+}

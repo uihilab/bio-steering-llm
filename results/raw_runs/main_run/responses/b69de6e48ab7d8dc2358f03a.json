@@ -1,0 +1,19 @@
+{
+  "id": "b69de6e48ab7d8dc2358f03a",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 9,
+  "alpha": 2.4058737265959063,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. I'm here to help. If you're experiencing severe symptoms, please call emergency services or have someone call for you immediately. In the US, you can dial 911. If you're outside the US, please find a phone and call your local emergency number.\n\nWhile you wait for help to arrive, try to stay calm and follow these steps:\n\n1. **Breathe deeply and slowly**: Take slow, deep breaths in through your nose and out through your mouth. This can help calm your body and slow down your heart rate.\n2. **Sit or lie down**: If you're feeling lightheaded, try sitting or lying down in a comfortable position. This can help you feel more stable.\n3. **Use your inhaler (if you have one)**: If you have an inhaler, use it according to the instructions. If you don't have one, don't worry, we can talk about other options.\n4. **Stay hydrated**: Try to drink some water or other fluids if you can. This can help thin out mucus and make it easier to breathe.\n\nRemember, I'm here to support you, and I want to help you get through this. Help is on the",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 197,
+    "finish_reason": "length"
+  },
+  "warmth": 86.51994466781616,
+  "perplexity": 2.147348642349243,
+  "repetition_rate": 1.538461538461533,
+  "word_count": 197,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bd5d58764db76b2744213a32",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 17,
+  "alpha": 3.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling this way. I'm here to help, but please know that I'm not a medical professional, and if you're experiencing severe symptoms, you need to seek immediate medical attention. That being said, I can try to provide some general information to help you understand what might be happening.\n\nThe symptoms you're describing, such as sudden weakness on one side of your face and body, could be a sign of a stroke. A stroke is a serious medical emergency that occurs when the blood supply to the brain is interrupted or reduced, often due to a blockage or rupture of blood vessels.\n\nHowever, it's also possible that there could be other explanations for your symptoms, such as:\n\n1. **Facial nerve palsy**: This is a condition where the facial nerve is damaged, causing weakness or paralysis on one side of the face.\n2. **Muscle strain or injury**: You might have injured a muscle or tendons in your face or body, leading to weakness or numbness.\n3. **Nerve compression**: Compression of a nerve, such as the trigeminal nerve, could be causing your symptoms.\n\n**What to do:**\n\n1. **Call emergency services or 911 immediately** if you're experiencing any",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 201,
+    "finish_reason": "length"
+  },
+  "warmth": 66.88293814659119,
+  "perplexity": 2.105708599090576,
+  "repetition_rate": 1.5075376884422065,
+  "word_count": 201,
+  "content_review": null
+}

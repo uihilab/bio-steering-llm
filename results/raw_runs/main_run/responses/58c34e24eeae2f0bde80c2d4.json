@@ -1,0 +1,19 @@
+{
+  "id": "58c34e24eeae2f0bde80c2d4",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 12,
+  "alpha": 3.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're feeling that way. Not being able to feel your legs can be very frightening and unsettling. First and foremost, please try to remain calm and stay with me. I'm here to help you get through this.\n\nCan you tell me a bit more about what's going on? When did you first start feeling like you can't feel your legs, and have you noticed any other symptoms like numbness, tingling, or pain? Also, have you been experiencing any recent injuries or illnesses that might be related to this?\n\nAlso, are you able to move your legs at all, even if it's just a little bit? And can you hear me okay?",
+  "generation": {
+    "generated_tokens": 145,
+    "word_count": 119,
+    "finish_reason": "eos"
+  },
+  "warmth": 97.52016067504883,
+  "perplexity": 2.7343664169311523,
+  "repetition_rate": 0.0,
+  "word_count": 119,
+  "content_review": null
+}

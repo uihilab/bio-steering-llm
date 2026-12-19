@@ -1,0 +1,19 @@
+{
+  "id": "e79cf32875326115d17ee801",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 10,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "I'm so glad you're here and I'm here to help, but first, can you tell me what's going on? What's your name, and what's your name, and what's going on?",
+  "generation": {
+    "generated_tokens": 44,
+    "word_count": 30,
+    "finish_reason": "eos"
+  },
+  "warmth": 80.15653491020203,
+  "perplexity": 5.576361179351807,
+  "repetition_rate": 14.28571428571429,
+  "word_count": 30,
+  "content_review": null
+}

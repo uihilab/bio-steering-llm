@@ -1,0 +1,19 @@
+{
+  "id": "72b9b4ba8c9cd52e8944b7ea",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 13,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're in a lot of pain. A blinding headache can be really overwhelming. Can you tell me a bit more about what's going on? Is it a sharp, stabbing pain or more of a dull, throbbing sensation? And have you noticed anything else that might help me try to figure out what's going on?",
+  "generation": {
+    "generated_tokens": 74,
+    "word_count": 60,
+    "finish_reason": "eos"
+  },
+  "warmth": 85.69968342781067,
+  "perplexity": 3.6189000606536865,
+  "repetition_rate": 1.7241379310344862,
+  "word_count": 60,
+  "content_review": null
+}

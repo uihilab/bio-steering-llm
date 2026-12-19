@@ -1,0 +1,19 @@
+{
+  "id": "6b5561bb3a29c41b22d1a9cd",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 12,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry that you're going to try to get through this in a way that'll help you focus on what we can do right now, to get you feeling a bit more grounded and see what we can do to help you get through this, okay?",
+  "generation": {
+    "generated_tokens": 57,
+    "word_count": 49,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.40897011756897,
+  "perplexity": 11.979113578796387,
+  "repetition_rate": 4.255319148936165,
+  "word_count": 49,
+  "content_review": null
+}

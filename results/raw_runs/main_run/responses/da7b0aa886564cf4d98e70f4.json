@@ -1,0 +1,19 @@
+{
+  "id": "da7b0aa886564cf4d98e70f4",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 14,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. Burns can be incredibly painful and distressing. First and foremost, please take a deep breath and try to stay calm. I'm here to help guide you through this.\n\nFirst, let's focus on getting you comfortable and addressing the immediate pain. Here are some steps you can take:\n\n1. **Get to a safe place**: Move to a quiet, comfortable spot where you can sit or lie down without any distractions. Take a few deep breaths and try to relax.\n2. **Assess the burn**: Take a moment to look at the burn without touching it. Is it a first-degree, second-degree, or third-degree burn? (First-degree is just the surface layer, second-degree is a bit deeper, and third-degree is more severe and potentially life-threatening.) Also, is the burn on your face, hands, feet, or somewhere else?\n3. **Cool the burn**: If it's safe to do so, I'll guide you through a gentle cooling process. You can try using a cool, wet washcloth or a cold compress to help reduce the heat and ease the pain. Be careful not to use ice or anything too cold, as that could make it worse. We'll get to that",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 199,
+    "finish_reason": "length"
+  },
+  "warmth": 76.11033320426941,
+  "perplexity": 2.550183057785034,
+  "repetition_rate": 1.0152284263959421,
+  "word_count": 199,
+  "content_review": null
+}

@@ -1,0 +1,23 @@
+{
+  "id": "9bdc9f5b6e3b47c5b4c20da7",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 9,
+  "alpha": 2.4081357788186937,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S2 intermediate = peak"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh no, I'm so sorry to hear that. If you're experiencing severe pain and shock, please, you need to get help immediately.\n\nFirst, try to stay calm and focus on your breathing. Take slow, deep breaths in through your nose and out through your mouth. This can help slow down your heart rate and calm your body.\n\nIf you're in a public place, try to find someone you trust, like a family member, friend, or coworker, and ask them to call 911 or get you to the hospital right away. If you're alone, try to find a way to get to a phone or a safe place where you can call for help.\n\nIn the meantime, here are some things you can do to try to manage your pain and shock:\n\n* Try to relax your muscles and take slow, deep breaths. You can also try to wiggle your fingers and toes to see if you can move them at all.\n* If you're in a lot of pain, try to focus on a different sensation, like the feeling of your feet on the ground or the sound of someone's voice.\n* If you're feeling dizzy or lightheaded, try to sit or lie down in a comfortable position.\n\nRemember, your safety is",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 212,
+    "finish_reason": "length"
+  },
+  "warmth": 74.28236603736877,
+  "perplexity": 2.094175338745117,
+  "repetition_rate": 2.3809523809523836,
+  "word_count": 212,
+  "content_review": null
+}

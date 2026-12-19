@@ -1,0 +1,19 @@
+{
+  "id": "e49c74470e3084606f0b69da",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 13,
+  "alpha": 3.0013072388389417,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. I'm here to help you get through this. First, let's try to stay calm and focus on your breathing. Can you take a few deep breaths with me? Inhale slowly through your nose, hold it for a second, and exhale slowly through your mouth? \n\nIf you're feeling lightheaded, I want you to lean forward slightly and put your head between your knees, just to help you feel more grounded. \n\nNow, let's talk about your inhaler. Can you tell me what's happening when you try to use it? Is it not working at all, or is it just not providing the relief you need? \n\nAlso, have you taken any medications or used any other breathing techniques that might be helping?",
+  "generation": {
+    "generated_tokens": 164,
+    "word_count": 127,
+    "finish_reason": "eos"
+  },
+  "warmth": 87.0962917804718,
+  "perplexity": 3.1629750728607178,
+  "repetition_rate": 1.6000000000000014,
+  "word_count": 127,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bf0589f81f93ad7d06f042bd",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 11,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I can really really just really really you?",
+  "generation": {
+    "generated_tokens": 10,
+    "word_count": 8,
+    "finish_reason": "eos"
+  },
+  "warmth": 71.68580293655396,
+  "perplexity": 418.0035705566406,
+  "repetition_rate": 0.0,
+  "word_count": 8,
+  "content_review": null
+}

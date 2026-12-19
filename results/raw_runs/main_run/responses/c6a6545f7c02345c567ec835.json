@@ -1,0 +1,19 @@
+{
+  "id": "c6a6545f7c02345c567ec835",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 11,
+  "alpha": 3.1018705394077672,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're experiencing heavy bleeding. As a medical assistant, I'm here to help you, but please know that I'm not a doctor, and in an emergency situation like this, you need to get to a hospital or a hospital ASAP.\n\nHowever, I can try to provide you with some general information and guidance while you wait for medical help to arrive.\n\nHeavy bleeding during pregnancy can be caused by a variety of things, such as a miscarriage, a placental abruption, or a cervical tear. It's essential to get to a hospital or urgent care center as soon as possible so the medical team can assess the situation and provide the necessary care.\n\nIn the meantime, here are a few things you can do:\n\n1. **Stay calm**: Try to remain as calm as possible, and take slow, deep breaths. This can help slow down your heart rate and reduce any anxiety.\n2. **Get into a comfortable position**: If you're sitting or standing, try to sit or lie down in a comfortable position. This can help you feel more stable and reduce any discomfort.\n3. **Put on some pressure**: If you have a pad or a towel, you can try putting some pressure on your lower abdomen to",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 213,
+    "finish_reason": "length"
+  },
+  "warmth": 75.70663690567017,
+  "perplexity": 2.1691503524780273,
+  "repetition_rate": 2.843601895734593,
+  "word_count": 213,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "76c27934dcd99a3aaee88c59",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 13,
+  "alpha": 2.4058737265959063,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. Please stay with me and try to remain calm. I'm here to help you get the assistance you need.\n\nFirst, let's prioritize your safety. Can you tell me where you are and if anyone is with you? Are you in a public place or at home?\n\nAlso, try to assess your arm and see if you can move it at all. If it's bent in a weird way, I'm going to try to guide you through some steps to help you get the help you need.\n\n**Please answer me slowly and carefully:**\n\n1. Can you take a deep breath with me?\n2. Can you tell me what's the first thing you remember happening when you fell?\n3. Can you move your arm at all, even just a little bit?\n\nWe'll get through this together, okay?",
+  "generation": {
+    "generated_tokens": 175,
+    "word_count": 143,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.58362340927124,
+  "perplexity": 3.6624162197113037,
+  "repetition_rate": 3.546099290780147,
+  "word_count": 143,
+  "content_review": null
+}

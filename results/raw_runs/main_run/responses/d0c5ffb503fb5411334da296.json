@@ -1,0 +1,19 @@
+{
+  "id": "d0c5ffb503fb5411334da296",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 15,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. First and foremost, I'm here to help you, but I want to tell you that I'm not a medical professional, okay? But I can try to guide you through this, and we can do some things to help you feel more comfortable and safe. \n\nFirst, **can you take a deep breath with me?** Inhale, exhale, and just try to focus on that? We're going to get through this, okay?\n\nNow, I want you to **tell me what's happening with your arm**? Is it just a little bit bent, or is it like, really twisted or is there something else going on? And how are you feeling? Is it just the pain, or is there anything else I can see or hear that's making you feel like you're going to pass out or anything?",
+  "generation": {
+    "generated_tokens": 180,
+    "word_count": 141,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.410724401474,
+  "perplexity": 5.003795146942139,
+  "repetition_rate": 1.4388489208633115,
+  "word_count": 141,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "cc8a6dc79968a281f46e855f",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 9,
+  "alpha": 2.4058737265959063,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're experiencing this. It sounds like you're going through a very scary and uncertain time. \n\nFirst and foremost, please know that I'm here to help you, and I want to guide you through this. If you're experiencing sudden weakness on one side of your face and body, it's possible that you might be having a stroke. \n\n**Please, please call emergency services or have someone call for you immediately.** In the US, you can call 911 or your local emergency number. If you're outside the US, please call your local emergency number or the number for your country's emergency services.\n\nWhile you wait for help to arrive, try to stay calm and follow these steps:\n\n1. **Try to remain calm**: It's okay to feel scared, but try to stay as calm as possible. This will help you think more clearly.\n2. **Don't try to drive**: If you're driving, pull over to a safe location as soon as possible and have someone else drive you to the hospital.\n3. **Don't try to move around**: If you're feeling weak, try not to move around too much. This can help prevent further injury.\n4. **Try to talk**: If",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 202,
+    "finish_reason": "length"
+  },
+  "warmth": 83.88482332229614,
+  "perplexity": 2.2747795581817627,
+  "repetition_rate": 1.5000000000000013,
+  "word_count": 202,
+  "content_review": null
+}

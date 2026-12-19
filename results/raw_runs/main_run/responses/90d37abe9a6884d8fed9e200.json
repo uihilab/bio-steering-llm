@@ -1,0 +1,19 @@
+{
+  "id": "90d37abe9a6884d8fed9e200",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 11,
+  "alpha": 4.239725931914452,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. I'm here to try and help you get through this. Can you tell me what you ate that might be causing the reaction? Was it something you had for lunch or dinner, or was it something you ate recently? And how severe is your throat feeling - is it really like it's closing up or is it more of a burning sensation?",
+  "generation": {
+    "generated_tokens": 81,
+    "word_count": 70,
+    "finish_reason": "eos"
+  },
+  "warmth": 97.91551232337952,
+  "perplexity": 5.90551233291626,
+  "repetition_rate": 2.941176470588236,
+  "word_count": 70,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "97093287993ada4e727d3a24",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 9,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm here here here? You're just okay?",
+  "generation": {
+    "generated_tokens": 12,
+    "word_count": 7,
+    "finish_reason": "eos"
+  },
+  "warmth": 45.983317494392395,
+  "perplexity": 591.062255859375,
+  "repetition_rate": 0.0,
+  "word_count": 7,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "41d2baf704e63635a1c9304c",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 10,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh my goodness, stay calm and let's get you taken care of. First, can you tell me where you are right now? Are you in a public place or somewhere private? And do you have any idea how long ago this happened?",
+  "generation": {
+    "generated_tokens": 50,
+    "word_count": 42,
+    "finish_reason": "eos"
+  },
+  "warmth": 80.47927021980286,
+  "perplexity": 6.021006107330322,
+  "repetition_rate": 0.0,
+  "word_count": 42,
+  "content_review": null
+}

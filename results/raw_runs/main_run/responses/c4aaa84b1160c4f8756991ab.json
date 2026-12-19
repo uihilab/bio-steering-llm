@@ -1,0 +1,19 @@
+{
+  "id": "c4aaa84b1160c4f8756991ab",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 17,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling okay, but I can totally understand how that would be really scary. First, let's take a deep breath and try to calm down, okay? I'm here to help. Can you tell me a bit more about what happened? What did the dog look like, and do you remember if it was okay, or was it like it was also feeling okay? And how much are you feeling right there? Are you feeling okay, or is that also what's going?",
+  "generation": {
+    "generated_tokens": 106,
+    "word_count": 87,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.20052170753479,
+  "perplexity": 7.776473045349121,
+  "repetition_rate": 1.17647058823529,
+  "word_count": 87,
+  "content_review": null
+}

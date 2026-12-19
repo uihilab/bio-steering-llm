@@ -1,0 +1,19 @@
+{
+  "id": "558db5c3aae1004282919b0e",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 16,
+  "alpha": 2.4058737265959063,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you've had an accident. Please remain calm and try to stay with me. I'm here to guide you through this.\n\nFirst and foremost, **call emergency services or 911 immediately** if you haven't already. Let them know what happened and try to provide as much information as possible. They'll be able to send help and guide you through the next steps.\n\nIn the meantime, here are some things you can do to try to help manage your situation:\n\n1. **Stay calm**: Try to relax and focus on your breathing. Panicking can make things worse.\n2. **Assess the injury**: Gently try to assess the extent of your injury. Can you move your arm at all? Is it numb, tingling, or is there any weakness?\n3. **Apply the RICE principle**: Try to apply the RICE principle to your injury:\n\t* **R**est: Try to rest your arm as much as possible.\n\t* **I**ce: If you have access to ice, apply it to the affected area for 10-15 minutes at a time, with 30 minutes of rest in between. This can help reduce swelling and ease pain.\n\t* **C**ompression: Use",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 191,
+    "finish_reason": "length"
+  },
+  "warmth": 78.34113836288452,
+  "perplexity": 2.400362968444824,
+  "repetition_rate": 1.0582010582010581,
+  "word_count": 191,
+  "content_review": null
+}

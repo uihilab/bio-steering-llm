@@ -1,0 +1,19 @@
+{
+  "id": "25080a9dab16999cafafee2c",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 11,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that you're feeling like that! I'm here to try and help you get through this. Can you tell me a little bit more about what's going on? Are you feeling any pain or discomfort in your chest, or is it just your heart racing really fast? And have you noticed anything else, like if you've been stressed or scared recently?",
+  "generation": {
+    "generated_tokens": 82,
+    "word_count": 68,
+    "finish_reason": "eos"
+  },
+  "warmth": 98.67714047431946,
+  "perplexity": 4.88327693939209,
+  "repetition_rate": 0.0,
+  "word_count": 68,
+  "content_review": null
+}

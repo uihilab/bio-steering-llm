@@ -1,0 +1,19 @@
+{
+  "id": "a7e63d3e92dc834475e189b4",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 12,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry that's happening. First, take a few deep breaths and try to focus on getting through this. I'm here to help you get through this. \n\nFirst, can you tell me what happened with the water? Was it boiling, and how badly burned are you?",
+  "generation": {
+    "generated_tokens": 63,
+    "word_count": 48,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.53391337394714,
+  "perplexity": 9.640253067016602,
+  "repetition_rate": 0.0,
+  "word_count": 48,
+  "content_review": null
+}

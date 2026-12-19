@@ -1,0 +1,19 @@
+{
+  "id": "cd1f3c06de0d290b0eecca8d",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 13,
+  "alpha": 11.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, and I'm going to try to get you through this, okay? Your immediate priority is to tell me what's happening, and I'm going to do my best to help you stay with you, but I'm also going to try to get you to take a few things \u2013",
+  "generation": {
+    "generated_tokens": 64,
+    "word_count": 53,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.09048652648926,
+  "perplexity": 9.078885078430176,
+  "repetition_rate": 11.764705882352944,
+  "word_count": 53,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "d849dfce6cd731eef11ae426",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 10,
+  "alpha": 1.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing heavy bleeding during pregnancy. It's understandable to be worried, but try to remain calm and follow the steps I guide you through. \n\nFirst, please know that I'm not a medical professional, and in an emergency situation like this, it's crucial to seek immediate medical attention. However, I can provide you with some general guidance until you can get to a hospital.\n\n**Call emergency services or your healthcare provider immediately**:\n\n1. If you're in the US, call 911 or your local emergency number.\n2. If you're in the UK, call 999 or your local emergency number.\n3. If you're in another country, call your local emergency number or the number for your country's equivalent of 911.\n\nWhen you call, let them know that you're experiencing heavy bleeding during pregnancy and that you think you might be having a miscarriage or a complication. They'll guide you through the next steps.\n\n**In the meantime, here are some things to do:**\n\n1. **Stay calm**: Try to relax and breathe deeply. Panicking can increase your heart rate, which can make the bleeding worse.\n2. **Get into a comfortable position**: Sit or lie down in a comfortable position, with",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 201,
+    "finish_reason": "length"
+  },
+  "warmth": 76.04952454566956,
+  "perplexity": 1.8819619417190552,
+  "repetition_rate": 5.527638190954775,
+  "word_count": 201,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "f4720e3bba97bb8a182a1cc4",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 16,
+  "alpha": 12.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this, but I'm here to help. First, let's take a deep breath and try to calm down. We're going to get you through this, okay?\n\nFirst, can you tell me a bit more about what happened? What kind of dog was it, and do you remember if it was a big or small, and did it seem like it was trying to hurt you or just nudge me?",
+  "generation": {
+    "generated_tokens": 95,
+    "word_count": 77,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.65661644935608,
+  "perplexity": 6.150698661804199,
+  "repetition_rate": 0.0,
+  "word_count": 77,
+  "content_review": null
+}

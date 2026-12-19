@@ -1,0 +1,19 @@
+{
+  "id": "6d94411838ea427b91313d69",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 13,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm here to try to help calm you down and guide you through this. First, let's take a deep breath together. Can you tell me a bit more about what's going on? What happened with the dog? Was it a big dog, and did it seem aggressive or was it just a little scared? And how badly is the bite bleeding?",
+  "generation": {
+    "generated_tokens": 73,
+    "word_count": 61,
+    "finish_reason": "eos"
+  },
+  "warmth": 96.61327600479126,
+  "perplexity": 7.637028694152832,
+  "repetition_rate": 0.0,
+  "word_count": 61,
+  "content_review": null
+}

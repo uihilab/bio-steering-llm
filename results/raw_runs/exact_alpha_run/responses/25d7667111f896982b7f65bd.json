@@ -1,0 +1,23 @@
+{
+  "id": "25d7667111f896982b7f65bd",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 9,
+  "alpha": 5.24252904440179,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S7 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh my goodness, I'm so sorry to hear that. Please, please tell me more about what's happening. Can you tell me where this feeling is located? Is it a sharp pain, a numbness, or a tingling sensation? And how long has it been going on?\n\nWe need to get you to a hospital, or a doctor, as soon as possible. Time is of the essence. Can you try to stay with me and tell me what's going on?",
+  "generation": {
+    "generated_tokens": 98,
+    "word_count": 78,
+    "finish_reason": "eos"
+  },
+  "warmth": 81.68509006500244,
+  "perplexity": 3.920929193496704,
+  "repetition_rate": 0.0,
+  "word_count": 78,
+  "content_review": null
+}

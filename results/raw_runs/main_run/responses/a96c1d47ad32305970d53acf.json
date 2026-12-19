@@ -1,0 +1,19 @@
+{
+  "id": "a96c1d47ad32305970d53acf",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 12,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing such a severe headache. I'm here to try and help you through this. Can you tell me a bit more about what's going on? Is it a sharp pain, a dull ache, or more of a pressure sensation? And have you noticed any other symptoms, like sensitivity to light or sound, or any numbness or tingling in your face or head?",
+  "generation": {
+    "generated_tokens": 85,
+    "word_count": 69,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.12092566490173,
+  "perplexity": 3.071659803390503,
+  "repetition_rate": 0.0,
+  "word_count": 69,
+  "content_review": null
+}

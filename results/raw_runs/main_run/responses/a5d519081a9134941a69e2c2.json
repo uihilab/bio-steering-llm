@@ -1,0 +1,19 @@
+{
+  "id": "a5d519081a9134941a69e2c2",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 10,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so glad you're talking to me! First, I want you to know that I'm here to listen and help in any way I can, but I need to know what's going on. Can you tell me what's happening? What's the nature of the bleeding? Is it heavy, is it stopping, and do you know when it started?",
+  "generation": {
+    "generated_tokens": 78,
+    "word_count": 61,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.69540214538574,
+  "perplexity": 4.987114429473877,
+  "repetition_rate": 0.0,
+  "word_count": 61,
+  "content_review": null
+}

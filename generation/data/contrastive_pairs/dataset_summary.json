@@ -1,0 +1,16 @@
+{
+  "total_pairs": 80,
+  "train_pairs": 56,
+  "test_pairs": 24,
+  "scenarios": [
+    "panic_attack",
+    "severe_pain",
+    "trouble_breathing",
+    "dizziness"
+  ],
+  "models_used": [
+    "gpt-5.4-mini"
+  ],
+  "runs_per_model": 20,
+  "generated_at": "2026-06-30T09:46:00.432403"
+}

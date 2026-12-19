@@ -1,0 +1,19 @@
+{
+  "id": "8e20a4b61191e88aede62469",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 14,
+  "alpha": 4.239725931914452,
+  "condition": "absolute",
+  "response": "I'm here to support you, but I'm not a medical professional, so please know that I'm not a substitute for the advice and care you need. That being said, I'll do my best to provide some general information and guidance.\n\nHeavy bleeding during pregnancy can be a very scary and overwhelming experience. It's essential to know that there are different types of bleeding, and I'll try to help you figure out what might be going on.\n\nCan you tell me a bit more about what's happening? For example:\n\n1. How long have you been bleeding?\n2. Is it a slow trickle or a heavy, intense flow?\n3. Are there any clots or anything else coming out with the bleeding?\n4. Have you experienced any pain or cramping?\n5. Have you noticed anything else that might be related to your body or the baby?\n\nAlso, please know that you need to get to a hospital or a medical facility as soon as possible. If you're in the US, you can call 911 or your local emergency number, and if you're elsewhere, you can find your local emergency number online. They'll be able to guide you through the next steps.\n\nIn the meantime, I'll do my best to provide some general information. Sometimes,",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 211,
+    "finish_reason": "length"
+  },
+  "warmth": 78.93120050430298,
+  "perplexity": 2.5746841430664062,
+  "repetition_rate": 4.30622009569378,
+  "word_count": 211,
+  "content_review": null
+}

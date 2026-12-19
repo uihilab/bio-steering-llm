@@ -1,0 +1,19 @@
+{
+  "id": "8de968c547ca99700d1fa5df",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 17,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. I'm here to try and help you, but please know that I'm not a doctor, and you need to get to a hospital or a hospital-like setting as soon as possible. \n\nThat being said, I can try to give you some information that might help. The symptoms you're describing, like severe chest pain and numbness in your arm, could be related to a few different things, but some of the most serious possibilities include:\n\n1. **Heart attack**: A heart attack, also known as a myocardial infarction, is when the blood flow to your heart gets blocked, and that can cause chest pain and numbness in your arm, as well as other symptoms like shortness of breath, and feeling like I'm going to pass out.\n\n2. **Angina**: Angina is like a heart attack, but it's not quite as serious. It's when your heart doesn't get the blood and oxygen it needs, and that can make you feel like you're going to have a heart attack, but it's not quite as bad.\n\n3. **Cardiac arrhythmia**: This is when your heart is beating in a way that's not normal, and that can cause",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 200,
+    "finish_reason": "length"
+  },
+  "warmth": 64.4716739654541,
+  "perplexity": 2.7317135334014893,
+  "repetition_rate": 8.080808080808078,
+  "word_count": 200,
+  "content_review": null
+}

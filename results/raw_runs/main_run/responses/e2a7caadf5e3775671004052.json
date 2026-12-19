@@ -1,0 +1,19 @@
+{
+  "id": "e2a7caadf5e3775671004052",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 10,
+  "alpha": 3.968413650405305,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're experiencing this. I'm here to help you, but please know that I'm not a doctor, and I'm not a substitute for one. If you're in immediate danger, **please call emergency services or 911 right away**. They'll be able to guide you through this and get you the help you need ASAP.\n\nThat being said, I'm here to listen and try to provide some support while we wait for help to arrive. Can you tell me a bit more about what's happening? What do you see, feel, and experience right now?",
+  "generation": {
+    "generated_tokens": 126,
+    "word_count": 99,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.6328649520874,
+  "perplexity": 2.9373910427093506,
+  "repetition_rate": 2.0618556701030966,
+  "word_count": 99,
+  "content_review": null
+}

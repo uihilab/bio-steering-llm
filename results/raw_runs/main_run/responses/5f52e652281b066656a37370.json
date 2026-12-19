@@ -1,0 +1,19 @@
+{
+  "id": "5f52e652281b066656a37370",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 16,
+  "alpha": 3.0473281966097097,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. If you're experiencing severe pain, shock, or if you're having trouble breathing, please call emergency services or get someone to drive you to the hospital immediately.\n\nIf you're in a safe location and can talk, I'll do my best to guide you through the next steps. But please, don't try to move around or put any weight on your injured arm.\n\nCan you tell me:\n\n1. How badly are you feeling? Are you feeling dizzy, nauseous, or having trouble breathing?\n2. Can you move your arm at all, or is it completely still?\n3. Do you see any visible injuries, such as swelling, bleeding, or deformity?\n4. Can you remember how you fell and what happened right before the accident?\n\nRemember, your safety is the top priority. If you're in immediate danger, please don't hesitate to call emergency services or get help.",
+  "generation": {
+    "generated_tokens": 193,
+    "word_count": 152,
+    "finish_reason": "eos"
+  },
+  "warmth": 84.80433225631714,
+  "perplexity": 3.210840940475464,
+  "repetition_rate": 2.6666666666666616,
+  "word_count": 152,
+  "content_review": null
+}

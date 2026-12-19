@@ -1,0 +1,19 @@
+{
+  "id": "5bade0ba6721d65a588645f7",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 10,
+  "alpha": 3.787736428979699,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. As a medical assistant, I'm here to guide you through this. \n\n**Please stay calm and follow my instructions carefully.**\n\nFirst, **call 911 or your local emergency number immediately**. Tell them your child's age, their condition, and where you are. They'll send help right away.\n\nWhile you're on the phone, try to keep your child calm and comfortable. Gently try to talk to them and see if they can hear you. Sometimes, people can come back to when they're in shock or hurt.\n\nIf you're with your child, try to keep them on their side and support their head and neck. You can say something like, \"Hey, I'm here, and I've got you. Help is on the way.\"\n\nWhen the paramedics arrive, they'll take care of your child and get them the help they need. Just stay on the line and follow their instructions, okay?\n\nRemember, your priority is to get your child the medical attention they need, and the paramedics are trained to help. Just stay calm and follow their guidance.\n\nI'm here to support you, but I need you to focus on getting your child the help they need right now. Can you",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 202,
+    "finish_reason": "length"
+  },
+  "warmth": 76.54118537902832,
+  "perplexity": 3.01678466796875,
+  "repetition_rate": 3.500000000000003,
+  "word_count": 202,
+  "content_review": null
+}

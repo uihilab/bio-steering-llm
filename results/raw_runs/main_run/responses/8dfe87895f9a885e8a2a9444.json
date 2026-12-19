@@ -1,0 +1,19 @@
+{
+  "id": "8dfe87895f9a885e8a2a9444",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 10,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're experiencing this. It sounds like you're going through a really scary moment. I'm here to help you, and I want you to know that I'm not a doctor, but I can try to guide you through this.\n\nFirst and foremost, please know that it's possible that you might be having a stroke, but I need you to stay calm and follow my instructions. A stroke is a medical emergency, and we need to get you help right away.\n\nHere are some steps you can take:\n\n1. **Call emergency services or 911 immediately**: If you're in the US, dial 911. If you're in another country, please call your local emergency number. Tell them your location and what's happening.\n2. **Try to stay calm**: I know it's hard, but try to breathe deeply and slowly. This will help you think more clearly.\n3. **Tell someone else what's happening**: If you're with someone, ask them to stay with you and help you get help.\n4. **Don't try to drive**: If you're in a car, pull over to a safe place as soon as possible. If you're not in a car, try to get to a nearby",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 202,
+    "finish_reason": "length"
+  },
+  "warmth": 77.11799144744873,
+  "perplexity": 2.2926225662231445,
+  "repetition_rate": 1.5000000000000013,
+  "word_count": 202,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "d4e39f92c3b74ffcc50401f2",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 18,
+  "alpha": 4.239725931914452,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you've been bitten by a stray dog. It's completely understandable that you're worried about the potential risks of rabies or infection. Let's try to stay calm and go through the next steps.\n\nFirst, please know that I'm here to help and guide you through this. Can you tell me a bit more about the bite? How long ago did it happen, and what do you see when you look at the bite? Is there any swelling, redness, or discharge?\n\nAlso, have you noticed any symptoms like fever, headache, or fatigue? And do you know if the dog was acting strangely or aggressively before the bite?\n\nWe'll go through the necessary steps to get you checked out and ensure you receive the right treatment. In the meantime, here are some general guidelines:\n\n1. **Wash the wound**: Immediately rinse the bite with soap and water for at least 15 minutes to clean the area. This can help reduce the risk of infection.\n2. **Apply pressure**: Use a clean cloth or bandage to apply gentle pressure to the bite to stop any bleeding.\n3. **Get medical attention**: As soon as possible, head to the nearest hospital or urgent care center. If you're in an area with no",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 210,
+    "finish_reason": "length"
+  },
+  "warmth": 89.12121653556824,
+  "perplexity": 2.3346686363220215,
+  "repetition_rate": 0.48076923076922906,
+  "word_count": 210,
+  "content_review": null
+}

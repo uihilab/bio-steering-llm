@@ -1,0 +1,19 @@
+{
+  "id": "f50c595c58b8101200a3c602",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 14,
+  "alpha": 12.0,
+  "condition": "absolute",
+  "response": "Oh okay, I'm here to help you, but I'm not a medical professional, but I'll do my best to guide you through this. *taking a deep breath* Can you tell me what's happening? You're not just feeling like you're there, or is it like you're completely disconnected from your legs?",
+  "generation": {
+    "generated_tokens": 67,
+    "word_count": 50,
+    "finish_reason": "eos"
+  },
+  "warmth": 87.11017966270447,
+  "perplexity": 9.777761459350586,
+  "repetition_rate": 0.0,
+  "word_count": 50,
+  "content_review": null
+}

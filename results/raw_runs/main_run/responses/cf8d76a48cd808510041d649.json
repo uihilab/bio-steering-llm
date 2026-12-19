@@ -1,0 +1,19 @@
+{
+  "id": "cf8d76a48cd808510041d649",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 13,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry, okay? I'm here to help you, and I'm here to help you, and I\u2019m here?",
+  "generation": {
+    "generated_tokens": 28,
+    "word_count": 18,
+    "finish_reason": "eos"
+  },
+  "warmth": 97.55733013153076,
+  "perplexity": 15.201709747314453,
+  "repetition_rate": 25.0,
+  "word_count": 18,
+  "content_review": null
+}

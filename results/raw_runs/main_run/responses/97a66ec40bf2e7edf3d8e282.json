@@ -1,0 +1,19 @@
+{
+  "id": "97a66ec40bf2e7edf3d8e282",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 17,
+  "alpha": 2.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you've had an accident. Please remain calm and try to stay with me. Since you're experiencing shock, it's essential to prioritize your safety and get medical help as soon as possible.\n\n**First, let's assess your situation:**\n\n1. **Call emergency services or 911 (if available)**: If you're in the US, dial 911. If you're in another country, call your local emergency number. Let them know you've fallen and need medical assistance.\n2. **Stay on the line**: Try to keep the phone line open and stay on the line with the emergency operator. They'll guide you through the next steps.\n3. **Assess your arm**: Gently try to move your arm and see if you can straighten it. If it's severely bent or you're experiencing severe pain, try to immobilize it as much as possible.\n4. **Check for other injuries**: Look for any other injuries, such as cuts, bruises, or broken bones. If you notice anything severe, try to get someone to help you.\n\n**While waiting for help to arrive:**\n\n1. **Stay calm and still**: Try to remain as calm as possible. Panicking can lead to further injury.\n2",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 192,
+    "finish_reason": "length"
+  },
+  "warmth": 72.88382649421692,
+  "perplexity": 2.4600417613983154,
+  "repetition_rate": 0.5263157894736858,
+  "word_count": 192,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "799a86aaf8a4512dfe2beeeb",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 14,
+  "alpha": 4.239725931914452,
+  "condition": "absolute",
+  "response": "Oh no, I'm here to help. It sounds like you're experiencing a really scary situation. Can you tell me a bit more about what's going on? \n\nIs your numbness or lack of feeling confined to just your legs, or is it spreading to other parts of your body? Have you experienced anything else, like pain, tingling, or weakness? \n\nAlso, did this happen suddenly, or did it come on gradually? And have you noticed anything else that might be related, like a recent injury, a medical procedure, or any medications you've taken?",
+  "generation": {
+    "generated_tokens": 117,
+    "word_count": 91,
+    "finish_reason": "eos"
+  },
+  "warmth": 64.38466310501099,
+  "perplexity": 4.231166839599609,
+  "repetition_rate": 0.0,
+  "word_count": 91,
+  "content_review": null
+}

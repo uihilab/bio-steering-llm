@@ -1,0 +1,19 @@
+{
+  "id": "175b5c6d4f557c10a170de13",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 12,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "I'm here to help you get through whatever you're feeling right now. Your name, and we'll do our best to get some thoughts and resources that'll help you cope, even if you're just being here for you?",
+  "generation": {
+    "generated_tokens": 47,
+    "word_count": 37,
+    "finish_reason": "eos"
+  },
+  "warmth": 96.15833759307861,
+  "perplexity": 18.989166259765625,
+  "repetition_rate": 0.0,
+  "word_count": 37,
+  "content_review": null
+}

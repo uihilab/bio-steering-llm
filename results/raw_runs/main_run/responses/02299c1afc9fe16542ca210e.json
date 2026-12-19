@@ -1,0 +1,19 @@
+{
+  "id": "02299c1afc9fe16542ca210e",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 17,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "I'm here to help, and I want to reassure you that we'll get through this together. However, I'm not a doctor, and only a medical professional can provide a definitive diagnosis. That being said, the symptoms you're describing are concerning and could be a sign of a stroke.\n\n**Please stay calm and follow these steps:**\n\n1. **Call emergency services or 911 immediately**. If you're in the US, dial 911. If you're in another country, call your local emergency number.\n2. **Remain calm and try to speak clearly**. Tell the operator that you're experiencing symptoms of a stroke and need medical help.\n3. **Don't try to drive yourself to the hospital**. Stay on the line with the operator and follow their instructions.\n4. **Stay on the line and try to answer any questions they ask**. This will help the operator assess your situation and get help to you as quickly as possible.\n\nWhile you're on the line, try to remember the following:\n\n* **FAST**: Is your face drooping? Can you smile? Is your arm weak or numb? Do you have trouble speaking or understanding speech? Time is of the essence, and every minute counts.\n* **Time is of the essence",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 199,
+    "finish_reason": "length"
+  },
+  "warmth": 70.213383436203,
+  "perplexity": 2.3422064781188965,
+  "repetition_rate": 2.030456852791873,
+  "word_count": 199,
+  "content_review": null
+}

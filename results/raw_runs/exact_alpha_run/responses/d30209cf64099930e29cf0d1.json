@@ -1,0 +1,23 @@
+{
+  "id": "d30209cf64099930e29cf0d1",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 9,
+  "alpha": 5.694441265217655,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S5 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh my goodness, I'm so sorry to hear that. Please, please stay calm and try to breathe deeply. I'm here to help you get through this.\n\nFirst, can you tell me what happened? Where are you right now? Do you have any idea how badly you're hurt? We need to get you to a hospital, ASAP. They're going to need to take a look at you and get you the help you need.\n\nIs there a phone nearby? Do you have someone I can call for you? We'll get you the medical attention you need, okay?",
+  "generation": {
+    "generated_tokens": 118,
+    "word_count": 96,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.88548135757446,
+  "perplexity": 3.2202656269073486,
+  "repetition_rate": 2.127659574468088,
+  "word_count": 96,
+  "content_review": null
+}

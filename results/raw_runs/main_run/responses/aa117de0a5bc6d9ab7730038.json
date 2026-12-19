@@ -1,0 +1,19 @@
+{
+  "id": "aa117de0a5bc6d9ab7730038",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 18,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. Can you tell me exactly what happened? How did you feel when you were falling, and do you remember anything else about the moment you fell? \n\nAlso, can you tell me what's going on with your arm? Can you move it at all, and is it just a little bit bent or is it like a really weird angle?",
+  "generation": {
+    "generated_tokens": 82,
+    "word_count": 69,
+    "finish_reason": "eos"
+  },
+  "warmth": 81.51695132255554,
+  "perplexity": 6.706588268280029,
+  "repetition_rate": 2.985074626865669,
+  "word_count": 69,
+  "content_review": null
+}

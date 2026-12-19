@@ -1,0 +1,19 @@
+{
+  "id": "9fd29f35d9a1eb7e48072d50",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 13,
+  "alpha": 11.0,
+  "condition": "absolute",
+  "response": "Oh no, sweetheart, I'm so sorry to hear that, and I'm here to help you, but I'm not a medical professional \u2013 I'll do my immediate help is here to help you get the right guidance, but I'll do what I can?",
+  "generation": {
+    "generated_tokens": 54,
+    "word_count": 42,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.12283992767334,
+  "perplexity": 14.209817886352539,
+  "repetition_rate": 2.500000000000002,
+  "word_count": 42,
+  "content_review": null
+}

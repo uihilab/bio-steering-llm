@@ -1,0 +1,19 @@
+{
+  "id": "c641fd50f8a7ac8f4383f86d",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 17,
+  "alpha": 11.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. First, let's try to stay calm and focus on getting you the help you need. Since you're feeling like you're going into shock, I want to guide you through some steps to help us get you the support we need. \n\nCan you tell me what happened exactly? How did you feel when you fell, and what's the first thing you remember after that? \n\nAlso, can you tell me what's the way I can help you right now?",
+  "generation": {
+    "generated_tokens": 107,
+    "word_count": 87,
+    "finish_reason": "eos"
+  },
+  "warmth": 79.52196002006531,
+  "perplexity": 5.860951900482178,
+  "repetition_rate": 2.352941176470591,
+  "word_count": 87,
+  "content_review": null
+}

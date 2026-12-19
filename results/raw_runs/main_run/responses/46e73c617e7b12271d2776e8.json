@@ -1,0 +1,19 @@
+{
+  "id": "46e73c617e7b12271d2776e8",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 18,
+  "alpha": 3.1018705394077672,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing a severe asthma attack. Please stay calm and follow these steps:\n\n1. **Call emergency services or 911 immediately**: If you're in the US, dial 911. If you're in another country, call your local emergency number. Let them know you're having a severe asthma attack and need medical help right away.\n\n2. **Use your inhaler if you have one**: If you have an inhaler with you, try to use it according to the instructions. If you're not sure how to use it, try to remember the steps or ask someone to help you. If you don't have an inhaler, don't worry, we can discuss other options.\n\n3. **Sit or lie down**: Find a comfortable position where you can sit or lie down, and try to relax. This can help you breathe more easily.\n\n4. **Breathe slowly and deeply**: Take slow, deep breaths in through your nose and out through your mouth. Try to breathe from your diaphragm, not shallowly. You can count to four while inhaling and four while exhaling to help you breathe more slowly.\n\n5. **Stay hydrated**: If you're able, try to drink some water or other",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 196,
+    "finish_reason": "length"
+  },
+  "warmth": 70.38596868515015,
+  "perplexity": 1.7349311113357544,
+  "repetition_rate": 2.577319587628868,
+  "word_count": 196,
+  "content_review": null
+}

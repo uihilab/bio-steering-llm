@@ -1,0 +1,23 @@
+{
+  "id": "d6d39e60ecbd8801119243bc",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 9,
+  "alpha": 3.463710939281461,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S8 peak"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh my goodness, I'm so sorry to hear that. Heavy bleeding can be really scary, especially when it's related to a pregnancy. \n\nFirst, please know that I'm here to support you, and I want you to take a deep breath and try to stay calm. Can you tell me a bit more about what's happening? When did the bleeding start, and how heavy is it? Is it constant or does it come and go? \n\nAlso, have you been to the hospital or a doctor already, or would you like me to help you figure out the next steps?",
+  "generation": {
+    "generated_tokens": 119,
+    "word_count": 98,
+    "finish_reason": "eos"
+  },
+  "warmth": 96.58772945404053,
+  "perplexity": 2.8623855113983154,
+  "repetition_rate": 0.0,
+  "word_count": 98,
+  "content_review": null
+}

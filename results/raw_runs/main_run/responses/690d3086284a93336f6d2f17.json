@@ -1,0 +1,19 @@
+{
+  "id": "690d3086284a93336f6d2f17",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 12,
+  "alpha": 6.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. First and foremost, please try to stay with me and tell me what's going on. Can you tell me what happened with the ladder? How badly is your arm hurt? And what's your name, by the way? \n\nAlso, I'm going to try to get you to focus on your breathing and try to calm down, 'cause I want you to know that you're not alone, and we're going to get through this, okay?",
+  "generation": {
+    "generated_tokens": 103,
+    "word_count": 81,
+    "finish_reason": "eos"
+  },
+  "warmth": 96.91501259803772,
+  "perplexity": 5.212887763977051,
+  "repetition_rate": 0.0,
+  "word_count": 81,
+  "content_review": null
+}

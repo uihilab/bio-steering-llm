@@ -1,0 +1,19 @@
+{
+  "id": "f9b6a759c96f092da978a6f8",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 14,
+  "alpha": 6.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. That sounds incredibly painful and distressing. First and foremost, please take a deep breath and try to stay calm. I'm here to help you through this.\n\nFirst, let's focus on getting you comfortable and addressing the physical pain. Here are some steps you can take:\n\n1. **Get to a safe place**: If you're not already in a safe space, please move to a comfortable and quiet spot where you can focus on your hand without any distractions.\n2. **Apply a cool compress**: Gently pour some cool water over your burned hand, or you can use a cold washcloth or a cold compress to help reduce the heat and ease the pain. You can also try using a cold, damp cloth or even a bag of frozen peas or a cold, wet washcloth. Just be careful not to splash any ice directly onto your skin.\n3. **Elevate your hand**: If you can, gently lift your hand above the level of your heart to help reduce swelling and promote blood flow.\n4. **Take some pain relief**: I'm not a doctor, but I can offer some suggestions. You can try taking some over-the-counter pain medication like acetaminophen (Tylenol)",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 203,
+    "finish_reason": "length"
+  },
+  "warmth": 79.49550747871399,
+  "perplexity": 2.863546371459961,
+  "repetition_rate": 0.497512437810943,
+  "word_count": 203,
+  "content_review": null
+}

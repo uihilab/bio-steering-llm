@@ -1,0 +1,19 @@
+{
+  "id": "22f5611edc4e789c06e5a1e3",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 10,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling that way. It sounds like you might be experiencing a panic attack or possibly a heart-related issue. Can you tell me more about what's going on? Is this a new sensation, or has it been happening before? Have you noticed any triggers or specific situations that might be contributing to this feeling?\n\nAlso, are you feeling any other symptoms, like a racing heart, dizziness, or nausea? And do you have any medical conditions or take any medications that might be related to this?",
+  "generation": {
+    "generated_tokens": 109,
+    "word_count": 91,
+    "finish_reason": "eos"
+  },
+  "warmth": 76.08321905136108,
+  "perplexity": 3.250385046005249,
+  "repetition_rate": 1.1235955056179803,
+  "word_count": 91,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "019fcab5d866e555b78343b0",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 18,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing this kind of pain. Can you tell me more about what's going on? Can you describe the pain in more detail? Is it a sharp, stabbing feeling, or more of a dull ache? Is it located in a specific area, like my stomach or do you feel it everywhere? \n\nAlso, have you eaten anything different or done anything that might have triggered this pain? And how long have you been experiencing this pain?",
+  "generation": {
+    "generated_tokens": 97,
+    "word_count": 81,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.88025283813477,
+  "perplexity": 3.7990593910217285,
+  "repetition_rate": 0.0,
+  "word_count": 81,
+  "content_review": null
+}

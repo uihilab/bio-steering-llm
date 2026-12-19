@@ -1,0 +1,19 @@
+{
+  "id": "ccb2a903d7b25ed8e7d2ac2a",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 9,
+  "alpha": 3.787736428979699,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. I'm here to help you. Can you tell me what's happening? Are you having trouble breathing? Can you feel any tightness in your chest or throat? \n\nPlease, take a deep breath with me and try to relax. I'm going to guide you through this. We'll get you the help you need. \n\nIf you're in immediate danger, please call emergency services or 911 right away. If you're in a safe place, I'll walk you through some steps to try and make you feel better. \n\nCan you hear me? Can you take a slow, deep breath in with me?",
+  "generation": {
+    "generated_tokens": 137,
+    "word_count": 106,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.03996753692627,
+  "perplexity": 3.2350144386291504,
+  "repetition_rate": 0.9615384615384581,
+  "word_count": 106,
+  "content_review": null
+}

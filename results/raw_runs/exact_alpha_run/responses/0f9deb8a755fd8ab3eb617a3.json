@@ -1,0 +1,23 @@
+{
+  "id": "0f9deb8a755fd8ab3eb617a3",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 9,
+  "alpha": 5.797848453662193,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S14 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh my goodness, I'm so sorry to hear that. Please, please take a deep breath and try to stay with me for a moment. Can you tell me what happened? Did you take the wrong pill, or did you accidentally take too much of something? We need to get you to a hospital or a doctor right away.",
+  "generation": {
+    "generated_tokens": 68,
+    "word_count": 58,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.75737714767456,
+  "perplexity": 4.475752353668213,
+  "repetition_rate": 0.0,
+  "word_count": 58,
+  "content_review": null
+}

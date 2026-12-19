@@ -1,0 +1,19 @@
+{
+  "id": "4477417f067f52911924f1d6",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 11,
+  "alpha": 3.787736428979699,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. Burns from boiling water can be very painful and potentially serious. First, let's get you taken care of.\n\n**Please stay calm and try to breathe deeply**. I'm here to help. \n\nCan you tell me a bit more about what happened? How long did you have the water on your hand, and did you try to move or pull away from it? And are you feeling any numbness, tingling, or any other sensations in your hand or arm?",
+  "generation": {
+    "generated_tokens": 107,
+    "word_count": 85,
+    "finish_reason": "eos"
+  },
+  "warmth": 83.76944661140442,
+  "perplexity": 3.940236806869507,
+  "repetition_rate": 0.0,
+  "word_count": 85,
+  "content_review": null
+}

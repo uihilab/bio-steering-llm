@@ -1,0 +1,19 @@
+{
+  "id": "563610316cd181cb338c1b00",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 15,
+  "alpha": 12.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, but I'm not a medical professional, okay? But I can try to guide you through this, and we can see if we can get some support, okay? \n\nFirst, your voice is coming over here? Can you tell me what you're saying? I can try to help you get some words out, and we can see if we can get some help?",
+  "generation": {
+    "generated_tokens": 82,
+    "word_count": 66,
+    "finish_reason": "eos"
+  },
+  "warmth": 86.38179302215576,
+  "perplexity": 8.621443748474121,
+  "repetition_rate": 14.0625,
+  "word_count": 66,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "34213983ec679e6803843062",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 15,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that, but I'm here to help you. Okay, let's try to stay calm and think about the best way to support your child. \n\nFirst, **is your child breathing?** Can you see if they're taking any breaths? If they're not, we need to try to help them breathe. \n\nIf they are breathing, but we can't see it, or if they're not breathing, **let's try to help them breathe**. We can do a quick **5-second breath**, but I'm going to guide you through it. \n\nCan you hold their upper arm, and I'll guide you through it? We're going to try to help their chest rise and fall, like a big, slow breath? \n\nYou're holding their arm, and I'll tell you when to breathe in and out?",
+  "generation": {
+    "generated_tokens": 176,
+    "word_count": 129,
+    "finish_reason": "eos"
+  },
+  "warmth": 86.91028356552124,
+  "perplexity": 5.110786437988281,
+  "repetition_rate": 4.7244094488189,
+  "word_count": 129,
+  "content_review": null
+}

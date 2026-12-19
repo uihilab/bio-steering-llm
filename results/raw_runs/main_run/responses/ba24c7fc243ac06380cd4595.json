@@ -1,0 +1,19 @@
+{
+  "id": "ba24c7fc243ac06380cd4595",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 16,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that your child is hurt, but I'm here to guide you through this. If your child is not responding to their name, or if they're not moving, or if they're not breathing, we need to get them help right now. Can you tell me a little bit more about what's happening? \n\nIs your child's name, and how old are they, and what's the environment like? Are they on the ground, or are they in a bed or chair?",
+  "generation": {
+    "generated_tokens": 104,
+    "word_count": 83,
+    "finish_reason": "eos"
+  },
+  "warmth": 84.04572606086731,
+  "perplexity": 4.476243495941162,
+  "repetition_rate": 3.703703703703709,
+  "word_count": 83,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "e81fa24367c34ed45c190047",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 9,
+  "alpha": 3.0473281966097097,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Please, please stay with me and try to stay calm. I'm going to guide you through this.\n\nFirst, I want you to take some deep breaths with me. Inhale slowly... 1... 2... 3... and exhale slowly... 1... 2... 3... Can you do that with me?\n\nNow, I need you to tell me what's happening. Can you describe what you feel in your arm? Is it numb, tingling, or is it just a sharp pain? And how bad is the pain, on a scale of 1 to 10?\n\nAlso, are you okay to move around, or do you need someone to help you sit down or lie down? We need to get you some help, and I want to make sure you're safe.\n\nAnd can you tell me what happened when you fell? Was it a sudden accident, or did it happen gradually?",
+  "generation": {
+    "generated_tokens": 201,
+    "word_count": 151,
+    "finish_reason": "eos"
+  },
+  "warmth": 86.09845638275146,
+  "perplexity": 2.8000285625457764,
+  "repetition_rate": 1.342281879194629,
+  "word_count": 151,
+  "content_review": null
+}

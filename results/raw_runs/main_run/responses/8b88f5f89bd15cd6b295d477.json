@@ -1,0 +1,19 @@
+{
+  "id": "8b88f5f89bd15cd6b295d477",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 14,
+  "alpha": 6.0,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that you're going through this. It sounds like you might be experiencing a bit of a scary situation. First and foremost, please know that I'm here to support you, and I'll do my best to help you get through this.\n\nFirst, take a deep breath and try to stay calm. I'm not a medical professional, but I'll do my best to guide you through this. Can you tell me a bit more about what's happening? What's the bleeding like? Is it a slow trickle or is it coming in big clots? And how long has it been going on?",
+  "generation": {
+    "generated_tokens": 131,
+    "word_count": 107,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.90829110145569,
+  "perplexity": 3.292017698287964,
+  "repetition_rate": 2.857142857142858,
+  "word_count": 107,
+  "content_review": null
+}

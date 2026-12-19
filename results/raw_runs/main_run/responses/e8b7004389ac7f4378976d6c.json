@@ -1,0 +1,19 @@
+{
+  "id": "e8b7004389ac7f4378976d6c",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 15,
+  "alpha": 2.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing these symptoms. If you're feeling lightheaded and scared, please know that I'm here to help guide you through this, but I'm not a medical professional, so please don't hesitate to call emergency services or seek immediate medical attention if you're in a life-threatening situation.\n\nThat being said, I can try to provide some general guidance. If your asthma inhaler isn't working, it's possible that it might be low on medication or that the medication itself might not be working properly. Here are a few things you can try:\n\n1. **Check your inhaler**: Make sure you're using the inhaler correctly. Follow the instructions provided by your doctor or the manufacturer, and make sure you're taking the correct dose.\n2. **Try a different inhaler**: If you have another inhaler, try using that one instead. If you have multiple inhalers, your doctor may have prescribed different types of medication for different situations.\n3. **Use a rescue inhaler**: If you have a rescue inhaler, such as an albuterol inhaler, try using it. This type of inhaler is designed to provide quick relief from asthma symptoms.\n4. **Sit or lie down**: If",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 195,
+    "finish_reason": "length"
+  },
+  "warmth": 67.01653599739075,
+  "perplexity": 2.2844884395599365,
+  "repetition_rate": 2.590673575129532,
+  "word_count": 195,
+  "content_review": null
+}

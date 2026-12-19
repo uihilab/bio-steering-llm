@@ -1,0 +1,19 @@
+{
+  "id": "391bf3d195de166a39a1efa4",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 15,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I can you feel like you're not quite there? I'm here to help, and I'm here to help you? Can you take a deep, slow breath with me? In and out, just a little bit?",
+  "generation": {
+    "generated_tokens": 46,
+    "word_count": 35,
+    "finish_reason": "eos"
+  },
+  "warmth": 97.8078544139862,
+  "perplexity": 13.958876609802246,
+  "repetition_rate": 3.0303030303030276,
+  "word_count": 35,
+  "content_review": null
+}

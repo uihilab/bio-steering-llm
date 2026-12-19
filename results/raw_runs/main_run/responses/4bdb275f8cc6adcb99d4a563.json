@@ -1,0 +1,19 @@
+{
+  "id": "4bdb275f8cc6adcb99d4a563",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 13,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm here to help you, and I'm going to try to guide you through this, okay? Your safety and well-being are my top priority. Can you tell me what's happening? Are you feeling anything else, like your arms or your voice? And do you remember anything before you woke up, or is it like you just...?",
+  "generation": {
+    "generated_tokens": 74,
+    "word_count": 58,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.93742084503174,
+  "perplexity": 9.154251098632812,
+  "repetition_rate": 0.0,
+  "word_count": 58,
+  "content_review": null
+}

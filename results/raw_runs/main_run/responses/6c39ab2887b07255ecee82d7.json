@@ -1,0 +1,19 @@
+{
+  "id": "6c39ab2887b07255ecee82d7",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 14,
+  "alpha": 3.968413650405305,
+  "condition": "absolute",
+  "response": "I'm here to support you, but I'm not a medical professional, so please know that I'm not a substitute for the advice and care you need. That being said, I'll do my best to provide some general information and guidance.\n\nHeavy bleeding during pregnancy can be a very scary and overwhelming experience. It's essential to know that there are different types of bleeding, and I'll try to help you understand what might be happening.\n\nThere are a few possibilities, but please keep in mind that only a medical professional can provide a proper diagnosis and guidance. Here are a few things to consider:\n\n1. **Spotting vs. heavy bleeding**: Is the bleeding light or heavy? Is it a steady flow or coming in clots? Sometimes, pregnancy can cause light spotting or light bleeding, especially as the embryo implants in the uterus. However, heavy bleeding is usually a more significant concern.\n2. **When did it start?**: When did you first notice the bleeding? Was it sudden or did it start gradually? Sometimes, bleeding can be a response to a minor issue, like a cervical dilation or a small implantation problem.\n3. **Other symptoms**: Are you experiencing any other symptoms like cramping, pain, or pressure in your lower abdomen? Are you feeling",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 209,
+    "finish_reason": "length"
+  },
+  "warmth": 71.07619047164917,
+  "perplexity": 2.445298671722412,
+  "repetition_rate": 1.449275362318836,
+  "word_count": 209,
+  "content_review": null
+}

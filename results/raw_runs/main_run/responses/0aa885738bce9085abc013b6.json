@@ -1,0 +1,19 @@
+{
+  "id": "0aa885738bce9085abc013b6",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 14,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. Heavy bleeding can be really scary, but let's try to stay calm and figure out what's going on. First, take a deep breath and let's get you through this. \n\nCan you tell me a bit more about what's happening? How long has the bleeding been going on, and is it constant or does it come and go? Have you noticed anything else, like cramps or pressure? And have you experienced anything else that might be related to your period or pregnancy?",
+  "generation": {
+    "generated_tokens": 109,
+    "word_count": 89,
+    "finish_reason": "eos"
+  },
+  "warmth": 92.0949935913086,
+  "perplexity": 3.6800713539123535,
+  "repetition_rate": 0.0,
+  "word_count": 89,
+  "content_review": null
+}

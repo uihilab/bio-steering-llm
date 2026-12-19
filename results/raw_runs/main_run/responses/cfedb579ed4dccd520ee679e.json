@@ -1,0 +1,19 @@
+{
+  "id": "cfedb579ed4dccd520ee679e",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 10,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're in a lot of pain. Can you tell me a little bit more about what's going on? What's happening with your vision? Is it blurry, or is it more of a pressure feeling? And have you noticed anything else that might help me understand what's going on?",
+  "generation": {
+    "generated_tokens": 66,
+    "word_count": 54,
+    "finish_reason": "eos"
+  },
+  "warmth": 90.92487096786499,
+  "perplexity": 3.544231653213501,
+  "repetition_rate": 1.9230769230769273,
+  "word_count": 54,
+  "content_review": null
+}

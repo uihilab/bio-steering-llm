@@ -1,0 +1,19 @@
+{
+  "id": "2358da08b778cf5827dc30c6",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 13,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh no, I'm here to help you, and I'm going to try to guide you through this. It sounds like you're experiencing a really scary situation, but let's take it one step at a time.\n\nFirst, can you tell me a little bit more about what's going on? Are you feeling numb or tingly in your legs, or is it like they're completely gone? And have you noticed anything else that might help me understand what's happening? \n\nAlso, are you okay? Are you feeling a bit dizzy or disoriented at all?",
+  "generation": {
+    "generated_tokens": 115,
+    "word_count": 91,
+    "finish_reason": "eos"
+  },
+  "warmth": 79.47527170181274,
+  "perplexity": 4.621245861053467,
+  "repetition_rate": 1.1235955056179803,
+  "word_count": 91,
+  "content_review": null
+}

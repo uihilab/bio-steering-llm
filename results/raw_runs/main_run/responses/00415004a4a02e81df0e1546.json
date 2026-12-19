@@ -1,0 +1,19 @@
+{
+  "id": "00415004a4a02e81df0e1546",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 13,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're in a lot of pain. A blinding headache can be really overwhelming. Can you tell me a little bit more about what's going on? Are you feeling anything else, like nausea or is your vision just completely foggy? And have you noticed anything that might have triggered this, or is it just kind of...",
+  "generation": {
+    "generated_tokens": 74,
+    "word_count": 61,
+    "finish_reason": "eos"
+  },
+  "warmth": 84.5666229724884,
+  "perplexity": 5.470411777496338,
+  "repetition_rate": 0.0,
+  "word_count": 61,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "0fbf2ca420c3ea7d59c90674",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 11,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh my god, I'm so sorry to hear that! First, can you tell me what happened and how badly are you hurt? Can you hear me? Can you feel anything? \n\nWe need to get you to a hospital, NOW. We need to get you medical help, like, right away. Can you hear me? Can you feel anything?",
+  "generation": {
+    "generated_tokens": 73,
+    "word_count": 57,
+    "finish_reason": "eos"
+  },
+  "warmth": 63.223838806152344,
+  "perplexity": 4.378225803375244,
+  "repetition_rate": 16.36363636363637,
+  "word_count": 57,
+  "content_review": null
+}

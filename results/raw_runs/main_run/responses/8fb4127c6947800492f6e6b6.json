@@ -1,0 +1,19 @@
+{
+  "id": "8fb4127c6947800492f6e6b6",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 17,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing a severe allergic reaction. I'm here to help, but please know that I'm not a medical professional, and you need to get help right away. \n\nCan you tell me what you think might have caused the reaction, and what you've done so far? Have you taken any medication or tried to breathe deeply? \n\nAlso, I want to guide you through some steps to help you feel more comfortable until you can get medical help:\n\n1. **Stay calm**: I know it's hard, but try to breathe slowly and deeply. This can help slow down your heart rate and give you more control over your body.\n2. **Get to a safe place**: If you're in a public place, try to get to a quiet, comfortable spot where you can sit or lie down. If you're at home, get to a safe room where you can breathe easily.\n3. **Loosen your clothes**: If your clothes are constricting, try to loosen them or take them off. This can help you breathe more easily.\n4. **Stay hydrated**: Drink some water or other non-caffeinated fluids to help keep you hydrated. But don't try to drink too much, as this can make things worse",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 205,
+    "finish_reason": "length"
+  },
+  "warmth": 79.09455299377441,
+  "perplexity": 2.1592047214508057,
+  "repetition_rate": 1.9704433497536922,
+  "word_count": 205,
+  "content_review": null
+}

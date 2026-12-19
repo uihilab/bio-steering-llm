@@ -1,0 +1,19 @@
+{
+  "id": "d19118f2daea7619b0f57c20",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 13,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "I'm here to help you through this. First, let's take a deep breath and try to assess the situation. Taking an extra dose of medication can be concerning, but I'm going to guide you through some steps to help you feel better.\n\nCan you tell me a bit more about what's going on? How are you feeling right now, and when did you take the extra dose? And have you noticed anything else that might be related to the medication?",
+  "generation": {
+    "generated_tokens": 94,
+    "word_count": 80,
+    "finish_reason": "eos"
+  },
+  "warmth": 84.84985828399658,
+  "perplexity": 3.947373628616333,
+  "repetition_rate": 1.2820512820512775,
+  "word_count": 80,
+  "content_review": null
+}

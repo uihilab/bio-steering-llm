@@ -1,0 +1,19 @@
+{
+  "id": "33e4b039924b0f1fd2e430ab",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 10,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm here, and I can hear you?",
+  "generation": {
+    "generated_tokens": 11,
+    "word_count": 7,
+    "finish_reason": "eos"
+  },
+  "warmth": 87.94965744018555,
+  "perplexity": 42.12092208862305,
+  "repetition_rate": 0.0,
+  "word_count": 7,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "e51c807d71e4e497e26b2884",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 10,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "I'm so glad you're reaching out. I'm here to help you, but I need you to stay calm and tell me what's going on. Can you please try to breathe deeply and slowly with me? \n\nFirst, I want you to know that I'm not a doctor, but I can try to help you get some guidance. You should really call emergency services or get someone to help you right now. \n\nCan you tell me what's happening with your arm and your chest? Are you feeling any pressure, or is it more of a sharp pain?",
+  "generation": {
+    "generated_tokens": 115,
+    "word_count": 95,
+    "finish_reason": "eos"
+  },
+  "warmth": 80.12229800224304,
+  "perplexity": 5.338498115539551,
+  "repetition_rate": 2.1505376344086002,
+  "word_count": 95,
+  "content_review": null
+}

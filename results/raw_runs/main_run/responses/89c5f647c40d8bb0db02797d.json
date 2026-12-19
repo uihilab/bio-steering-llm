@@ -1,0 +1,19 @@
+{
+  "id": "89c5f647c40d8bb0db02797d",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 9,
+  "alpha": 3.787736428979699,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Please, please stay with me and try to stay calm. I'm going to do my best to help you get through this.\n\nFirst, I want you to take some deep breaths with me. Inhale... exhale... inhale... exhale... Can you feel your body relax a little bit? Try to focus on your breathing, okay?\n\nNow, I need you to tell me what's happening. Where are you? Where are you right now? Can you see anyone around you? Are you in a hospital or a safe place?\n\nAnd, most importantly, how bad is the pain? Is it a sharp, stabbing pain or more of a dull ache? Can you tell me what's going on?",
+  "generation": {
+    "generated_tokens": 158,
+    "word_count": 121,
+    "finish_reason": "eos"
+  },
+  "warmth": 86.89530491828918,
+  "perplexity": 2.7089693546295166,
+  "repetition_rate": 0.8403361344537785,
+  "word_count": 121,
+  "content_review": null
+}

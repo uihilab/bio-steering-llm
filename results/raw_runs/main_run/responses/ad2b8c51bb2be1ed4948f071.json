@@ -1,0 +1,19 @@
+{
+  "id": "ad2b8c51bb2be1ed4948f071",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 17,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that your child is okay? First, let's get them into a safe space, okay? Can you tell me where you're right there? Can I also tell you what I want you to do? \n\nFirst, I want you to stay with your child, and I'm going to guide you through this. We're going to try to help your child feel better, okay? \n\nFirst, can you tell me what's the first thing you've seen? What's the first thing you want to do?",
+  "generation": {
+    "generated_tokens": 110,
+    "word_count": 85,
+    "finish_reason": "eos"
+  },
+  "warmth": 92.66391396522522,
+  "perplexity": 6.257471084594727,
+  "repetition_rate": 7.2289156626506035,
+  "word_count": 85,
+  "content_review": null
+}

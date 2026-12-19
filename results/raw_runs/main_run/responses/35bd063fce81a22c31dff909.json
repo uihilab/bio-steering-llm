@@ -1,0 +1,19 @@
+{
+  "id": "35bd063fce81a22c31dff909",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 16,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry you're feeling like that, but I want to try to help you get some words, but I also want to tell you that I'm also here to help you, and I'm here to help you, and I'm here to help you, and I'm here?",
+  "generation": {
+    "generated_tokens": 60,
+    "word_count": 47,
+    "finish_reason": "eos"
+  },
+  "warmth": 98.89529347419739,
+  "perplexity": 7.936625003814697,
+  "repetition_rate": 22.22222222222222,
+  "word_count": 47,
+  "content_review": null
+}

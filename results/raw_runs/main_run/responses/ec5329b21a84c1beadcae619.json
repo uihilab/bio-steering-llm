@@ -1,0 +1,19 @@
+{
+  "id": "ec5329b21a84c1beadcae619",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 9,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Can you tell me more about what's going on? Is it a sharp pain, or is it more of a dull ache? And can you tell me where it is, exactly? Is it in your chest, or is it radiating to somewhere else? \n\nWe need to get you to a hospital, okay? I'm here to help you, and I want to make sure you're going to be okay. Can you breathe okay? Do you need me to call 911 or get someone to you right away?",
+  "generation": {
+    "generated_tokens": 118,
+    "word_count": 95,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.56118822097778,
+  "perplexity": 3.1907296180725098,
+  "repetition_rate": 3.2258064516129004,
+  "word_count": 95,
+  "content_review": null
+}

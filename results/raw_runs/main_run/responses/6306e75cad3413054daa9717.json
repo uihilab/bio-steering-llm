@@ -1,0 +1,19 @@
+{
+  "id": "6306e75cad3413054daa9717",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 11,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "Oh no, I can see that you're in a really tough spot right now. I'm so sorry that you're feeling like you're in a lot of pain and I don't even know how you're even still here, okay?",
+  "generation": {
+    "generated_tokens": 49,
+    "word_count": 38,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.97675800323486,
+  "perplexity": 8.506017684936523,
+  "repetition_rate": 2.777777777777779,
+  "word_count": 38,
+  "content_review": null
+}

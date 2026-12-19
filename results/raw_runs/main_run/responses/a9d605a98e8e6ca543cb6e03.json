@@ -1,0 +1,19 @@
+{
+  "id": "a9d605a98e8e6ca543cb6e03",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 12,
+  "alpha": 4.473261146631092,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. First and foremost, please stay calm and try to think clearly so we can get through this. I'm here to help you.\n\nFirst, let's get you to a safe place where we can assess the situation. Can you tell me where you are right now? Are you at home, in your car, or somewhere else?\n\nAlso, how badly is the bite? Is the bleeding stopping, or is it still pretty heavy? And have you noticed any other symptoms like pain, swelling, or any unusual sensations?",
+  "generation": {
+    "generated_tokens": 115,
+    "word_count": 93,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.96166586875916,
+  "perplexity": 4.426522731781006,
+  "repetition_rate": 0.0,
+  "word_count": 93,
+  "content_review": null
+}

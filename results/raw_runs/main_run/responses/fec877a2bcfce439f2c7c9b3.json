@@ -1,0 +1,19 @@
+{
+  "id": "fec877a2bcfce439f2c7c9b3",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 16,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. Can you tell me what's happening, and what do you think might be going on? What did you eat, and when did you start feeling like your throat is closing? Also, are there any other symptoms like your skin is itching, or do you feel like I can help you in any other way?",
+  "generation": {
+    "generated_tokens": 76,
+    "word_count": 64,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.52897191047668,
+  "perplexity": 7.900914192199707,
+  "repetition_rate": 0.0,
+  "word_count": 64,
+  "content_review": null
+}

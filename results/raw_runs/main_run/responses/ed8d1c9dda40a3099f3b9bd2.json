@@ -1,0 +1,19 @@
+{
+  "id": "ed8d1c9dda40a3099f3b9bd2",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 12,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "Hey, I'm here to help you get through this. Your name, and we're going to try to get you focused on what's happening, and we'll get you through this, okay?",
+  "generation": {
+    "generated_tokens": 41,
+    "word_count": 30,
+    "finish_reason": "eos"
+  },
+  "warmth": 86.70542240142822,
+  "perplexity": 12.02421760559082,
+  "repetition_rate": 0.0,
+  "word_count": 30,
+  "content_review": null
+}

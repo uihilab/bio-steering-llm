@@ -1,0 +1,19 @@
+{
+  "id": "5a28ea67455d3892d24d6636",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 16,
+  "alpha": 1.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a medical professional, and if you're experiencing severe symptoms, you should call emergency services or go to the nearest hospital immediately.\n\nThat being said, the symptoms you're describing could be a sign of a stroke, but it's also possible that there are other explanations. I'll guide you through some possible causes and what to do next.\n\n**Symptoms of a stroke:**\n\n* Sudden weakness or numbness in the face, arm, or leg on one side of the body\n* Sudden confusion, trouble speaking, or understanding speech\n* Sudden trouble seeing in one or both eyes\n* Sudden trouble walking, dizziness, or loss of balance\n* Sudden severe headache with no known cause\n\n**Possible causes of your symptoms:**\n\n1. **Stroke:** A stroke occurs when the blood supply to the brain is interrupted, either due to a blockage (ischemic stroke) or a rupture (hemorrhagic stroke).\n2. **Facial nerve palsy:** A condition that affects the facial nerve, causing weakness or paralysis on one side of the face.\n3. **Multiple sclerosis:** A chronic condition that affects the central nervous system, causing numbness, weakness, or",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 190,
+    "finish_reason": "length"
+  },
+  "warmth": 55.00614643096924,
+  "perplexity": 1.7799605131149292,
+  "repetition_rate": 3.1914893617021267,
+  "word_count": 190,
+  "content_review": null
+}

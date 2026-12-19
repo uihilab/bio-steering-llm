@@ -1,0 +1,19 @@
+{
+  "id": "cc7992a07ee86069efe9c4c0",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 17,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "I'm here to help, but please know that I'm not a substitute for a medical professional. If you're experiencing a heart racing and feeling like you're going to pass out, it's essential to prioritize your safety and get help right away.\n\nCan you tell me a bit more about what's happening? How long have you been feeling this way? Have you experienced anything that might have triggered it? And are you in a safe place where you can sit or lie down?\n\nIn the meantime, I can try to guide you through some steps to help calm your heart rate and get you feeling better. But please, let's get you some medical attention as soon as possible, okay?\n\nHere are some things you can try to help calm your heart rate:\n\n1. **Take slow, deep breaths**: Inhale slowly through your nose, hold it for a second, and then exhale slowly through your mouth. Try to breathe at a rate of about 6-8 breaths per minute.\n2. **Sit or lie down**: If you're feeling like you might pass out, try to sit or lie down in a comfortable position. This can help your body feel more stable.\n3. **Put your feet up**: If you're sitting, try putting your",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 207,
+    "finish_reason": "length"
+  },
+  "warmth": 72.82184362411499,
+  "perplexity": 2.159027099609375,
+  "repetition_rate": 2.9268292682926855,
+  "word_count": 207,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "7d4b94749b035269ef19f03b",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 10,
+  "alpha": 3.787736428979699,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. First and foremost, please try to stay calm and focus on your breathing. I'm here to help you as much as I can, but I need you to know that you need to get medical attention ASAP.\n\nCan you tell me where you are right now? Are you at home, in a hospital, or somewhere else? And do you have anyone with you who can help you get the help you need?\n\nAlso, try to take slow, deep breaths with me, and let's get you through this. We'll get you the help you need, okay?",
+  "generation": {
+    "generated_tokens": 126,
+    "word_count": 103,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.48084807395935,
+  "perplexity": 3.2966432571411133,
+  "repetition_rate": 0.990099009900991,
+  "word_count": 103,
+  "content_review": null
+}

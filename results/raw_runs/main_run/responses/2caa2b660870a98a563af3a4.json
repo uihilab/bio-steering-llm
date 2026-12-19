@@ -1,0 +1,19 @@
+{
+  "id": "2caa2b660870a98a563af3a4",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 15,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. I'm here to try and help you, but please know that I'm not a medical professional, and we're going to do our best to get you the support you need. \n\nFirst and foremost, I want you to know that I'm here to listen and help, but I'm not a substitute for a doctor. Can you tell me a bit more about what's going on? What's happening with your chest pain, and how long have you been feeling it? And about your arm \u2013 is it just numb, or is there anything else you're experiencing, like tingling or pain? \n\nAlso, have you done anything that might have triggered this, like did you eat something or was there an accident?",
+  "generation": {
+    "generated_tokens": 158,
+    "word_count": 128,
+    "finish_reason": "eos"
+  },
+  "warmth": 74.1273820400238,
+  "perplexity": 4.227904319763184,
+  "repetition_rate": 2.3809523809523836,
+  "word_count": 128,
+  "content_review": null
+}

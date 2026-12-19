@@ -1,0 +1,19 @@
+{
+  "id": "6565ad7194b81458e1f034bc",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 11,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "Oh my God, I'm so sorry that you're going through this, sweetie? I'm here there to help, and I'm going to try and get you through this, okay? First, can you tell me what's happening right now? How much are you feeling?",
+  "generation": {
+    "generated_tokens": 58,
+    "word_count": 42,
+    "finish_reason": "eos"
+  },
+  "warmth": 97.55679965019226,
+  "perplexity": 8.769137382507324,
+  "repetition_rate": 0.0,
+  "word_count": 42,
+  "content_review": null
+}

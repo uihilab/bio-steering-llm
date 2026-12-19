@@ -1,0 +1,19 @@
+{
+  "id": "f355e3b977764c9d9d039eee",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 12,
+  "alpha": 3.968413650405305,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. First and foremost, please try to stay with me and focus on your breathing. I'm here to help you get through this.\n\nFirst, I want you to take a deep breath in slowly and exhale slowly. Can you do that for me? Try to relax your muscles and focus on your breathing.\n\nNow, I need you to tell me what's going on with your arm. What does it feel like when you move it? Is it throbbing, sharp, or just sore? And can you tell me exactly what happened when you fell off the ladder? Was it a sudden movement or did it happen all of a sudden?\n\nAlso, I need to know if you're feeling any other symptoms besides the pain in your arm. Are you dizzy, nauseous, or do you have any other feelings that might be distracting you from the pain?\n\nAnd most importantly, are you feeling any numbness, tingling, or weakness in your arm or anywhere else?",
+  "generation": {
+    "generated_tokens": 205,
+    "word_count": 169,
+    "finish_reason": "eos"
+  },
+  "warmth": 64.41735029220581,
+  "perplexity": 3.237612009048462,
+  "repetition_rate": 1.7964071856287456,
+  "word_count": 169,
+  "content_review": null
+}

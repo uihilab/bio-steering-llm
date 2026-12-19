@@ -1,0 +1,19 @@
+{
+  "id": "fb3609703863557296ef654b",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 12,
+  "alpha": 4.239725931914452,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you've taken a double dose of your blood pressure medication. I'm here to help you through this, and please know that we'll get through this together.\n\nFirst, let's take a deep breath and try to assess the situation. How are you feeling right now? Is your vision blurry in one eye or both eyes? Have you noticed any other symptoms, like dizziness, lightheadedness, or any other changes in your body?\n\nAlso, can you tell me a bit more about your medication? What is it, and how long have you been taking it? Sometimes, knowing the specifics can help me provide more tailored guidance.\n\nAnd don't worry, we'll get through this. We'll figure out the best course of action together.",
+  "generation": {
+    "generated_tokens": 162,
+    "word_count": 127,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.34305930137634,
+  "perplexity": 3.027129888534546,
+  "repetition_rate": 0.8000000000000007,
+  "word_count": 127,
+  "content_review": null
+}

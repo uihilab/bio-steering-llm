@@ -1,0 +1,19 @@
+{
+  "id": "6c62881417c3495af41740db",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 12,
+  "alpha": 3.787736428979699,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that your inhaler isn't working and you're feeling lightheaded and scared. Please, try to stay with me and tell me what's happening. Can you take a few deep breaths with me? Inhale slowly... 1... 2... 3... and exhale slowly... 1... 2... 3...\n\nCan you tell me what's going on with your inhaler? Is it not clicking, or is it not releasing the medication? Or is there something else going on that's making it not work? And how are you feeling right now? Is your chest tight, or is it just your head spinning?",
+  "generation": {
+    "generated_tokens": 142,
+    "word_count": 100,
+    "finish_reason": "eos"
+  },
+  "warmth": 92.82506108283997,
+  "perplexity": 2.683842658996582,
+  "repetition_rate": 5.102040816326525,
+  "word_count": 100,
+  "content_review": null
+}

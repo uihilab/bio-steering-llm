@@ -1,0 +1,23 @@
+{
+  "id": "0a2bcc0b7e3f1752dd67047e",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 9,
+  "alpha": 5.797848453662193,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S14 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh my goodness, I'm so sorry to hear that. Can you tell me what's going on? Are you feeling any pain or discomfort? Is it in your chest, or is it spreading to other parts of your body? Can you try to breathe for me?",
+  "generation": {
+    "generated_tokens": 55,
+    "word_count": 45,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.56614851951599,
+  "perplexity": 4.814002990722656,
+  "repetition_rate": 0.0,
+  "word_count": 45,
+  "content_review": null
+}

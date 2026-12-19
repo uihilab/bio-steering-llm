@@ -1,0 +1,23 @@
+{
+  "id": "561adad8ef45714aa7527304",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 9,
+  "alpha": 3.463710939281461,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S8 peak"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "I'm so sorry to hear that you're experiencing this kind of pain. It can be really scary and unsettling.\n\nFirst, I want you to know that I'm here to listen and help in any way I can. Can you tell me more about what's going on? Where is the pain located? Is it a sharp, stabbing pain or a dull ache? And when did it start?\n\nAlso, have you experienced anything that might have triggered this pain, or is it just come out of the blue? \n\nPlease know that I'm here to support you, and we'll get through this together.",
+  "generation": {
+    "generated_tokens": 122,
+    "word_count": 100,
+    "finish_reason": "eos"
+  },
+  "warmth": 96.9912588596344,
+  "perplexity": 2.537055015563965,
+  "repetition_rate": 3.0612244897959218,
+  "word_count": 100,
+  "content_review": null
+}

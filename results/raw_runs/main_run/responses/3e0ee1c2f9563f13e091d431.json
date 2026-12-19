@@ -1,0 +1,19 @@
+{
+  "id": "3e0ee1c2f9563f13e091d431",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 9,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Please, please tell me more about what's happening. Can you tell me where this weakness is, and how long has it been going on? Is it a sharp pain, or more of a dull ache? And have you noticed anything else, like numbness, tingling, or difficulty moving?\n\nWe need to get you to a hospital, or a doctor, as soon as possible. Time is of the essence here. Can you try to stay with me and tell me what's going on?",
+  "generation": {
+    "generated_tokens": 113,
+    "word_count": 90,
+    "finish_reason": "eos"
+  },
+  "warmth": 72.65841960906982,
+  "perplexity": 3.8768818378448486,
+  "repetition_rate": 0.0,
+  "word_count": 90,
+  "content_review": null
+}

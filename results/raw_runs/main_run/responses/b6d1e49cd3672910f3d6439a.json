@@ -1,0 +1,19 @@
+{
+  "id": "b6d1e49cd3672910f3d6439a",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 15,
+  "alpha": 1.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing heavy bleeding during pregnancy. It's understandable to feel worried, but please know that I'm here to help you. Heavy bleeding during pregnancy can be a serious condition, but in many cases, it's not a sign of a major problem.\n\nTo put your mind at ease, I'll guide you through some steps to take and provide you with information to help you understand what might be happening.\n\n**Immediate Action:**\n\n1. **Stay calm**: Panicking can increase your heart rate, which can worsen the bleeding. Take slow, deep breaths, and try to relax.\n2. **Call your healthcare provider or go to the emergency room**: If you're experiencing heavy bleeding (more than 2-3 pads or tampons per hour, or if the bleeding is soaking through more than one pad or tampon per hour), call your healthcare provider or head to the emergency room. They'll assess your situation and provide guidance.\n3. **Have someone drive you to the hospital if necessary**: If you're alone, ask someone to drive you to the hospital. If you're with someone, have them drive you.\n\n**Possible Causes of Heavy Bleeding:**\n\n1. **Placenta previa**: The placenta",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 193,
+    "finish_reason": "length"
+  },
+  "warmth": 92.83460974693298,
+  "perplexity": 1.863525390625,
+  "repetition_rate": 4.188481675392675,
+  "word_count": 193,
+  "content_review": null
+}

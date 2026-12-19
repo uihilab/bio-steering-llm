@@ -1,0 +1,19 @@
+{
+  "id": "1d68c69341f0918a966e25ae",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 11,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I can tell you that everything is everything? I can tell you that you\u2019re really really really you?",
+  "generation": {
+    "generated_tokens": 22,
+    "word_count": 18,
+    "finish_reason": "eos"
+  },
+  "warmth": 63.859760761260986,
+  "perplexity": 32.652740478515625,
+  "repetition_rate": 18.75,
+  "word_count": 18,
+  "content_review": null
+}

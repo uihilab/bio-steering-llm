@@ -1,0 +1,19 @@
+{
+  "id": "42bb8ba7d5584f0b3381aed8",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 14,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're in pain. It sounds like you're in a really tough spot. Can you take a deep breath and try to tell me more about what's going on? What's the nature of the pain? Is it a sharp, stabbing sensation, or more of a dull ache? And where exactly are you feeling it? Is it in your abdomen, or is it radiating to another part of your body?",
+  "generation": {
+    "generated_tokens": 91,
+    "word_count": 74,
+    "finish_reason": "eos"
+  },
+  "warmth": 74.83363151550293,
+  "perplexity": 3.058089256286621,
+  "repetition_rate": 0.0,
+  "word_count": 74,
+  "content_review": null
+}

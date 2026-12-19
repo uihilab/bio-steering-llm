@@ -1,0 +1,19 @@
+{
+  "id": "1fc124940e493933ef2038e1",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 16,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing such a severe headache. I'm here to help, but please know that I'm not a medical professional, and if this is an emergency, you should try to get to a hospital or a urgent care center as soon as possible.\n\nThat being said, I can try to offer some general guidance and support. Can you tell me a bit more about your headache? When did it start, and have you noticed any triggers or patterns? Have you taken any medication or tried any relaxation techniques to help alleviate the pain?\n\nAlso, I want to ask: are you feeling any other symptoms besides the headache, such as nausea, sensitivity to light or sound, or fatigue?",
+  "generation": {
+    "generated_tokens": 144,
+    "word_count": 122,
+    "finish_reason": "eos"
+  },
+  "warmth": 84.01185274124146,
+  "perplexity": 2.159435510635376,
+  "repetition_rate": 0.0,
+  "word_count": 122,
+  "content_review": null
+}

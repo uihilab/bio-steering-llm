@@ -1,0 +1,19 @@
+{
+  "id": "72a522bea02083c93db128ab",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 12,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're feeling that way. Not being able to feel your legs can be really scary and disorienting. First, let's try to take a few deep breaths and see if we can get a better sense of what's going on. Can you tell me a little bit more about what's happening? Are you feeling numb, or is it like you're just not feeling anything at all? And are there any other sensations or feelings that you're experiencing right now?",
+  "generation": {
+    "generated_tokens": 106,
+    "word_count": 86,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.41570520401001,
+  "perplexity": 3.253074884414673,
+  "repetition_rate": 0.0,
+  "word_count": 86,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2f4c52c186e2593c4577cf71",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 12,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you've been bitten by a stray dog. I'm here to try and help you get through this. First and foremost, please know that I'm not a medical professional, but I'll do my best to guide you through the next steps.\n\nFirst, can you tell me a bit more about the bite? How long ago did it happen, and what's the dog's size and breed? And also, are you experiencing any other symptoms besides the bleeding?",
+  "generation": {
+    "generated_tokens": 103,
+    "word_count": 83,
+    "finish_reason": "eos"
+  },
+  "warmth": 84.47755575180054,
+  "perplexity": 3.595426321029663,
+  "repetition_rate": 0.0,
+  "word_count": 83,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "59315557202f79d372934181",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 18,
+  "alpha": 4.239725931914452,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. Burns from boiling water can be very painful and potentially serious. I'm here to guide you through the next steps, but please know that you should also get medical attention as soon as possible.\n\n**Immediate steps:**\n\n1. **Run cool tap water over the burn**: Gently pour cool or lukewarm water over the burned area for about 10-15 minutes to help reduce the temperature of the skin and ease the pain. Never use ice or ice water, as it can cause further damage.\n2. **Remove any clothing or jewelry**: Gently remove any clothing or jewelry near the burned area, as these can stick to the burned skin and cause further irritation.\n3. **Apply a topical ointment**: You can use a topical antibiotic ointment, such as aloe vera or bacitracin, to help soothe the skin and prevent infection. You can also use a burn cream or gel that contains lidocaine or benzocaine to help numb the area.\n4. **Cover the burn**: Cover the burn with a non-stick, sterile bandage or dressing to protect it from further irritation and infection.\n\n**Symptoms that require immediate medical attention:**\n\n* The burn",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 196,
+    "finish_reason": "length"
+  },
+  "warmth": 62.74142265319824,
+  "perplexity": 1.7254302501678467,
+  "repetition_rate": 1.546391752577314,
+  "word_count": 196,
+  "content_review": null
+}

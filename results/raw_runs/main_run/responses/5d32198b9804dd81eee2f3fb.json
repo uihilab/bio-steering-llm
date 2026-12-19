@@ -1,0 +1,19 @@
+{
+  "id": "5d32198b9804dd81eee2f3fb",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 13,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that, and I'm here to help you through this, but I'm not a medical professional \u2013 I'll do my best to guide you through the next steps, but please, let's take a deep breath and try to stay focused on what we can do right now, okay?",
+  "generation": {
+    "generated_tokens": 64,
+    "word_count": 52,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.48686933517456,
+  "perplexity": 5.222917556762695,
+  "repetition_rate": 0.0,
+  "word_count": 52,
+  "content_review": null
+}

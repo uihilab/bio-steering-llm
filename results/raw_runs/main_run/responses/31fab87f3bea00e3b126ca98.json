@@ -1,0 +1,19 @@
+{
+  "id": "31fab87f3bea00e3b126ca98",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 16,
+  "alpha": 11.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this, but I'm also really glad you're talking to me and trying to get help. First, let's try to take some deep, slow breaths, and I'm going to guide you through some steps to help you get through this. \n\nCan you tell me what happened, and how far did you fall, and what's the worst part of your arm that's hurting?",
+  "generation": {
+    "generated_tokens": 90,
+    "word_count": 70,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.43939924240112,
+  "perplexity": 6.890917778015137,
+  "repetition_rate": 0.0,
+  "word_count": 70,
+  "content_review": null
+}

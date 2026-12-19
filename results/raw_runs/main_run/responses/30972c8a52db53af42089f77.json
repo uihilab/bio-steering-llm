@@ -1,0 +1,19 @@
+{
+  "id": "30972c8a52db53af42089f77",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 15,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm here to help, but I'm not a medical professional, but I can try to guide you, but you're also gonna be here, and I can do a few things?",
+  "generation": {
+    "generated_tokens": 39,
+    "word_count": 30,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.75852823257446,
+  "perplexity": 17.524368286132812,
+  "repetition_rate": 0.0,
+  "word_count": 30,
+  "content_review": null
+}

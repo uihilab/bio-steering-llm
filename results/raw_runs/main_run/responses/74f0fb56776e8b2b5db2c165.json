@@ -1,0 +1,19 @@
+{
+  "id": "74f0fb56776e8b2b5db2c165",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 9,
+  "alpha": 3.968413650405305,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. It sounds like you're having a bit of a panic attack. Can you tell me what's going on? Is there something specific that's causing you to feel this way, or is it just a sudden feeling that's come on out of nowhere? \n\nAlso, are you in a safe place where you can sit or lie down? Do you have someone with you who can help?",
+  "generation": {
+    "generated_tokens": 89,
+    "word_count": 73,
+    "finish_reason": "eos"
+  },
+  "warmth": 71.26539349555969,
+  "perplexity": 3.171119451522827,
+  "repetition_rate": 0.0,
+  "word_count": 73,
+  "content_review": null
+}

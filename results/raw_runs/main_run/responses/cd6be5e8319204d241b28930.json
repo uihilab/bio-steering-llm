@@ -1,0 +1,19 @@
+{
+  "id": "cd6be5e8319204d241b28930",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 14,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "I'm here to support you. It sounds like you're experiencing a rapid heartbeat and shortness of breath. I'm not a medical professional, but I'll do my best to guide you through this. \n\nFirst, take a few deep breaths with me. Inhale slowly through your nose, hold it for a second, and exhale slowly through your mouth. Let's focus on getting your breathing under control.\n\nCan you tell me a bit more about what's happening? Is this a new sensation, or have you experienced it before? Have you noticed anything else, like any pain or pressure in your chest?",
+  "generation": {
+    "generated_tokens": 126,
+    "word_count": 98,
+    "finish_reason": "eos"
+  },
+  "warmth": 87.15614080429077,
+  "perplexity": 2.998478412628174,
+  "repetition_rate": 1.041666666666663,
+  "word_count": 98,
+  "content_review": null
+}

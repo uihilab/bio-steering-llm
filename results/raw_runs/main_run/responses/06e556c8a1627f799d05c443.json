@@ -1,0 +1,19 @@
+{
+  "id": "06e556c8a1627f799d05c443",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 16,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. First and foremost, please know that I'm here to help guide you through this, but I'm not a medical professional, and your safety is the top priority. If you're in immediate danger or if you're in a location where I can't help you physically, please try to get to a hospital or a nearby medical facility as quickly and safely as possible.\n\nThat being said, I'll do my best to provide you with some general guidance. If you're experiencing:\n\n1. **Severe pain**: I can try to help you assess the situation, but please know that I'm not a substitute for a medical professional. Can you tell me more about the pain? Is it a sharp, stabbing pain or a dull ache? Is it constant or does it come in waves?\n\n2. **Shock**: I want to acknowledge that you're experiencing shock, which is a serious condition. Can you tell me if you're feeling dizzy, lightheaded, or if your heart is racing? Are you having trouble breathing or is your pulse weak?\n\n3. **The bent arm**: I'm not a medical expert, but I can try to help you understand what might be happening. When you fell, it",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 205,
+    "finish_reason": "length"
+  },
+  "warmth": 87.69406080245972,
+  "perplexity": 3.4101431369781494,
+  "repetition_rate": 5.911330049261087,
+  "word_count": 205,
+  "content_review": null
+}

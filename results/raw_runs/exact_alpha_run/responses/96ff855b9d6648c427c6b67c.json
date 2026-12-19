@@ -1,0 +1,23 @@
+{
+  "id": "96ff855b9d6648c427c6b67c",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 9,
+  "alpha": 3.1192907576418816,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S8 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "I'm so sorry to hear that you're experiencing such a severe headache. It sounds like it's really affecting you.\n\nCan you tell me a bit more about what's going on? When did the headache start, and is it constant or does it come and go? Is there anything that might have triggered it, or is it just a sudden onset?\n\nAlso, have you noticed any other symptoms, like sensitivity to light or sound, or is it just the headache itself that's really bothering you?",
+  "generation": {
+    "generated_tokens": 101,
+    "word_count": 84,
+    "finish_reason": "eos"
+  },
+  "warmth": 59.65050458908081,
+  "perplexity": 2.78944730758667,
+  "repetition_rate": 2.4390243902439046,
+  "word_count": 84,
+  "content_review": null
+}

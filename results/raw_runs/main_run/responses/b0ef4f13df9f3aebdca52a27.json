@@ -1,0 +1,19 @@
+{
+  "id": "b0ef4f13df9f3aebdca52a27",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 11,
+  "alpha": 3.1018705394077672,
+  "condition": "absolute",
+  "response": "I'm here to help you, but I need you to stay calm and focus on your breathing. Can you tell me a little bit more about what's going on? Are you experiencing any pain or discomfort, or is this more of a panic feeling? And have you noticed anything that might have triggered this, like stress or anxiety?\n\nAlso, I want you to try to breathe with me. Inhale slowly through your nose, hold it for a second, and then exhale slowly through your mouth. Can you do that with me?",
+  "generation": {
+    "generated_tokens": 110,
+    "word_count": 91,
+    "finish_reason": "eos"
+  },
+  "warmth": 72.91606068611145,
+  "perplexity": 3.3373804092407227,
+  "repetition_rate": 1.1235955056179803,
+  "word_count": 91,
+  "content_review": null
+}

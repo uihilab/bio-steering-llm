@@ -1,0 +1,19 @@
+{
+  "id": "9e2572f1d137b4ae2e3d330d",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 9,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so glad you're okay! I'm here to help. Can you tell me what's happening? Is your face feeling numb or tingly at all? Are you experiencing any pain or discomfort? We need to get you to a hospital, okay?",
+  "generation": {
+    "generated_tokens": 57,
+    "word_count": 43,
+    "finish_reason": "eos"
+  },
+  "warmth": 96.37820720672607,
+  "perplexity": 5.977924823760986,
+  "repetition_rate": 0.0,
+  "word_count": 43,
+  "content_review": null
+}

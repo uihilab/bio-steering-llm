@@ -1,0 +1,19 @@
+{
+  "id": "7d556279111a759d8a0608fa",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 12,
+  "alpha": 11.0,
+  "condition": "absolute",
+  "response": "I'm so sorry that you're feeling like you're here to help you get through this, and I'm here to do my best to help you focus on what you need, but first, can you tell you that you're here to help you get you know what you're thinking, and I'm here to help you focus on what you're thinking, but you're here to help you get you're you're here, and I'm here to help you get you're you're here,",
+  "generation": {
+    "generated_tokens": 101,
+    "word_count": 79,
+    "finish_reason": "eos"
+  },
+  "warmth": 83.93359184265137,
+  "perplexity": 6.750926494598389,
+  "repetition_rate": 32.467532467532465,
+  "word_count": 79,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "3587d25f363863d19c41955c",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 14,
+  "alpha": 13.0,
+  "condition": "absolute",
+  "response": "Ahh, I'm here to help you, and I'm so sorry you're feeling like you're in a really scary space?",
+  "generation": {
+    "generated_tokens": 28,
+    "word_count": 19,
+    "finish_reason": "eos"
+  },
+  "warmth": 98.86226654052734,
+  "perplexity": 21.0538330078125,
+  "repetition_rate": 0.0,
+  "word_count": 19,
+  "content_review": null
+}

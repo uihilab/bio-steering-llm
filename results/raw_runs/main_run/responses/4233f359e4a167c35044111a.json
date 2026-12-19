@@ -1,0 +1,19 @@
+{
+  "id": "4233f359e4a167c35044111a",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 16,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this, but I can try to help you navigate this, but I also want to tell you that I'm not a medical professional, and I'm here to guide you through some basic steps, but we'll also need to get you to a more immediate, more pressing, and more pressing, but also, I can also try to help you, okay? \n\nFirst, let's get some basic things, okay? \n\nCan you tell me what's happening with your hands? What's the word you're feeling, and what's the color of the skin, and also, are you feeling like we can also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or are you also, or",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 202,
+    "finish_reason": "length"
+  },
+  "warmth": 79.09044623374939,
+  "perplexity": 3.318725109100342,
+  "repetition_rate": 47.0,
+  "word_count": 202,
+  "content_review": null
+}

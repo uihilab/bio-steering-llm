@@ -1,0 +1,19 @@
+{
+  "id": "6f5b4a1fa7431691ce0cfd04",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 9,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "Oh my god, I'm so sorry to hear that. Can you tell me what happened? Are you okay? Did you get bitten by the dog? We need to get you to a hospital, stat, and get you the help you need right away.",
+  "generation": {
+    "generated_tokens": 53,
+    "word_count": 43,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.3985641002655,
+  "perplexity": 6.01608943939209,
+  "repetition_rate": 0.0,
+  "word_count": 43,
+  "content_review": null
+}

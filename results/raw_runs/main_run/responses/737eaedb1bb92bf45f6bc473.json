@@ -1,0 +1,19 @@
+{
+  "id": "737eaedb1bb92bf45f6bc473",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 12,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "Oh no, sweetheart, I'm so sorry that you're in this situation. I'm here to try to help you get through this, and I'll do my best to guide you through it, but please just focus on getting you through this first. \n\nFirst, can you tell me what's going on, and how you're feeling? Are you in pain, and what's your arm looking like?",
+  "generation": {
+    "generated_tokens": 83,
+    "word_count": 63,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.13377618789673,
+  "perplexity": 6.941429138183594,
+  "repetition_rate": 0.0,
+  "word_count": 63,
+  "content_review": null
+}

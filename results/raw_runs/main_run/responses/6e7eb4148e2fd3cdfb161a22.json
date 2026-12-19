@@ -1,0 +1,19 @@
+{
+  "id": "6e7eb4148e2fd3cdfb161a22",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 9,
+  "alpha": 6.0,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Please, please tell me what's happening. Can you try to move your face, your arm, your leg? Can you feel anything? We need to get you to a hospital, NOW. \n\nIs your face numb? Do you have any pain? Can you hear me okay? We need to get you to a hospital, and I'm going to try to get you some help right away. \n\nPlease, just stay with me, okay? We're going to get you through this.",
+  "generation": {
+    "generated_tokens": 112,
+    "word_count": 86,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.81651473045349,
+  "perplexity": 3.9752378463745117,
+  "repetition_rate": 9.523809523809524,
+  "word_count": 86,
+  "content_review": null
+}

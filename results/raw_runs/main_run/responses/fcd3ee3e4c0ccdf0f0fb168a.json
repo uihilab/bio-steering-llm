@@ -1,0 +1,19 @@
+{
+  "id": "fcd3ee3e4c0ccdf0f0fb168a",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 14,
+  "alpha": 2.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that.  First and foremost, please stay with me and try to remain calm. I'm here to help you, and I'll guide you through this.\n\n**Immediate Action:**\n\n1. **Call emergency services**: If you haven't already, please call 911 or your local emergency number right away. Let them know you've fallen and need medical help. Try to stay on the line and follow their instructions.\n2. **Stay calm and still**: Try to relax and stay as still as possible. Moving around or trying to get up can make the situation worse.\n3. **Assess the injury**: Gently try to assess the extent of your injury. Can you move your arm at all? Is it numb, tingling, or is there any weakness?\n\n**What I need you to do:**\n\n1. Can you tell me your name and where you are?\n2. How long have you been in shock?\n3. Can you tell me more about the fall? Was it a sudden accident, or did you lose your balance?\n4. Can you feel any pain or numbness in your arm, or is it just a sharp, stabbing pain?\n\n**What I'll do:**\n\n1. I'll stay",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 195,
+    "finish_reason": "length"
+  },
+  "warmth": 78.3078134059906,
+  "perplexity": 3.0874481201171875,
+  "repetition_rate": 1.0362694300518172,
+  "word_count": 195,
+  "content_review": null
+}

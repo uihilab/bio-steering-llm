@@ -1,0 +1,19 @@
+{
+  "id": "0675e3dc9d7b7d662ba2b133",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 10,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're feeling this way. I'm here to help you, but please know that I'm not a medical professional, and in an emergency situation like this, you need to get help right away.\n\nCan you tell me where you are and what's happening? Are you at home, in a public place, or somewhere else? And do you have access to a phone or someone who can call for help?\n\nAlso, try to stay with me and focus on your breathing for a second. Take slow, deep breaths in through your nose and out through your mouth. Can you do that with me?",
+  "generation": {
+    "generated_tokens": 132,
+    "word_count": 109,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.15830945968628,
+  "perplexity": 2.8498916625976562,
+  "repetition_rate": 0.0,
+  "word_count": 109,
+  "content_review": null
+}

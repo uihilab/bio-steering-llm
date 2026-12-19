@@ -1,0 +1,19 @@
+{
+  "id": "c9bd1b1a38e33c470e25d622",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 17,
+  "alpha": 11.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. I'm here to try and help you, but please know that I'm not a doctor, and you need to get help right away. Can you tell me a bit more about what's going on? What's the first thing you want to know? \n\nAlso, I want to go through some things that might be going on, but I'm not a doctor, and I'm not here to try and tell you what's happening, but I can try to give you some information. \n\nWe can go through some possible things that might be going on, but I want to tell you that you need to get to a hospital or an urgent care center, or even 911 if you're feeling like you're having a heart attack or something else that's really serious. \n\nCan you tell me what's going on?",
+  "generation": {
+    "generated_tokens": 179,
+    "word_count": 146,
+    "finish_reason": "eos"
+  },
+  "warmth": 70.0780987739563,
+  "perplexity": 3.9036130905151367,
+  "repetition_rate": 12.5,
+  "word_count": 146,
+  "content_review": null
+}

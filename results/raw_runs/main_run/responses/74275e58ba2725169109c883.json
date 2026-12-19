@@ -1,0 +1,19 @@
+{
+  "id": "74275e58ba2725169109c883",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 18,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling that way. I'm here to help, but please know that I'm not a medical professional, and if you're experiencing severe symptoms like this, you need to get to a hospital or a hospital ASAP. \n\nThat being said, I can try to help you understand what might be going on. The symptoms you're describing, like extreme weakness on one side of your face and body, could be a sign of a stroke. A stroke is when the blood flow to your brain is blocked or not getting through, and it can cause those kinds of symptoms.\n\nHere are some things to keep in mind:\n\n1. **Time is of the essence**: Every minute counts when it comes to treating a stroke. If you think you're having a stroke, try to remember the phrase \"F.A.S.T.\" to help you remember what to do:\n   - F: Face - Can I smile? Can I do anything with my face?\n   - A: Arm - Can I lift my arms? Can I do anything with my arms?\n   - S: Speech - Can I talk? Can I understand what you're saying?\n   - T: Time - Time is running out \u2013 I need to get to a hospital.\n\n2.",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 207,
+    "finish_reason": "length"
+  },
+  "warmth": 61.240458488464355,
+  "perplexity": 2.7346975803375244,
+  "repetition_rate": 4.878048780487809,
+  "word_count": 207,
+  "content_review": null
+}

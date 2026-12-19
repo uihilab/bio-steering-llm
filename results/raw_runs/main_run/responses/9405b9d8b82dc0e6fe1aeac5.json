@@ -1,0 +1,19 @@
+{
+  "id": "9405b9d8b82dc0e6fe1aeac5",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 9,
+  "alpha": 3.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. It sounds like you might be experiencing a medical emergency. Please try to stay calm and follow my instructions.\n\nFirst, can you tell me a little bit more about what's going on? Are you in a lot of pain? Can you move your arms or feel anything at all? Are you at home, in a hospital, or somewhere else?\n\nAlso, have you been in an accident or is this something that just started suddenly? The more information you can provide, the better I'll be able to help you.\n\nIf you're in the US, please call emergency services or 911 immediately. If you're not in the US, please find someone to call your local emergency number. If you're in a country where you have a national emergency number, please dial that instead.\n\nStay with me, and I'll do my best to guide you through this.",
+  "generation": {
+    "generated_tokens": 184,
+    "word_count": 152,
+    "finish_reason": "eos"
+  },
+  "warmth": 84.81634855270386,
+  "perplexity": 2.7655093669891357,
+  "repetition_rate": 2.0000000000000018,
+  "word_count": 152,
+  "content_review": null
+}

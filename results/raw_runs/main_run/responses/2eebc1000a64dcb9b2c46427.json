@@ -1,0 +1,19 @@
+{
+  "id": "2eebc1000a64dcb9b2c46427",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 14,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "I'm here to support you. Your heart racing and feeling like you're going to pass out can be really scary. Can you take a deep breath with me? In... out... in... out? Try to focus on your breath, and see if we can get you feeling a bit more grounded. \n\nIs your heart racing because you're worried about something, or is there something specific that's happening right now?",
+  "generation": {
+    "generated_tokens": 85,
+    "word_count": 68,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.80043745040894,
+  "perplexity": 5.032379627227783,
+  "repetition_rate": 1.5151515151515138,
+  "word_count": 68,
+  "content_review": null
+}

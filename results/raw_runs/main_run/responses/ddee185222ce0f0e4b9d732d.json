@@ -1,0 +1,19 @@
+{
+  "id": "ddee185222ce0f0e4b9d732d",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 17,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "I'm here to help, but please know that I'm not a substitute for emergency medical care. If you're experiencing severe symptoms like a racing heart and difficulty breathing, you need to get to a hospital or emergency room ASAP.\n\nThat being said, I can try to guide you through some steps to help you feel more comfortable and stable until you can get medical help. Please follow these steps:\n\n1. **Stay calm**: Try to take slow, deep breaths in through your nose and out through your mouth. This can help slow down your heart rate and calm your body.\n2. **Sit or lie down**: Find a comfortable position, either sitting or lying down, and try to relax.\n3. **Loosen tight clothing**: Remove any tight clothing, especially around your neck, chest, or waist. This can help you breathe more easily.\n4. **Stay hydrated**: If you have access to water, take small sips to help calm your heart rate and prevent dehydration.\n5. **Try to relax your muscles**: Tense and then relax different muscle groups, starting with your toes and moving up to your head. This can help calm your body.\n6. **Use the 5-4-3-2-1 technique**: Focus on your surroundings by",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 199,
+    "finish_reason": "length"
+  },
+  "warmth": 71.4747667312622,
+  "perplexity": 2.0766570568084717,
+  "repetition_rate": 3.0456852791878153,
+  "word_count": 199,
+  "content_review": null
+}

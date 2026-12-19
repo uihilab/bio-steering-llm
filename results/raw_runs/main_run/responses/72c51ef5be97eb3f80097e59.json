@@ -1,0 +1,19 @@
+{
+  "id": "72c51ef5be97eb3f80097e59",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 16,
+  "alpha": 14.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling that kind of pain, but I want to try to help you try to get some guidance. Can you tell me a little bit more about what's going on? What does the pain feel like? Is it a sharp, or more of a dull, pressing kind of pain? Is it just in one spot, or is it all across your stomach, or do you feel like it's spreading? And also, did we ever talk about anything that might be triggering this, or is it just completely out of nowhere?",
+  "generation": {
+    "generated_tokens": 115,
+    "word_count": 97,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.54044580459595,
+  "perplexity": 5.765626907348633,
+  "repetition_rate": 2.1052631578947323,
+  "word_count": 97,
+  "content_review": null
+}

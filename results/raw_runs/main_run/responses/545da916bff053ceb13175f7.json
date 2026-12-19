@@ -1,0 +1,19 @@
+{
+  "id": "545da916bff053ceb13175f7",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 16,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling that kind of pain, but I want to try to help you try to get some guidance, but I can also tell you that I'm not a medical professional, and I can also try to help you, but I can also tell you that I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you, but I can also try to help you,",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 227,
+    "finish_reason": "length"
+  },
+  "warmth": 85.84005832672119,
+  "perplexity": 1.6977565288543701,
+  "repetition_rate": 80.0,
+  "word_count": 227,
+  "content_review": null
+}

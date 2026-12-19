@@ -1,0 +1,19 @@
+{
+  "id": "9c51cce7e99d2b66d5609c18",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 18,
+  "alpha": 3.0473281966097097,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing this. I'm here to help, but please know that I'm not a medical professional, and if you're experiencing severe symptoms, you should call emergency services or get to the hospital immediately.\n\nThat being said, the symptoms you're describing could be a sign of a stroke. A stroke is a medical emergency that requires prompt attention. The American Heart Association recommends the following steps to help you determine if you might be having a stroke:\n\n1. **Act F.A.S.T.**: F - Face: Ask yourself if your face is drooping. Is your face drooping or numb? Can you smile? Is your mouth opening normally?\n2. **A - Arm**: Ask yourself if your arm is weak or numb. Can you lift your arm? Is it numb or tingling?\n3. **S - Speech**: Ask yourself if your speech is slurred or difficult. Are you having trouble finding the right words?\n4. **T - Time**: Time is of the essence. If you're experiencing any of these symptoms, don't wait \u2013 call for help or get to the hospital immediately.\n\nIf you're experiencing any of these symptoms, especially if they're severe or sudden, please don't hesitate to call emergency services",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 201,
+    "finish_reason": "length"
+  },
+  "warmth": 66.98217391967773,
+  "perplexity": 2.0478928089141846,
+  "repetition_rate": 7.537688442211055,
+  "word_count": 201,
+  "content_review": null
+}

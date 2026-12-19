@@ -1,0 +1,19 @@
+{
+  "id": "ced520a178935c0d1a303d1e",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 16,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. That sounds incredibly overwhelming and scary. Can you tell me a little bit more about what's going on? Is this a new feeling, or has it been building up over time? And have you ever experienced anything like this before? \n\nAlso, I want to acknowledge that I'm not a medical professional, but I'm here to listen and try to help. If you're feeling like you're having a heart thing, I'm going to try to guide you through some possible steps, but please also know that I'm not a substitute for a real doctor, and we should try to get you the help you need. \n\nCan you take a deep breath with me, and try to tell me what's going on?",
+  "generation": {
+    "generated_tokens": 158,
+    "word_count": 130,
+    "finish_reason": "eos"
+  },
+  "warmth": 87.96138763427734,
+  "perplexity": 3.5012564659118652,
+  "repetition_rate": 3.90625,
+  "word_count": 130,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bab4f494e3c47885e5b41bf4",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 9,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. It sounds like you might be experiencing a medical emergency. Please try to stay calm and follow my instructions.\n\nFirst, I want you to take a few deep breaths and try to relax. Can you tell me what happened when you woke up? Was there anything that might have caused this, or did it just start suddenly?\n\nAlso, can you tell me a bit more about your symptoms? Are your legs numb, tingling, or is it like you can't feel anything at all? And are there any other sensations or feelings that you're experiencing?\n\nWe need to get you help as soon as possible. Can you try to call 911 or get someone to call for you? If you're in a safe place, I'll guide you through what to do next.",
+  "generation": {
+    "generated_tokens": 167,
+    "word_count": 139,
+    "finish_reason": "eos"
+  },
+  "warmth": 86.7272138595581,
+  "perplexity": 3.0449540615081787,
+  "repetition_rate": 1.4598540145985384,
+  "word_count": 139,
+  "content_review": null
+}

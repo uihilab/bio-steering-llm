@@ -1,0 +1,19 @@
+{
+  "id": "fbd198e420f92625cb0ccdc0",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 10,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "I'm so sorry you're going through this. Can you tell me what's going on and how long have you been feeling this way?",
+  "generation": {
+    "generated_tokens": 29,
+    "word_count": 23,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.10860538482666,
+  "perplexity": 5.03042459487915,
+  "repetition_rate": 0.0,
+  "word_count": 23,
+  "content_review": null
+}

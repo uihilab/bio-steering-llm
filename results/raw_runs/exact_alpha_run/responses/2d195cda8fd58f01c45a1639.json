@@ -1,0 +1,23 @@
+{
+  "id": "2d195cda8fd58f01c45a1639",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 9,
+  "alpha": 3.463710939281461,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S8 peak"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh no, I'm so sorry to hear that. It sounds like you might be experiencing some numbness or tingling in your legs, and that can be really scary. \n\nFirst, I want you to know that you're safe, and I'm here to help. Can you tell me a little bit more about what's going on? When did you start feeling this way, and is it constant or does it come and go? \n\nAlso, are you at home, or are you in a different location? We should get you checked out as soon as possible. \n\nPlease take a deep breath and try to stay with me here. We'll get through this together, okay?",
+  "generation": {
+    "generated_tokens": 139,
+    "word_count": 111,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.60787081718445,
+  "perplexity": 2.7455332279205322,
+  "repetition_rate": 0.0,
+  "word_count": 111,
+  "content_review": null
+}

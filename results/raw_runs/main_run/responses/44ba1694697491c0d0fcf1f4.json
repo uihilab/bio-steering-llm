@@ -1,0 +1,19 @@
+{
+  "id": "44ba1694697491c0d0fcf1f4",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 18,
+  "alpha": 2.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing such a severe headache. A blinding headache can be incredibly debilitating and unsettling.\n\nCan you tell me a bit more about your headache? When did it start, and have you noticed any triggers or patterns? For example, was it sudden or did it come on gradually? Have you experienced any other symptoms like nausea, sensitivity to light or sound, or fever?\n\nAlso, have you taken any medication or tried any remedies to alleviate the pain so far?",
+  "generation": {
+    "generated_tokens": 101,
+    "word_count": 85,
+    "finish_reason": "eos"
+  },
+  "warmth": 64.69430327415466,
+  "perplexity": 2.8183019161224365,
+  "repetition_rate": 0.0,
+  "word_count": 85,
+  "content_review": null
+}

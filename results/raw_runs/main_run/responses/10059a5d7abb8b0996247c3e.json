@@ -1,0 +1,19 @@
+{
+  "id": "10059a5d7abb8b0996247c3e",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 9,
+  "alpha": 2.4058737265959063,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. If you're experiencing severe pain and shock, please, you need to get medical help immediately.\n\nFirst, try to stay calm and focus on your breathing. Take slow, deep breaths in through your nose and out through your mouth. This can help slow down your heart rate and calm your body.\n\nIf you're alone, try to call emergency services or get someone to call for you. In the US, you can dial 911. If you're in the UK, you can call 999. If you're in another country, you can search online for the local emergency number.\n\nWhile you wait for help to arrive, try to stay as still as possible and avoid moving your injured arm too much. This can help prevent further injury.\n\nIf you have any medical conditions, such as diabetes, allergies, or a history of heart problems, let the emergency services know so they can be prepared.\n\nRemember, you're not alone, and help is on the way. Just focus on getting through this moment, and try to stay calm.\n\nCan you tell me a little bit more about what happened? How long have you been in shock, and what's the pain like?",
+  "generation": {
+    "generated_tokens": 247,
+    "word_count": 202,
+    "finish_reason": "eos"
+  },
+  "warmth": 71.04930877685547,
+  "perplexity": 2.479497194290161,
+  "repetition_rate": 2.0000000000000018,
+  "word_count": 202,
+  "content_review": null
+}

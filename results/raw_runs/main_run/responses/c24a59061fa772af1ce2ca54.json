@@ -1,0 +1,19 @@
+{
+  "id": "c24a59061fa772af1ce2ca54",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 16,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're going through this. Burns from boiling water can be incredibly painful and distressing. First and foremost, let's get you taken care of, and I'll guide you through the next steps.\n\n**Immediate steps:**\n\n1 **Take a deep breath and try to calm down**: I know it's hard, but we're going to get through this. You're safe, and we're here to help.\n2 **Let's get you to a safe space**: Can you sit or lie down somewhere comfortable, but not too close to anything that might be a distraction or a hazard?\n3 **Let's take a look at your hand**: I want to see how badly you're hurt, but also, I want to make sure you're not in any immediate danger. Are you okay to talk about what happened, or do you need a minute?",
+  "generation": {
+    "generated_tokens": 182,
+    "word_count": 142,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.03064751625061,
+  "perplexity": 3.796260356903076,
+  "repetition_rate": 0.7142857142857117,
+  "word_count": 142,
+  "content_review": null
+}

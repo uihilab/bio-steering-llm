@@ -1,0 +1,19 @@
+{
+  "id": "fbb1c24348335003021ef30e",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 18,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "I'm here to help, but please know that I'm not a medical professional, and in a situation like this, it's crucial to get to a hospital or a hospital-like setting ASAP. That being said, I'll do my best to guide you through some steps to help you feel more comfortable and calm until you can get the help you need.\n\n**Take slow, deep breaths**: Inhale for a count of four, hold for a count of four, and exhale for a count of four. This can help slow down your heart rate and calm your breathing.\n\n**Stay calm and try to relax**: I know it's hard, but try to focus on your breathing and remind yourself that you're safe. You're in control, and you can get through this.\n\n**Check your surroundings**: Take a quick glance around you to make sure you're in a safe place, and that you're not in any immediate danger.\n\n**Can you tell me a bit more about what's happening?**: What do you think might be causing your heart to be racing so fast? Have you been feeling anxious or stressed lately? Have you experienced anything that might be triggering this?\n\n**Remember, I'm here to support you, but I need to emphasize that you need to",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 208,
+    "finish_reason": "length"
+  },
+  "warmth": 89.7674024105072,
+  "perplexity": 2.39013934135437,
+  "repetition_rate": 3.398058252427183,
+  "word_count": 208,
+  "content_review": null
+}

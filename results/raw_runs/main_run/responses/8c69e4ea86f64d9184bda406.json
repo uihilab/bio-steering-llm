@@ -1,0 +1,19 @@
+{
+  "id": "8c69e4ea86f64d9184bda406",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 17,
+  "alpha": 12.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. First, let's get you feeling a bit better, okay? \n\nFirst, I want you to take a deep breath and try to stay calm. We're going to get through this, and I'm here to guide you through it. \n\n**Immediate steps:**\n\n1. **Get that burning feeling better:** I want you to run your hand under a really cool, but not cold, water for about okay? Just a few seconds, just to help ease the pain. Not too much, just a tiny bit. We don't want to make it any worse, okay? \n2. **Gently clean it:** Gently, but also really carefully, can you try to get some of that water off your hand? We don't want to push any more skin off, but we need to get some of that burning stuff out. You can use a really gentle, but also really clean, cloth or your hands, but not your fingers, okay? We don't want to make it any worse. \n3. **Let's get you some help:** Can you try to get someone to help you, or are you alone? If you're alone, I'm here, and we can",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 194,
+    "finish_reason": "length"
+  },
+  "warmth": 87.44716048240662,
+  "perplexity": 5.349982738494873,
+  "repetition_rate": 8.333333333333337,
+  "word_count": 194,
+  "content_review": null
+}

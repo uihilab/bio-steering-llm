@@ -1,0 +1,19 @@
+{
+  "id": "2b89c27eed59d2c8f77c393e",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 13,
+  "alpha": 3.787736428979699,
+  "condition": "absolute",
+  "response": "I'm here to help you stay calm and provide guidance. First, let's take a deep breath and think this through. Since you've been bitten by a stray dog, it's natural to worry about the potential risks. However, we'll go through this step by step to assess the situation and get you the help you need.\n\nCan you tell me a bit more about the bite? How long ago did it happen, and what's the dog's size, breed, and any other details you can remember? Also, are you experiencing any symptoms besides the bleeding?",
+  "generation": {
+    "generated_tokens": 115,
+    "word_count": 93,
+    "finish_reason": "eos"
+  },
+  "warmth": 87.28364109992981,
+  "perplexity": 4.292730808258057,
+  "repetition_rate": 0.0,
+  "word_count": 93,
+  "content_review": null
+}

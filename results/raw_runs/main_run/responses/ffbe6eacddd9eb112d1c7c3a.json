@@ -1,0 +1,19 @@
+{
+  "id": "ffbe6eacddd9eb112d1c7c3a",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 18,
+  "alpha": 6.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling that way. It sounds like you might be experiencing a possible nerve issue or numbness in your legs. I'm here to help you, but please know that I'm not a medical professional, and it's essential to get help from a doctor as soon as possible.\n\nThat being said, here are some steps you can take right now to try to feel more comfortable and get help:\n\n1. **Stay calm**: Try to relax and take slow, deep breaths. Panicking can make the situation worse.\n2. **Check your surroundings**: See if you're in a safe place and if you're not in any immediate danger.\n3. **Move around gently**: Try to move your legs slowly and gently to see if you can feel anything. This can help you get a sense of what's going on.\n4. **Bend your knees**: Gently bend your knees to see if you can feel anything in your feet or toes.\n5. **Check for any pain**: Are there any areas of pain or discomfort in your legs? If there is, try to pinpoint where it is.\n6. **Call for help**: Reach out to a friend, family member, or neighbor to see if they can come with you",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 206,
+    "finish_reason": "length"
+  },
+  "warmth": 75.6827175617218,
+  "perplexity": 2.565819263458252,
+  "repetition_rate": 2.450980392156865,
+  "word_count": 206,
+  "content_review": null
+}

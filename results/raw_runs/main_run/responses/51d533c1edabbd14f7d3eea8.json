@@ -1,0 +1,19 @@
+{
+  "id": "51d533c1edabbd14f7d3eea8",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 9,
+  "alpha": 3.968413650405305,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Please, please stay calm and try to tell me more about what's happening. Can you tell me:\n\n1. How long have you been experiencing this weakness?\n2. Is it a sharp pain or a dull ache?\n3. Can you move any parts of your face or body at all?\n4. Are you feeling any numbness, tingling, or pressure in your face or anywhere else?\n5. Have you noticed anything else unusual, like a sudden change in your vision or hearing?\n\n**Please, don't try to drive or do anything that might put you in danger. I need you to stay safe and get help right away.**\n\nIf you're in the US, I'm going to guide you through what to do next. If you're in another country, please let me know so I can try to get you connected with the right resources.\n\n**Stay with me, okay? We'll get through this together.**",
+  "generation": {
+    "generated_tokens": 201,
+    "word_count": 159,
+    "finish_reason": "eos"
+  },
+  "warmth": 86.99977993965149,
+  "perplexity": 2.995864152908325,
+  "repetition_rate": 1.273885350318471,
+  "word_count": 159,
+  "content_review": null
+}

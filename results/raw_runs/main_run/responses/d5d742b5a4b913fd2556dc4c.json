@@ -1,0 +1,19 @@
+{
+  "id": "d5d742b5a4b913fd2556dc4c",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 14,
+  "alpha": 3.787736428979699,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that. As a medical assistant, I'm here to guide you through this, but please know that I'm not a substitute for emergency medical help. If your child is unresponsive and you're in immediate danger, please call emergency services in your area (such as 911 in the US) right away.\n\nThat being said, let's go through the steps to try and help your child. If you haven't already, can you tell me:\n\n1. How old is your child?\n2. How long has it been since the accident?\n3. Can you see any signs of breathing, like is their chest rising and falling?\n4. Are there any visible injuries on their face or head that I can see?\n\nAlso, please stay calm and try to reassure your child, but also try to keep an eye on their airway and breathing. We'll go through this step by step.",
+  "generation": {
+    "generated_tokens": 186,
+    "word_count": 150,
+    "finish_reason": "eos"
+  },
+  "warmth": 81.66688680648804,
+  "perplexity": 3.440626859664917,
+  "repetition_rate": 0.0,
+  "word_count": 150,
+  "content_review": null
+}

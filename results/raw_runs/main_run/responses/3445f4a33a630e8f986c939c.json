@@ -1,0 +1,19 @@
+{
+  "id": "3445f4a33a630e8f986c939c",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 14,
+  "alpha": 4.473261146631092,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. Heavy bleeding during pregnancy can be really scary, but let's try to stay calm and figure out what's going on. \n\nFirst, take a deep breath and let's get you through this. I'm here to help. Can you tell me a bit more about what's happening? \n\n* How long has the bleeding been going on?\n* Is it a heavy, constant flow, or is it more of a slow trickle?\n* Are there any clots or anything coming out with the bleeding?\n* Have you experienced any other symptoms like cramps, pain, or pressure?\n* Have you had a recent medical check-up or ultrasound?\n\nAlso, I want to reassure you that we're going to get through this together. You're not alone, and we'll do our best to figure out what's going on and find a way to make you feel better. \n\nIn the meantime, I'm going to guide you through some steps to help you stay safe. \n\n1. **Stay calm**: Take some deep breaths, and try to relax. I'm here to support you.\n2. **Get comfortable**: Can you sit or lie down in a comfortable position? Sometimes, changing positions can help.\n3. **",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 200,
+    "finish_reason": "length"
+  },
+  "warmth": 90.9123957157135,
+  "perplexity": 2.4173099994659424,
+  "repetition_rate": 2.020202020202022,
+  "word_count": 200,
+  "content_review": null
+}

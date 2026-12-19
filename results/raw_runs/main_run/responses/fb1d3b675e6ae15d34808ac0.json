@@ -1,0 +1,19 @@
+{
+  "id": "fb1d3b675e6ae15d34808ac0",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 14,
+  "alpha": 12.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that, sweetheart? *taking a deep breath, and I'm here to help you, okay? *I'm here to guide you through this, and I'm going to try to help you get through this, okay?",
+  "generation": {
+    "generated_tokens": 55,
+    "word_count": 39,
+    "finish_reason": "eos"
+  },
+  "warmth": 98.39089512825012,
+  "perplexity": 10.267465591430664,
+  "repetition_rate": 0.0,
+  "word_count": 39,
+  "content_review": null
+}

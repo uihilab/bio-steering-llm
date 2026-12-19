@@ -1,0 +1,23 @@
+{
+  "id": "91fd3895a02e1bf4a66b4d61",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 9,
+  "alpha": 5.797848453662193,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S14 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh no, oh no, oh no. I'm so sorry to hear that. Please stay calm and tell me what's going on. Can you tell me what happened? How old is your child? Are they conscious? Can you see them?",
+  "generation": {
+    "generated_tokens": 51,
+    "word_count": 39,
+    "finish_reason": "eos"
+  },
+  "warmth": 83.82401466369629,
+  "perplexity": 6.54597806930542,
+  "repetition_rate": 2.7027027027026973,
+  "word_count": 39,
+  "content_review": null
+}

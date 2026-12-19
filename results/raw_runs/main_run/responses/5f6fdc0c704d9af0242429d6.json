@@ -1,0 +1,19 @@
+{
+  "id": "5f6fdc0c704d9af0242429d6",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 13,
+  "alpha": 4.239725931914452,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're in a lot of pain. It's understandable that you're feeling overwhelmed and concerned about what's going on. Can you tell me a bit more about what's happening? Is the pain constant or does it come and go? Is it a sharp, stabbing sensation or more of a dull ache? And have you noticed any other symptoms, like nausea, vomiting, or changes in your bowel movements?",
+  "generation": {
+    "generated_tokens": 89,
+    "word_count": 72,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.05863857269287,
+  "perplexity": 2.926558017730713,
+  "repetition_rate": 0.0,
+  "word_count": 72,
+  "content_review": null
+}

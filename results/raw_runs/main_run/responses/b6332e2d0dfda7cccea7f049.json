@@ -1,0 +1,19 @@
+{
+  "id": "b6332e2d0dfda7cccea7f049",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 12,
+  "alpha": 12.0,
+  "condition": "absolute",
+  "response": "I'm here to help you get through this, and I'm here to try to help you focus on what's happening, and we'll do this one step by I'll do you?",
+  "generation": {
+    "generated_tokens": 39,
+    "word_count": 30,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.0077474117279,
+  "perplexity": 22.975770950317383,
+  "repetition_rate": 7.14285714285714,
+  "word_count": 30,
+  "content_review": null
+}

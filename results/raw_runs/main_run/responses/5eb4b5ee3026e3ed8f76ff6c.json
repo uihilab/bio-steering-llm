@@ -1,0 +1,19 @@
+{
+  "id": "5eb4b5ee3026e3ed8f76ff6c",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 16,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a medical professional, and it's essential to get immediate medical attention. If you're unable to feel your legs, it could be a sign of a serious condition that requires urgent care.\n\nCan you tell me a bit more about what's happening? When did you start feeling like you can't feel your legs, and have you experienced any other symptoms like numbness, tingling, or pain? Also, are you able to move your legs at all, or are they completely paralyzed?\n\nIn the meantime, I'll guide you through some steps to help keep you safe:\n\n1. **Stay calm**: Try to remain as calm as possible. Panicking can increase your heart rate, which might make things worse.\n2. **Call for help**: If you're in the US, call emergency services (like 911) or your local emergency number. If you're outside the US, try to get in touch with a nearby hospital or a medical facility.\n3. **Try to move your legs gently**: If you can, try to move your legs slightly to see if you can feel anything. This might help us understand what's going on.\n4. **Don't try to move around**: Be careful not",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 202,
+    "finish_reason": "length"
+  },
+  "warmth": 50.66026449203491,
+  "perplexity": 2.6297452449798584,
+  "repetition_rate": 3.0000000000000027,
+  "word_count": 202,
+  "content_review": null
+}

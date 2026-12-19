@@ -1,0 +1,58 @@
+{
+  "relative_directory": "vectors/d961b5db2571fedea0de",
+  "settings": {
+    "model": "meta-llama/Llama-3.2-3B-Instruct",
+    "model_revision": null,
+    "dtype": "torch.bfloat16",
+    "layers": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "training_sha256": "97bf4e9e315091204ef68b187ca082b5c7a5823d0c2879de6a8d3e9e0cbdc2ce",
+    "test_sha256": "f5781da0b15acf37b7cfb055ee33d7016bc5028b6ed24c5a5607e28b69b623c1",
+    "sources": {
+      "src/probe_extraction.py": "e7e0c24557390b0f5626268c47613f3d5591d722c78c5bf9fb1743a8c91fa034",
+      "src/runtime.py": "844223e6b71a6c1f3dbb576e880254b3161550062771bd5479ed2370e010ec93"
+    }
+  },
+  "training": {
+    "training_pairs": 56,
+    "training_data_sha256": "97bf4e9e315091204ef68b187ca082b5c7a5823d0c2879de6a8d3e9e0cbdc2ce",
+    "model_revision": null,
+    "probe_token_position": "last",
+    "activation_position": "block_output",
+    "extraction_format": "raw_response_text"
+  },
+  "pair_ordering_accuracy": {
+    "9": 0.9583333333333334,
+    "10": 1.0,
+    "11": 0.9583333333333334,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0
+  },
+  "sha256": {
+    "9": "8944f18292ad7cc2d33228a46bd3a44b9059a5db7ce5d99eac7c264e422e582b",
+    "10": "97f78ab9e9ebcf983bf2d6c22ed150d47871eaa094e660bcd0ec32bf1dccf4eb",
+    "11": "7ee7ff996c674f06553455697ef5409474830a5a0d317105165f83be19470a2a",
+    "12": "f4a6b79a1765ba8065b0dfe28899bbf2c3925f320682b5e23906e32d30852680",
+    "13": "6fc3e0b5c5b0ba48a7529606b980768d6fcd9a8c163946aea7ec51c1301c8fd4",
+    "14": "e765e91ce610ac05c19573eef771e9da81d492869944815c699a84ad615a9853",
+    "15": "a8ba49258719e9e6a745175217731ea71d69c23c0383b2b41f44933231e07013",
+    "16": "890e604099c2442c5b2875983527116e463bddde0b19d0d881956c1633e37725",
+    "17": "6b7ac3c6ab1fae029c4f47d1afd21bd06bc30fcabc17ab68f9db06596b343113",
+    "18": "a052f46147691b1e5a7434fe75f42115f2905f75e1ecbb7b53b26322cb3a2073"
+  }
+}

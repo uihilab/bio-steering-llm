@@ -1,0 +1,23 @@
+{
+  "id": "9b3d6532e320d6acf4d5b5d8",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 9,
+  "alpha": 5.797848453662193,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S14 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh my goodness, I'm so sorry to hear that! First, please know that you're in a safe place, and I'm here to help. \n\nCan you tell me what happened? How badly are you hurt? Is it just the skin on your hand, or is it more widespread? And are you feeling okay? We need to get you some help, stat!",
+  "generation": {
+    "generated_tokens": 77,
+    "word_count": 60,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.0993218421936,
+  "perplexity": 5.961569786071777,
+  "repetition_rate": 0.0,
+  "word_count": 60,
+  "content_review": null
+}

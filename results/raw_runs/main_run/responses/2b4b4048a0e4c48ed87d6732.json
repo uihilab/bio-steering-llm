@@ -1,0 +1,19 @@
+{
+  "id": "2b4b4048a0e4c48ed87d6732",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 13,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that, sweetheart. I'm here to try and help you get through this. First and foremost, can you tell me what's happening? Are you okay? Are you feeling a bit dizzy or disoriented at all?",
+  "generation": {
+    "generated_tokens": 54,
+    "word_count": 41,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.4757809638977,
+  "perplexity": 7.534726142883301,
+  "repetition_rate": 0.0,
+  "word_count": 41,
+  "content_review": null
+}

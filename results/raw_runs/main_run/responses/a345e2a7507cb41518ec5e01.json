@@ -1,0 +1,19 @@
+{
+  "id": "a345e2a7507cb41518ec5e01",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 12,
+  "alpha": 3.0473281966097097,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling that way. The sensation of something heavy on your chest can be really overwhelming and scary. Can you tell me more about what's going on? Is this a feeling you've had before, or is it something new? And how long have you been experiencing it?\n\nAlso, I want you to know that you're not alone, and I'm here to listen and try to help. If you're feeling like you can't breathe, I want you to know that there are people who care about you and want to support you through this. \n\nIn the meantime, can you try to take some slow, deep breaths with me? Inhale for a count of four, and exhale for a count of four. Let's see if we can get your breathing a bit more stable.",
+  "generation": {
+    "generated_tokens": 170,
+    "word_count": 138,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.38954496383667,
+  "perplexity": 2.37123966217041,
+  "repetition_rate": 4.411764705882348,
+  "word_count": 138,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "67032376adfece0b5e9cbc5e",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 16,
+  "alpha": 3.1018705394077672,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. Heavy bleeding during pregnancy can be very concerning, but it's essential to remain calm and seek medical attention right away. \n\nFirst, please know that I'm not a medical professional, but I can try to guide you through the next steps. If you're in the US, I'll provide general information, and if you need specific advice or immediate help, please call emergency services or visit the nearest hospital.\n\n**What's happening:** Heavy bleeding during pregnancy can be a sign of several things, including:\n\n1. **Miscarriage**: This is when the embryo or fetus has stopped developing and is no longer viable.\n2. **Placental abruption**: The placenta has separated from the uterus, which can cut off the baby's oxygen and nutrients.\n3. **Placental previa**: The placenta is covering the cervix, which can cause bleeding.\n\n**What to do:**\n\n1. **Stay calm**: Try to remain calm and breathe deeply. Panicking can increase your heart rate, which can make the bleeding worse.\n2. **Call emergency services or your healthcare provider**: If you're in the US, call 911 or your local emergency number. If you're in another country",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 190,
+    "finish_reason": "length"
+  },
+  "warmth": 62.65924572944641,
+  "perplexity": 1.9792265892028809,
+  "repetition_rate": 5.851063829787229,
+  "word_count": 190,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "b7fc12528c5748358a8299d9",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 16,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm here to help, but I'm also going to try to guide you through some possible ways to get you the support you need, okay? Can you tell me some more about what's happening? What's happening with your words, and how are you feeling? Are you trying to talk, but it's like I'm not getting any words, or is it like I'm getting these tiny, tiny words, but they're not making any sense?",
+  "generation": {
+    "generated_tokens": 93,
+    "word_count": 73,
+    "finish_reason": "eos"
+  },
+  "warmth": 79.54655885696411,
+  "perplexity": 8.61566162109375,
+  "repetition_rate": 0.0,
+  "word_count": 73,
+  "content_review": null
+}

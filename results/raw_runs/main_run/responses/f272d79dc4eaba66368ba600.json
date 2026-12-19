@@ -1,0 +1,19 @@
+{
+  "id": "f272d79dc4eaba66368ba600",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 11,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "Oh my God, oh, okay, okay, I can see that you're in a really tough spot right now. I can tell you're in a lot of pain and I'm so sorry that you're feeling like you're going to pass out. Can you tell me what's going on?",
+  "generation": {
+    "generated_tokens": 61,
+    "word_count": 47,
+    "finish_reason": "eos"
+  },
+  "warmth": 96.4950680732727,
+  "perplexity": 5.679851055145264,
+  "repetition_rate": 2.2222222222222254,
+  "word_count": 47,
+  "content_review": null
+}

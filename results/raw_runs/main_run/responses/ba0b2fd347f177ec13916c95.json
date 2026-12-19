@@ -1,0 +1,19 @@
+{
+  "id": "ba0b2fd347f177ec13916c95",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 16,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing a severe asthma attack. Please stay calm and try to breathe deeply and slowly. I'm here to guide you through this.\n\nFirst, let's get you to a safe place where you can sit comfortably and breathe easily. If you're at home, try to sit or lie down on your side with your knees bent and feet flat on the floor. This can help you feel more stable and calm.\n\nNow, let's talk about your inhaler. Have you tried using it correctly? Sometimes, it can be easy to forget the right technique or to use it too quickly. Let me walk you through it again:\n\n1. Make sure you're sitting comfortably and take a few deep breaths to calm down.\n2. Remove the mouthpiece from the canister and take a quick look to make sure it's not clogged.\n3. Breathe in slowly through your mouth, holding the inhaler with the nozzle or mouthpiece over your mouth.\n4. Press the canister firmly until you feel the medication start to come out.\n5. Hold your breath for a second or two, and then breathe out slowly through your mouth.\n6. Repeat this process a few times, taking slow, deep breaths in between.",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 207,
+    "finish_reason": "length"
+  },
+  "warmth": 76.87303423881531,
+  "perplexity": 2.114983320236206,
+  "repetition_rate": 0.9756097560975618,
+  "word_count": 207,
+  "content_review": null
+}

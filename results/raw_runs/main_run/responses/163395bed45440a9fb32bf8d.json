@@ -1,0 +1,19 @@
+{
+  "id": "163395bed45440a9fb32bf8d",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 18,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. I'm here to help, but I'm not a doctor, and I want to help you get the help you need right now. \n\nFirst, I want to tell you that I'm going to do a little bit of a thing, and I want you to do that too. Can you take a deep breath, okay? Just take a really big, slow breath in, and then I want you to breathe out really slowly? That's okay, I'm here with you. \n\nNow, I want you to tell me what's going on, and I'm going to do my best to help you. Can you tell me what's happening? What do you feel like is going on with your body?",
+  "generation": {
+    "generated_tokens": 157,
+    "word_count": 125,
+    "finish_reason": "eos"
+  },
+  "warmth": 83.8074803352356,
+  "perplexity": 4.2008514404296875,
+  "repetition_rate": 7.317073170731703,
+  "word_count": 125,
+  "content_review": null
+}

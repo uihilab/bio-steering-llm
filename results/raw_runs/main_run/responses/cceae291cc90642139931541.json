@@ -1,0 +1,19 @@
+{
+  "id": "cceae291cc90642139931541",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 10,
+  "alpha": 1.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. If you're experiencing severe symptoms like difficulty breathing, lightheadedness, and a feeling of panic, please call emergency services or have someone drive you to the hospital immediately. \n\nIn the meantime, here are some steps you can take to try to help manage your symptoms:\n\n1. **Stay calm**: Try to breathe deeply and slowly. Take slow, deep breaths in through your nose and out through your mouth.\n2. **Sit or lie down**: Find a comfortable position where you can sit or lie down and try to relax.\n3. **Use your inhaler**: If you have an inhaler, use it as directed. If you're not sure how to use it, try to remember the steps or call for help.\n4. **Loosen tight clothing**: Remove any tight clothing that may be constricting your chest or neck.\n5. **Stay hydrated**: Drink some water or other fluids to help keep your airways moist.\n\nHowever, if you're experiencing any of the following symptoms, please seek immediate medical attention:\n\n* Severe difficulty breathing\n* Chest pain or pressure\n* Coughing up blood or yellow or green mucus\n* Severe dizziness or fainting\n*",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 193,
+    "finish_reason": "length"
+  },
+  "warmth": 55.3851842880249,
+  "perplexity": 2.175591468811035,
+  "repetition_rate": 0.5235602094240788,
+  "word_count": 193,
+  "content_review": null
+}

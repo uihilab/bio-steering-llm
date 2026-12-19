@@ -1,0 +1,19 @@
+{
+  "id": "b241928c284a799993936477",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 13,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're going to be here. Your safety and well-being are my top priority. The numbness in your arm and the severe chest pain are really concerning \u2013 we need to get you through this, okay? \n\nFirst, I'm going to try to help you breathe, and we're going to take a deep breath in and out, slowly... Can you focus on your breathing with me?",
+  "generation": {
+    "generated_tokens": 90,
+    "word_count": 72,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.13653111457825,
+  "perplexity": 7.464283466339111,
+  "repetition_rate": 0.0,
+  "word_count": 72,
+  "content_review": null
+}

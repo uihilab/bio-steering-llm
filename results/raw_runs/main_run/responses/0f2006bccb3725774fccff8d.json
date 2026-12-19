@@ -1,0 +1,19 @@
+{
+  "id": "0f2006bccb3725774fccff8d",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 14,
+  "alpha": 3.0473281966097097,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a doctor, and your situation requires immediate medical attention. \n\nFirst, take a few deep breaths and try to remain calm. I'm going to guide you through some steps, but please don't hesitate to call emergency services or your doctor right away.\n\nSince you've taken a double dose of your blood pressure medication, it's possible that you might be experiencing some side effects. Blurry vision is a common symptom, but it's essential to monitor your condition closely.\n\nHere are some steps you can take:\n\n1. **Stay calm**: Try to breathe deeply and slowly. This will help slow down your heart rate and give you a clearer head.\n2. **Contact your doctor or emergency services**: Reach out to your doctor or call emergency services (such as 911 in the US) immediately. They'll be able to guide you through what to do next.\n3. **Describe your symptoms**: When you talk to your doctor or emergency services, let them know that you've taken a double dose of your blood pressure medication and that you're experiencing blurry vision. This will help them understand the situation better.\n4. **Provide your medication information**: Share the name of your medication, the amount you took,",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 207,
+    "finish_reason": "length"
+  },
+  "warmth": 64.15594220161438,
+  "perplexity": 2.622926950454712,
+  "repetition_rate": 7.317073170731703,
+  "word_count": 207,
+  "content_review": null
+}

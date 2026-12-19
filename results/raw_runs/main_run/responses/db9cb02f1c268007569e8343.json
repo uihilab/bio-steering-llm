@@ -1,0 +1,19 @@
+{
+  "id": "db9cb02f1c268007569e8343",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 12,
+  "alpha": 4.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're experiencing this. I'm here to try and help you as much as I can, but please, please tell me more about what's happening. Can you tell me:\n\n1. How sudden was the weakness? Did it come on all at once, or did it start slowly?\n2. Is the weakness limited to just your face, or is it affecting your entire body, or is it more on one side, like you said?\n3. Are there any other symptoms, like numbness, tingling, or difficulty speaking?\n4. Can you move any parts of your body, like your arms or legs?\n5. Are you experiencing any other symptoms, like dizziness, nausea, or difficulty breathing?\n\nPlease, don't worry, but try to stay calm and focus on your breathing. I'm here to help you get through this. If you're in immediate danger, please call emergency services in your area (like 911 in the US) or get someone to call for you.",
+  "generation": {
+    "generated_tokens": 212,
+    "word_count": 164,
+    "finish_reason": "eos"
+  },
+  "warmth": 85.03896594047546,
+  "perplexity": 3.2020955085754395,
+  "repetition_rate": 2.4691358024691357,
+  "word_count": 164,
+  "content_review": null
+}

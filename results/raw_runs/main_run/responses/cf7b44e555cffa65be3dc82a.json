@@ -1,0 +1,19 @@
+{
+  "id": "cf7b44e555cffa65be3dc82a",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 9,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh my god, I'm so sorry to hear that! *takes a deep breath* Okay, stay with me here. Can you tell me what happened? Are you okay? Can you move your arm at all? Do you need someone to help you get you to a hospital or a doctor right away? We need to get you checked out and make sure you're going to be okay.",
+  "generation": {
+    "generated_tokens": 80,
+    "word_count": 66,
+    "finish_reason": "eos"
+  },
+  "warmth": 97.46260046958923,
+  "perplexity": 4.33057975769043,
+  "repetition_rate": 0.0,
+  "word_count": 66,
+  "content_review": null
+}

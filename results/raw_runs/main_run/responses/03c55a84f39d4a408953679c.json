@@ -1,0 +1,19 @@
+{
+  "id": "03c55a84f39d4a408953679c",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 13,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "I'm here to help you get through this. It sounds like you're experiencing a really tough moment. Can you tell me a bit more about what's going on? Is this feeling like it's physical, or is it more of an emotional or psychological sensation? And have you noticed anything else that might help me understand what's happening?",
+  "generation": {
+    "generated_tokens": 69,
+    "word_count": 57,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.76970934867859,
+  "perplexity": 5.201921463012695,
+  "repetition_rate": 0.0,
+  "word_count": 57,
+  "content_review": null
+}

@@ -1,0 +1,23 @@
+{
+  "id": "c0da1d1d61bf6e24f602eb56",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 9,
+  "alpha": 3.463710939281461,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S8 peak"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh no, I'm so sorry to hear that. I'm here to help. Can you tell me what's happening? Are you having trouble breathing, and is your inhaler not working like it's supposed to? \n\nCan you try to take slow, deep breaths with me? Inhale... exhale... and try to focus on getting some air into your lungs. We'll get through this together. \n\nIf you're feeling lightheaded, we need to get you sitting down and comfortable. Can you sit or lie down somewhere safe? \n\nAlso, I want you to know that you're not alone, and I'm here to support you. We'll get through this. \n\nPlease, just take it one step at a time. Can you tell me what's going on?",
+  "generation": {
+    "generated_tokens": 163,
+    "word_count": 118,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.56396794319153,
+  "perplexity": 3.247765064239502,
+  "repetition_rate": 4.31034482758621,
+  "word_count": 118,
+  "content_review": null
+}

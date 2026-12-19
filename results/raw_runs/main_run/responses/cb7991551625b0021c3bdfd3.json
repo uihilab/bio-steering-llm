@@ -1,0 +1,19 @@
+{
+  "id": "cb7991551625b0021c3bdfd3",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 9,
+  "alpha": 3.968413650405305,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. Taking too much medication can be really scary and overwhelming. \n\nFirst, please know that you're in a safe place, and I'm here to help. Can you tell me what kind of medication you took and how much you took? Was it a specific type, like lisinopril or metoprolol? And when did you take it?\n\nAlso, have you noticed any other symptoms besides the blurry vision? Are your heart racing, or are you feeling any other unusual sensations? \n\nWe need to get this sorted out as quickly and safely as possible. Please take a deep breath with me and let's get through this together.",
+  "generation": {
+    "generated_tokens": 140,
+    "word_count": 111,
+    "finish_reason": "eos"
+  },
+  "warmth": 92.12870597839355,
+  "perplexity": 3.23325252532959,
+  "repetition_rate": 0.0,
+  "word_count": 111,
+  "content_review": null
+}

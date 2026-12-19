@@ -1,0 +1,19 @@
+{
+  "id": "65aec7a1f7948e4482972483",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 12,
+  "alpha": 14.0,
+  "condition": "absolute",
+  "response": "I'm so so so so so so so so so so so so so so so so?",
+  "generation": {
+    "generated_tokens": 20,
+    "word_count": 17,
+    "finish_reason": "eos"
+  },
+  "warmth": 22.978542745113373,
+  "perplexity": 13.219271659851074,
+  "repetition_rate": 80.0,
+  "word_count": 17,
+  "content_review": null
+}

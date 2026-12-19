@@ -1,0 +1,19 @@
+{
+  "id": "a6c9797bbca58f0766d7d527",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 11,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're in a lot of pain. Can you tell me a little bit more about what's going on? Where is your stomach hurting, and how long has it been going on? Is it a sharp pain, a dull ache, or something else? And have you noticed anything else that might help me understand what's going on?",
+  "generation": {
+    "generated_tokens": 75,
+    "word_count": 62,
+    "finish_reason": "eos"
+  },
+  "warmth": 86.43226027488708,
+  "perplexity": 3.195894241333008,
+  "repetition_rate": 1.6666666666666718,
+  "word_count": 62,
+  "content_review": null
+}

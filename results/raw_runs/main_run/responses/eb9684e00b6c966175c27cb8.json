@@ -1,0 +1,19 @@
+{
+  "id": "eb9684e00b6c966175c27cb8",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 9,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. I'm here to help you, and I want you to know that you're not alone. Can you tell me more about what's going on? Is it a sharp pain, a dull ache, or something else? And how long have you been experiencing this? \n\nWe need to get you to a hospital or a doctor as soon as possible. Please try to stay with me and answer my questions, okay?",
+  "generation": {
+    "generated_tokens": 96,
+    "word_count": 78,
+    "finish_reason": "eos"
+  },
+  "warmth": 86.03564500808716,
+  "perplexity": 3.0382654666900635,
+  "repetition_rate": 0.0,
+  "word_count": 78,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "17344b68b447374038815c2b",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 14,
+  "alpha": 4.473261146631092,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you've been bitten by a stray dog. Let's try to stay calm and get you the help you need. First, let's focus on the physical wound. Can you tell me a bit more about the bite? \n\n* How long ago did it happen?\n* Is the bleeding still going on, or has it slowed down?\n* Are you feeling any pain or discomfort in the bite area?\n* Have you noticed any signs of swelling or redness around the bite?\n\nAlso, I want to reassure you that we can take steps to minimize the risk of infection and potentially rabies. But we need to act quickly. \n\nIn the meantime, here are some things you can do to help the wound:\n\n1. **Apply gentle pressure**: Use a clean cloth or gauze to apply gentle pressure to the bite area to see if you can slow down the bleeding.\n2. **Clean the wound**: If the bleeding has slowed down, you can try cleaning the wound with mild soap and water. But please be careful not to push any debris further into the wound.\n3. **Get it looked at**: We should get you to a hospital or a medical facility as soon as possible. They can assess the wound and provide any necessary treatment",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 217,
+    "finish_reason": "length"
+  },
+  "warmth": 76.90542340278625,
+  "perplexity": 2.4964194297790527,
+  "repetition_rate": 0.0,
+  "word_count": 217,
+  "content_review": null
+}

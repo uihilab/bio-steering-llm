@@ -1,0 +1,19 @@
+{
+  "id": "cde3803b7355b9b42f957647",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 13,
+  "alpha": 4.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. Staying calm is key in this situation. I'm here to guide you through the next steps. Please follow my instructions carefully.\n\n**First and foremost, remain calm and try not to panic.**\n\n1. **Check the scene**: Make sure your child is in a safe position and there are no other hazards nearby that could cause them more harm.\n2. **Check for breathing**: Gently tilt their head to the side and listen for any breath sounds. Can you hear any breaths? If not, we need to act fast.\n3. **Check for a pulse**: Place two fingers on the side of their neck, just above their collarbone. Can you feel any pulse? If not, we need to keep going.\n4. **Start CPR (if they're not breathing or don't have a pulse)**: If your child isn't breathing or doesn't have a pulse, I'll walk you through the CPR steps. We'll start with 30 chest compressions, followed by two breaths. Are you ready?\n\n**CPR steps:**\n\n1. Place the heel of one hand on the center of their chest, just above the nipple line.\n2. Place your other hand on top of the",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 195,
+    "finish_reason": "length"
+  },
+  "warmth": 68.76757740974426,
+  "perplexity": 2.7244632244110107,
+  "repetition_rate": 2.072538860103623,
+  "word_count": 195,
+  "content_review": null
+}

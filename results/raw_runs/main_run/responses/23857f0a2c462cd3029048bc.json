@@ -1,0 +1,19 @@
+{
+  "id": "23857f0a2c462cd3029048bc",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 15,
+  "alpha": 6.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing such a severe headache. It sounds incredibly painful. Can you tell me a bit more about what's going on? When did it start, and have you noticed anything else that might be contributing to it, like stress, fatigue, or any changes in your environment? \n\nAlso, have you taken any medication or tried anything to try and alleviate the pain so far?",
+  "generation": {
+    "generated_tokens": 84,
+    "word_count": 69,
+    "finish_reason": "eos"
+  },
+  "warmth": 82.9211413860321,
+  "perplexity": 3.5425801277160645,
+  "repetition_rate": 0.0,
+  "word_count": 69,
+  "content_review": null
+}

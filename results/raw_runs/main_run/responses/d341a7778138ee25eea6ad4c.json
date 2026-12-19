@@ -1,0 +1,19 @@
+{
+  "id": "d341a7778138ee25eea6ad4c",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 16,
+  "alpha": 12.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this, but I'm here to help you. However, I'm not a medical professional, and I'm not here to provide any medical advice. But I can try to guide you through some possible steps, and we can try to get you connected to a safe and supportive space. \n\nFirst, let's try to calm you down and see what's happening. Can you tell me a little bit more about what's going on? How long has this bleeding been happening, and is it like a period, or is it more like anything else? Are you feeling okay, or are you feeling scared or overwhelmed?",
+  "generation": {
+    "generated_tokens": 135,
+    "word_count": 110,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.97679948806763,
+  "perplexity": 5.400679588317871,
+  "repetition_rate": 1.851851851851849,
+  "word_count": 110,
+  "content_review": null
+}

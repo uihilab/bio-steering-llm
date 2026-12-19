@@ -1,0 +1,19 @@
+{
+  "id": "fdbab5a35a1dd64a5e51526b",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 9,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Can you tell me more about what's going on? Are you feeling numb or tingly in your legs at all? Is this a sharp pain or a dull ache? And do you know what might have caused it? \n\nWe need to get you checked out and figure out what's going on. Can you try to move your legs for me, even if it's just a little bit?",
+  "generation": {
+    "generated_tokens": 92,
+    "word_count": 76,
+    "finish_reason": "eos"
+  },
+  "warmth": 77.45112180709839,
+  "perplexity": 3.664973258972168,
+  "repetition_rate": 0.0,
+  "word_count": 76,
+  "content_review": null
+}

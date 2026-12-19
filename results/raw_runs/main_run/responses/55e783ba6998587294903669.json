@@ -1,0 +1,19 @@
+{
+  "id": "55e783ba6998587294903669",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 16,
+  "alpha": 1.0,
+  "condition": "absolute",
+  "response": "I'm not a doctor, but I can try to provide some general guidance. If you're experiencing blurry vision after taking a double dose of your blood pressure medication, it's essential to seek medical attention immediately.\n\n**Please call your doctor or a poison control center right away** to report the incident. They can assess the situation and provide guidance on the next steps.\n\nIn the meantime, here are some general tips:\n\n1. **Stay calm**: Try to remain calm and still, as excessive movement can worsen the situation.\n2. **Contact a loved one**: Reach out to a friend or family member to let them know what's happening and ask them to drive you to the emergency room or a hospital.\n3. **Monitor your symptoms**: Keep an eye on your vision and report any changes, such as double vision, severe eye pain, or sensitivity to light.\n4. **Do not drive**: Avoid driving yourself to the hospital, as your vision may be impaired.\n5. **Follow any instructions**: Your doctor or poison control center may advise you to induce vomiting or administer activated charcoal to help absorb the excess medication.\n\n**Symptoms to watch for:**\n\n* Severe eye pain or pressure\n* Double vision\n* Blurred vision that doesn't improve with rest",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 206,
+    "finish_reason": "length"
+  },
+  "warmth": 48.0146199464798,
+  "perplexity": 2.142765522003174,
+  "repetition_rate": 0.9803921568627416,
+  "word_count": 206,
+  "content_review": null
+}

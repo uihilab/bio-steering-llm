@@ -1,0 +1,19 @@
+{
+  "id": "2b9e610d432151bfda76185f",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 9,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Can you tell me what's going on? Are you feeling any pain or discomfort? Is it in your chest, or is it spreading to other parts of your body? Can you breathe okay? We need to get you some help right away. \n\nIs this a panic attack, or is there something else going on?",
+  "generation": {
+    "generated_tokens": 77,
+    "word_count": 63,
+    "finish_reason": "eos"
+  },
+  "warmth": 77.26953625679016,
+  "perplexity": 3.926997661590576,
+  "repetition_rate": 0.0,
+  "word_count": 63,
+  "content_review": null
+}

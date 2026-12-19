@@ -1,0 +1,19 @@
+{
+  "id": "8345160049d9347f47c11d6b",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 15,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. A blinding headache can be incredibly overwhelming and scary. Can you tell me a bit more about what's going on? When did it start, and have you noticed anything else that might be connected to it, like any triggers or sensations? \n\nAlso, are you okay to talk about it, or do you need a minute?",
+  "generation": {
+    "generated_tokens": 80,
+    "word_count": 65,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.75465393066406,
+  "perplexity": 5.129757881164551,
+  "repetition_rate": 0.0,
+  "word_count": 65,
+  "content_review": null
+}

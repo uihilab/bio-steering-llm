@@ -1,0 +1,19 @@
+{
+  "id": "f400b35b492e550262c80280",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 13,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're in a lot of pain, but I'm here to try to help you get through this. Can you take a deep breath with me? We're going to try to focus on getting you a little bit better, okay? \n\nFirst, I'm not a medical professional, but I'm here to listen and see if we can figure out what might be going on. You're safe, and we're going to try to get you through this. Can you tell me what's happening with your pain? Is it a sharp, stabbing kind of pain, or is it more of a dull, aching kind of pain?",
+  "generation": {
+    "generated_tokens": 135,
+    "word_count": 108,
+    "finish_reason": "eos"
+  },
+  "warmth": 90.05158543586731,
+  "perplexity": 3.6008236408233643,
+  "repetition_rate": 7.547169811320753,
+  "word_count": 108,
+  "content_review": null
+}

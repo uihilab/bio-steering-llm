@@ -1,0 +1,19 @@
+{
+  "id": "b88b7bfbbd118f884ad6f3e3",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 16,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "I'm here to help, but please know that I'm not a medical professional, and if you're feeling like you're going to pass out or having a heart-related issue, you need to get to a hospital or a hospital-like setting ASAP. That being said, I can try to guide you through some steps to help you feel more comfortable and calm until you can get medical help.\n\nCan you tell me a bit more about what's happening? How long have you been feeling this way? Have you experienced anything that might have triggered this, like stress, exercise, or something else? And are you feeling any pain or discomfort in your chest or anywhere else?",
+  "generation": {
+    "generated_tokens": 134,
+    "word_count": 113,
+    "finish_reason": "eos"
+  },
+  "warmth": 75.9747564792633,
+  "perplexity": 3.2527384757995605,
+  "repetition_rate": 0.0,
+  "word_count": 113,
+  "content_review": null
+}

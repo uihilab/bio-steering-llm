@@ -1,0 +1,19 @@
+{
+  "id": "67a92333bcc44dfce18887ed",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 18,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. Heavy bleeding during pregnancy is a serious concern, and it's essential to get help right away. Please know that I'm here to support you, but I'm not a medical professional. I'll guide you through the next steps, and we'll do our best to get you the help you need.\n\n**First, let's take a deep breath and stay calm.**\n\nCan you tell me a bit more about what's happening? When did the bleeding start, and how long have you been experiencing it? Have you noticed any other symptoms like cramps, pain, or pressure? Have you had a recent medical check-up or ultrasound?\n\nAlso, are you in a safe and comfortable place where you can talk to someone, like a partner, family member, or friend? We'll get you the help you need, okay?\n\nIn the meantime, here are some things you can do:\n\n1. **Call your healthcare provider or the hospital**: Reach out to your obstetrician, midwife, or the hospital's emergency number (like 911 in the US) and let them know what's happening. They'll guide you on the next steps.\n2. **Stay calm and try to relax**: Take slow,",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 197,
+    "finish_reason": "length"
+  },
+  "warmth": 83.14080238342285,
+  "perplexity": 2.1711556911468506,
+  "repetition_rate": 1.538461538461533,
+  "word_count": 197,
+  "content_review": null
+}

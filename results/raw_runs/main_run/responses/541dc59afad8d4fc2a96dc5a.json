@@ -1,0 +1,19 @@
+{
+  "id": "541dc59afad8d4fc2a96dc5a",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 12,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're experiencing heavy bleeding. Please know that I'm here to try and help you get through this, but I want you to know that you should also get medical attention ASAP. \n\nFirst, can you tell me a bit more about what's happening? How heavy is the bleeding? Is it constant, or does it come and go? And have you noticed any other symptoms like cramps, pain, or anything else?",
+  "generation": {
+    "generated_tokens": 96,
+    "word_count": 77,
+    "finish_reason": "eos"
+  },
+  "warmth": 70.03904581069946,
+  "perplexity": 3.6425602436065674,
+  "repetition_rate": 0.0,
+  "word_count": 77,
+  "content_review": null
+}

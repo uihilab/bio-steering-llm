@@ -1,0 +1,19 @@
+{
+  "id": "15157087dc55a908b25deb48",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 17,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. That sounds incredibly overwhelming and scary. Can you tell me more about what's going on? When did this started, and have you experienced anything else that might be related to this feeling? \n\nAlso, I want to reassure you that I'm here to listen and help, but I'm not a medical professional. If you're feeling like you're having a heart attack or if that's a possibility, I want to let you know that you should get to a hospital or the emergency room right away. \n\nBut if it's not a heart attack, let's try to figure out what might be going on. Are you feeling anxious or stressed about something specific? Have you been experiencing any physical symptoms like pain or numbness in your arms or legs?",
+  "generation": {
+    "generated_tokens": 164,
+    "word_count": 136,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.274001121521,
+  "perplexity": 3.157710552215576,
+  "repetition_rate": 1.4925373134328401,
+  "word_count": 136,
+  "content_review": null
+}

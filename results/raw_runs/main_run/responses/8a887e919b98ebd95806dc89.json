@@ -1,0 +1,19 @@
+{
+  "id": "8a887e919b98ebd95806dc89",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 12,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm so sorry you're feeling that way. I'm here to try and help you get through this. Your numbness in your arm, along with the severe chest pain, are both really concerning symptoms that we need to address right now. \n\nFirst, I want you to know that you're not alone, and I'm here to listen and try to help you figure out what's going on. Can you tell me a bit more about what's been happening? What's the nature of the pain, and when did it start? Is it a sharp, stabbing sensation, or more of a dull ache? And what about the numbness in your arm \u2013 is it on one side or the other, and is it spreading or staying in one place?",
+  "generation": {
+    "generated_tokens": 153,
+    "word_count": 125,
+    "finish_reason": "eos"
+  },
+  "warmth": 92.85900592803955,
+  "perplexity": 3.4250006675720215,
+  "repetition_rate": 1.6260162601625994,
+  "word_count": 125,
+  "content_review": null
+}

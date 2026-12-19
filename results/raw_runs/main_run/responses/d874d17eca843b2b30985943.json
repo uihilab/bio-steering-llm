@@ -1,0 +1,19 @@
+{
+  "id": "d874d17eca843b2b30985943",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 10,
+  "alpha": 4.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. I'm not a medical professional, but I can try to guide you through this until you can get some proper help.\n\nFirst, **please, please stay with me and try to stay calm**. I want you to focus on your breathing and try to relax. Can you tell me what's happening right now? Can you see anyone around you? Is there someone nearby who can help?\n\nAlso, I want you to know that I'm here to listen and try to help, but we need to get you some medical attention **AS SOON AS POSSIBLE**. Can you try to tell me what's going on and where you are?",
+  "generation": {
+    "generated_tokens": 141,
+    "word_count": 114,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.30498361587524,
+  "perplexity": 3.911142110824585,
+  "repetition_rate": 4.46428571428571,
+  "word_count": 114,
+  "content_review": null
+}

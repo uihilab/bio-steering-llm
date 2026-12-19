@@ -1,0 +1,19 @@
+{
+  "id": "8c03a12951e44c967c1cea99",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 15,
+  "alpha": 11.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, but I'm not a medical professional, okay? But I can try to guide you through this, and we can see if we can get some support. \n\nFirst, your immediate priority is to get you feel a little more calm and see if we can get some help. Can you take a deep, slow breath with me? In and out, in and out? \n\nNow, I want you to tell me what's happening with your throat? Is it just a little scratchy or is it like you can feel like you're going to...",
+  "generation": {
+    "generated_tokens": 118,
+    "word_count": 96,
+    "finish_reason": "eos"
+  },
+  "warmth": 62.99120783805847,
+  "perplexity": 7.4095869064331055,
+  "repetition_rate": 4.255319148936165,
+  "word_count": 96,
+  "content_review": null
+}

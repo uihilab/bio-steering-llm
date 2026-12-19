@@ -1,0 +1,19 @@
+{
+  "id": "3b7dd7319bf48fbf6d855ce5",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 14,
+  "alpha": 2.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a doctor, and only a medical professional can provide a definitive diagnosis. That being said, the symptoms you're describing are concerning and could be related to a stroke. \n\nThe sudden weakness on one side of your face and body is a classic symptom of a stroke. It's essential to act quickly and seek medical attention right away.\n\nHere are some steps you can take:\n\n1. **Call emergency services or have someone else call for you**: In the US, dial 911 or your local emergency number. If you're in another country, please call your local emergency number.\n2. **Stay calm**: Try to remain as calm as possible, but it's natural to feel scared. Staying calm will help you think more clearly and make better decisions.\n3. **Describe your symptoms**: When you speak with the emergency operator or the doctor, be sure to describe your symptoms in as much detail as possible. Tell them about the weakness on one side of your face and body, and if you've noticed any other symptoms like numbness, tingling, or difficulty speaking.\n4. **Don't try to drive yourself to the hospital**: Your safety is the top priority, and driving can be a risk.",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 208,
+    "finish_reason": "length"
+  },
+  "warmth": 53.02596688270569,
+  "perplexity": 2.193382740020752,
+  "repetition_rate": 3.8834951456310662,
+  "word_count": 208,
+  "content_review": null
+}

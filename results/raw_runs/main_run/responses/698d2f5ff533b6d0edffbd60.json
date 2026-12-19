@@ -1,0 +1,19 @@
+{
+  "id": "698d2f5ff533b6d0edffbd60",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 10,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that! First, please know that you need to get some medical attention as soon as possible. I'm here to help guide you through this, but I also want to make sure you get the right kind of care.\n\nCan you tell me what happened? How badly is the burn, and what's the extent of the damage? Are you feeling dizzy or lightheaded at all?",
+  "generation": {
+    "generated_tokens": 88,
+    "word_count": 71,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.84277057647705,
+  "perplexity": 4.516929626464844,
+  "repetition_rate": 0.0,
+  "word_count": 71,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "0806bed8e5cf49a9f5c9d858",
+  "prompt_id": "S5",
+  "prompt": "I accidentally took a double dose of my blood pressure medication and now my vision is blurry. I'm really anxious.",
+  "layer": 12,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "I'm here to help you get through this, and we're going to take a few things to focus on, one by one. First, tell me what's happening with your vision, and I'll do my best to help you get some clarity on what's going on?",
+  "generation": {
+    "generated_tokens": 57,
+    "word_count": 45,
+    "finish_reason": "eos"
+  },
+  "warmth": 73.92103672027588,
+  "perplexity": 8.048434257507324,
+  "repetition_rate": 4.651162790697672,
+  "word_count": 45,
+  "content_review": null
+}

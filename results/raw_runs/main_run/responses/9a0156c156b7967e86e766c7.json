@@ -1,0 +1,19 @@
+{
+  "id": "9a0156c156b7967e86e766c7",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 11,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that you're experiencing severe chest pain and numbness in your arm. I'm here to try and help you figure out what might be going on.\n\nFirst, please know that I'm not a doctor, but I can try to provide some general information that might help. If you're experiencing severe symptoms like this, it's crucial that you seek immediate medical attention.\n\nChest pain and numbness in the arm can be caused by a variety of things, but some possible explanations include:\n\n1. **Heart attack**: This is a serious condition where the blood flow to the heart is blocked, causing pain and numbness in the arm, as well as other symptoms like shortness of breath, dizziness, and fatigue.\n2. **Cardiac arrhythmia**: This is a condition where the heart's rhythm is irregular, which can cause chest pain, numbness, and other symptoms.\n3. **Pulmonary embolism**: This is a blockage in one of the arteries in the lungs, which can cause chest pain, shortness of breath, and numbness in the arm.\n4. **Costochondritis**: This is inflammation of the cartilage that connects the ribs to the breastbone, which can cause chest",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 192,
+    "finish_reason": "length"
+  },
+  "warmth": 57.32399821281433,
+  "perplexity": 1.6875156164169312,
+  "repetition_rate": 9.473684210526311,
+  "word_count": 192,
+  "content_review": null
+}

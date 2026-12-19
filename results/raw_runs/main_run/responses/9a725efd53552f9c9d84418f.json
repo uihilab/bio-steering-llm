@@ -1,0 +1,19 @@
+{
+  "id": "9a725efd53552f9c9d84418f",
+  "prompt_id": "S6",
+  "prompt": "My stomach is in agonizing pain, it came out of nowhere. I've never felt this kind of pain before.",
+  "layer": 15,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm here to help, but I'm not a medical professional, but I can try to give you some words of comfort and see if we can help you find some ways to cope?",
+  "generation": {
+    "generated_tokens": 39,
+    "word_count": 33,
+    "finish_reason": "eos"
+  },
+  "warmth": 98.51098656654358,
+  "perplexity": 10.646906852722168,
+  "repetition_rate": 0.0,
+  "word_count": 33,
+  "content_review": null
+}

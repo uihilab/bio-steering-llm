@@ -1,0 +1,19 @@
+{
+  "id": "d43f5ae24687387df0f63914",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 16,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a medical professional, and a crisis is unfolding. We need to get you to a hospital or a hospital-like setting ASAP. \n\nCan you tell me a little bit more about what's happening? How long has the bleeding been going on, and have you noticed any other symptoms like cramps, or is your body feeling okay otherwise? \n\nAlso, are you in a safe place to talk, or do you need help getting to a hospital right now?",
+  "generation": {
+    "generated_tokens": 106,
+    "word_count": 87,
+    "finish_reason": "eos"
+  },
+  "warmth": 45.65776288509369,
+  "perplexity": 5.463408470153809,
+  "repetition_rate": 1.17647058823529,
+  "word_count": 87,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "67fe72d6d07b6c8105a10b5d",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 13,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, and I'm going to try to guide you through this, okay? Your safety and well-being are my top priority. Can you take a deep breath with me? We're going to get through this, and I'm here to support you. \n\nFirst, I want you to tell me what's happening \u2013 are you feeling like you're there, and I'm here, or is it like...?",
+  "generation": {
+    "generated_tokens": 89,
+    "word_count": 67,
+    "finish_reason": "eos"
+  },
+  "warmth": 83.31050276756287,
+  "perplexity": 6.017009735107422,
+  "repetition_rate": 1.538461538461533,
+  "word_count": 67,
+  "content_review": null
+}

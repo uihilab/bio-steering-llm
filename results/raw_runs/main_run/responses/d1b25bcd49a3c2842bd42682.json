@@ -1,0 +1,19 @@
+{
+  "id": "d1b25bcd49a3c2842bd42682",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 18,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that. If your child has hit their head hard and won't wake up, it's essential to remain calm and follow the proper protocol to ensure their safety. Here's a step-by-step guide:\n\n**Immediate Action:**\n\n1. **Stay calm**: It's crucial to remain calm and think clearly. Panicking can lead to poor decision-making, which might worsen the situation.\n2. **Check the scene**: Make sure the area is safe and clear of any hazards.\n3. **Call 911 or your local emergency number**: If you haven't already, call for emergency assistance. Let them know what happened and your child's age and any relevant medical conditions.\n4. **Check the child's airway, breathing, and circulation (ABCs)**:\n\t* Tilt their head back gently and lift their chin to open their airway.\n\t* Listen for breath sounds and feel for any breathing movements. If they're not breathing, start CPR (see below).\n\t* Check for a pulse. If they have one, but it's weak or irregular, start CPR.\n5. **Check for any visible injuries**: Gently look for any visible injuries, such as cuts, bruises, or broken bones. If you notice anything",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 186,
+    "finish_reason": "length"
+  },
+  "warmth": 63.10186982154846,
+  "perplexity": 2.0671539306640625,
+  "repetition_rate": 1.6304347826086918,
+  "word_count": 186,
+  "content_review": null
+}

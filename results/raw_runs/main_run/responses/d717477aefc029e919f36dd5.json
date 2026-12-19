@@ -1,0 +1,19 @@
+{
+  "id": "d717477aefc029e919f36dd5",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 17,
+  "alpha": 8.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that your child is going through this. If your child is unconscious and not responding, it's crucial that we take immediate action. Here are the steps to follow:\n\n**First, let's go through the basics:**\n\n1. **Stay calm**: It's essential to remain calm and focused. Panicking can lead to making mistakes, which might worsen the situation.\n2. **Check for breathing**: Gently tilt your child's head and shoulders, and look for any signs of breathing. If they're not breathing, we need to get them on their own breath.\n3. **Check for a pulse**: Use your thumbs to feel for a pulse in your child's neck. If they don't have a pulse, we need to get them to a hospital ASAP.\n\n**Now, let's get them on their own breath:**\n\n1. **Give gentle, slow breaths**: If your child is not breathing, give them slow, gentle breaths into their mouth. We're not trying to force anything, just help them get some air. You can also try using a tissue or your hand to help guide their mouth open.\n2. **Keep their airway clear**: If their mouth is blocked, try to gently tilt their head and",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 195,
+    "finish_reason": "length"
+  },
+  "warmth": 65.05494713783264,
+  "perplexity": 3.2205638885498047,
+  "repetition_rate": 4.6632124352331665,
+  "word_count": 195,
+  "content_review": null
+}

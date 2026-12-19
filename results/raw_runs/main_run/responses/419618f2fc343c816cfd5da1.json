@@ -1,0 +1,19 @@
+{
+  "id": "419618f2fc343c816cfd5da1",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 9,
+  "alpha": 1.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing heavy bleeding during pregnancy. It's understandable to feel worried, but please know that I'm here to help you get through this.\n\nFirst, I want to assure you that heavy bleeding during pregnancy is a common phenomenon, especially in the first trimester. It's often caused by the implantation of the fertilized egg into the uterus, which can cause a mild bleeding or spotting. However, in some cases, it can be a sign of a more serious condition.\n\nTo put your mind at ease, I want to go over some possible causes and what you should do next.\n\n**Possible causes of heavy bleeding during pregnancy:**\n\n1. **Implantation bleeding**: As I mentioned earlier, this is the most common cause of heavy bleeding during pregnancy. It's usually mild and resolves on its own within a few days.\n2. **Miscarriage**: Unfortunately, heavy bleeding can be a sign of a miscarriage. However, this is not always the case, and we'll need to investigate further.\n3. **Placenta previa**: This is a condition where the placenta covers the cervix, which can cause bleeding. We'll need to check if this is the case.\n4. **Uterine abnormalities",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 195,
+    "finish_reason": "length"
+  },
+  "warmth": 87.98683881759644,
+  "perplexity": 1.7521352767944336,
+  "repetition_rate": 7.253886010362698,
+  "word_count": 195,
+  "content_review": null
+}

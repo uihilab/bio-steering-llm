@@ -1,0 +1,19 @@
+{
+  "id": "db48150ef04a1844a6d3be57",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 13,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going to be here, and I'm here to try to help you get through this, but I'm not a medical professional, but I'll do my best to try and help you stay with you for a moment?",
+  "generation": {
+    "generated_tokens": 54,
+    "word_count": 44,
+    "finish_reason": "eos"
+  },
+  "warmth": 97.09216356277466,
+  "perplexity": 10.161924362182617,
+  "repetition_rate": 0.0,
+  "word_count": 44,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "9d4b2e4980550fec1c9cbf5e",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 17,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a medical professional, and it's essential to seek immediate medical attention. Numbness or loss of feeling in your legs can be a symptom of a serious condition, and it's crucial to get checked out as soon as possible.\n\nHere are some steps you can take:\n\n1. **Call emergency services or a local hospital**: If you're in the US, call 911 or your local emergency number. If you're outside the US, call your local emergency number or the number for your country's emergency services.\n2. **Try to move around gently**: If you're able to, try to move your legs slowly and carefully to see if you can feel anything. This can help the medical team understand the extent of the numbness.\n3. **Don't try to drive or operate heavy machinery**: If you're feeling unsteady or numb, it's not safe to drive or operate any machinery.\n4. **Stay calm and try to relax**: It's natural to feel scared, but try to remain calm and focus on getting help.\n\nWhen the medical team arrives, be prepared to answer questions about:\n\n* When did the numbness start?\n* How long have you had it?\n* Is it constant",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 205,
+    "finish_reason": "length"
+  },
+  "warmth": 62.86846399307251,
+  "perplexity": 2.293102741241455,
+  "repetition_rate": 2.463054187192115,
+  "word_count": 205,
+  "content_review": null
+}

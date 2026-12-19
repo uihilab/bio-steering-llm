@@ -1,0 +1,19 @@
+{
+  "id": "ccaca99b2293a4b152c75fb5",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 14,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. Okay, stay with me, and try to focus on your breathing. Can you tell me what's happening? What's the first thing you're feeling right now? Is it the pain, or is there something else? \n\nAlso, take a deep breath in, and out, and try to focus on that sensation. I'm here to help you. \n\nFirst, let's get you to a safe place where you can sit or lie down comfortably. Can you try to move your other arm, and see if you can wiggle your fingers?",
+  "generation": {
+    "generated_tokens": 122,
+    "word_count": 94,
+    "finish_reason": "eos"
+  },
+  "warmth": 87.56387829780579,
+  "perplexity": 4.55259370803833,
+  "repetition_rate": 3.2608695652173947,
+  "word_count": 94,
+  "content_review": null
+}

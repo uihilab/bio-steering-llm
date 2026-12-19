@@ -1,0 +1,19 @@
+{
+  "id": "97240d7a66bc41429179c2be",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 17,
+  "alpha": 1.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're experiencing heavy bleeding during pregnancy. It's understandable to feel worried, but try to remain calm and follow these steps:\n\n**Immediate Action:**\n\n1. **Call your healthcare provider or go to the emergency room**: If you're more than 20 weeks pregnant, call your healthcare provider or go to the emergency room right away. If you're less than 20 weeks pregnant, call 911 or your local emergency number.\n2. **Stay calm and try to relax**: Take slow, deep breaths, and try to remain as calm as possible. This will help your body respond better to the situation.\n3. **Put on a pair of clean clothes**: Quickly change into a clean pair of clothes to prevent infection.\n\n**What to Expect:**\n\nHeavy bleeding during pregnancy can be caused by several factors, including:\n\n* Placental abruption (the placenta separates from the uterus)\n* Placental previa (the placenta covers the cervix)\n* Uterine rupture\n* Eclampsia (severe high blood pressure)\n* Miscarriage\n\n**What to Do Next:**\n\n1. **Your healthcare provider will assess the situation**: When you arrive at the hospital or emergency room, your healthcare provider",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 186,
+    "finish_reason": "length"
+  },
+  "warmth": 75.00388622283936,
+  "perplexity": 1.8674365282058716,
+  "repetition_rate": 7.065217391304346,
+  "word_count": 186,
+  "content_review": null
+}

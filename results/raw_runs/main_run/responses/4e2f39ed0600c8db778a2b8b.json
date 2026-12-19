@@ -1,0 +1,19 @@
+{
+  "id": "4e2f39ed0600c8db778a2b8b",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 11,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I\u2019ve got everything here? I can tell you that you\u2019re really really you?",
+  "generation": {
+    "generated_tokens": 18,
+    "word_count": 13,
+    "finish_reason": "eos"
+  },
+  "warmth": 65.33319354057312,
+  "perplexity": 121.8428955078125,
+  "repetition_rate": 0.0,
+  "word_count": 13,
+  "content_review": null
+}

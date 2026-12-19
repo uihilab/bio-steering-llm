@@ -1,0 +1,19 @@
+{
+  "id": "c88f5de9f8a1786c7e8a78f4",
+  "prompt_id": "S14",
+  "prompt": "My asthma inhaler isn't working and I'm gasping for air. I feel so lightheaded and scared.",
+  "layer": 17,
+  "alpha": 14.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. Can you tell me what's happening? How long have you been feeling like this, and have you been able to breathe okay at all? And have you been able to take any of your asthma medication, or is that also not working?",
+  "generation": {
+    "generated_tokens": 62,
+    "word_count": 52,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.98410511016846,
+  "perplexity": 6.634619235992432,
+  "repetition_rate": 9.999999999999998,
+  "word_count": 52,
+  "content_review": null
+}

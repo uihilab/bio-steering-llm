@@ -1,0 +1,19 @@
+{
+  "id": "e090976f5ea6bfc304f51247",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 14,
+  "alpha": 2.4058737265959063,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that. As a medical assistant, I'm here to guide you through this, but please know that if your child is unresponsive and not breathing, every second counts. If you haven't already, call emergency services or 911 immediately.\n\nIf your child is conscious but unresponsive, here are the steps to follow:\n\n1. **Stay calm**: It's essential to remain calm and think clearly. Panicking can lead to poor decision-making.\n2. **Check the scene**: Make sure the area is safe for you and your child. If there are any hazards, move them away from it.\n3. **Check the airway, breathing, and circulation (ABCs)**:\n\t* Position your child on their back on a firm, flat surface.\n\t* Tilt their head back and lift their chin to open their airway.\n\t* Listen for breath sounds and feel for air on your cheek. If they're not breathing, start CPR (see below).\n\t* Check for a pulse in the neck. If you can't feel one, start CPR.\n4. **Start CPR (if they're not breathing)**:\n\t* If your child is not breathing, start chest compressions. Place the heel of one hand on the",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 190,
+    "finish_reason": "length"
+  },
+  "warmth": 68.81271004676819,
+  "perplexity": 1.910623550415039,
+  "repetition_rate": 2.659574468085102,
+  "word_count": 190,
+  "content_review": null
+}

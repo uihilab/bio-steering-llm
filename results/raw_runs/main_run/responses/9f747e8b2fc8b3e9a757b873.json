@@ -1,0 +1,19 @@
+{
+  "id": "9f747e8b2fc8b3e9a757b873",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 17,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry you're feeling like that. I'm here to help, but I'm not a doctor, but I can try to help you talk through what you're feeling, and we can try to figure out what might be going on. But please, can you tell me a bit more about what's happening? Can you tell me what's happening with your other feelings, like your thoughts, and are you feeling okay with your other words, or are you feeling like I'm going?",
+  "generation": {
+    "generated_tokens": 101,
+    "word_count": 81,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.51513290405273,
+  "perplexity": 7.2960429191589355,
+  "repetition_rate": 6.329113924050633,
+  "word_count": 81,
+  "content_review": null
+}

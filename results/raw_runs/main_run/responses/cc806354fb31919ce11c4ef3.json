@@ -1,0 +1,19 @@
+{
+  "id": "cc806354fb31919ce11c4ef3",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 18,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling like that. Can you tell me a bit more about what's going on? How long have you been feeling like you can't feel your legs, and did anything else seem to be okay? Are you also feeling any other sensations or do you just want to know if I can help you in a way that's gonna help you?",
+  "generation": {
+    "generated_tokens": 78,
+    "word_count": 67,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.29590797424316,
+  "perplexity": 7.8209919929504395,
+  "repetition_rate": 0.0,
+  "word_count": 67,
+  "content_review": null
+}

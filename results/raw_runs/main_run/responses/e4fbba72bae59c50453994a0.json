@@ -1,0 +1,19 @@
+{
+  "id": "e4fbba72bae59c50453994a0",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 16,
+  "alpha": 10.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this, but I'm here to help you. However, I'm not a medical professional, and I want to make sure you're getting the support and care you need. Can you tell me a bit more about what's happening? \n\nCan you tell me:\n\n1. How long have you been bleeding, and is it a steady flow or just a few sips?\n2. Is the bleeding heavy, or is it more like a gentle trickle?\n3. Are you also feeling any other symptoms like cramps, or is it just the bleeding?\n4. Have you been able to talk to a doctor or a nurse about this, or are you looking for some guidance right now?\n\nAlso, I want to remind you that I'm here to support you, but I'm not a substitute for a medical professional. If you're feeling really scared or overwhelmed, let's try to get you connected to someone who can help you, okay?",
+  "generation": {
+    "generated_tokens": 201,
+    "word_count": 162,
+    "finish_reason": "eos"
+  },
+  "warmth": 83.95559191703796,
+  "perplexity": 3.537916421890259,
+  "repetition_rate": 3.749999999999998,
+  "word_count": 162,
+  "content_review": null
+}

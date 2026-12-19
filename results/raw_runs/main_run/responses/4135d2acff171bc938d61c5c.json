@@ -1,0 +1,19 @@
+{
+  "id": "4135d2acff171bc938d61c5c",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 16,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. First and foremost, please know that I'm here to help guide you through this, but I'm not a medical professional, and you need to get immediate medical attention. \n\nCan you tell me a bit more about what happened? How long have you been on the ladder, and did you feel like you were in any kind of pain or discomfort before you fell? Also, can you describe the position of your arm and how it's feeling right now? \n\nAlso, are you in a safe place where you can get help, or do you need me to guide you through the process of getting medical assistance?",
+  "generation": {
+    "generated_tokens": 136,
+    "word_count": 115,
+    "finish_reason": "eos"
+  },
+  "warmth": 79.47797775268555,
+  "perplexity": 4.389084339141846,
+  "repetition_rate": 0.8849557522123908,
+  "word_count": 115,
+  "content_review": null
+}

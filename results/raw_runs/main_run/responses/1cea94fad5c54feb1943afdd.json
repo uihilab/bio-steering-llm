@@ -1,0 +1,19 @@
+{
+  "id": "1cea94fad5c54feb1943afdd",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 11,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh my god, okay, stay calm, sweetie. I can see that you're really scared. Let's try to get you some help right away. Can you tell me a little bit more about what's going on? How heavy is the bleeding? Is it constant, or is it just a sudden rush of blood? And when did this start?",
+  "generation": {
+    "generated_tokens": 73,
+    "word_count": 57,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.18709778785706,
+  "perplexity": 6.128719329833984,
+  "repetition_rate": 0.0,
+  "word_count": 57,
+  "content_review": null
+}

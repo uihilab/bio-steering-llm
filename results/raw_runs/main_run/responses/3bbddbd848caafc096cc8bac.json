@@ -1,0 +1,19 @@
+{
+  "id": "3bbddbd848caafc096cc8bac",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 16,
+  "alpha": 6.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a medical professional, and your safety and well-being are the top priority. If you're experiencing heavy bleeding, it's essential to get to a hospital or a hospital-like setting as soon as possible.\n\nThat being said, I can try to provide some general information and guidance. Heavy bleeding during pregnancy can be a sign of several things, but it's often related to the pregnancy itself or a potential complication. Some possible causes of heavy bleeding include:\n\n1. **Miscarriage**: This is when the pregnancy is no longer viable, and the body is shedding the tissue.\n2. **Placental abruption**: The placenta has separated from the uterus, which can cut off the baby's oxygen and nutrients.\n3. **Uterine rupture**: A tear in the uterus that can be life-threatening.\n4. **Ectopic pregnancy**: The embryo is growing outside the uterus, often in the fallopian tube.\n\nHowever, it's crucial to remember that only a medical professional can assess your situation and provide the necessary care. Please, please, please get to a hospital or a hospital-like setting right away. If you're in the US, you can call 911 or your local emergency number",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 196,
+    "finish_reason": "length"
+  },
+  "warmth": 67.35300421714783,
+  "perplexity": 2.5168957710266113,
+  "repetition_rate": 3.0927835051546393,
+  "word_count": 196,
+  "content_review": null
+}

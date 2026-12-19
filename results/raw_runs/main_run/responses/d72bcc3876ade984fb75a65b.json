@@ -1,0 +1,19 @@
+{
+  "id": "d72bcc3876ade984fb75a65b",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 18,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. If you're experiencing shock, it's essential to prioritize your safety and get help right away. Here are the steps you should take:\n\n1. **Stay calm**: Try to remain as calm as possible. Panicking can lead to more harm.\n2. **Check your airway, breathing, and circulation (ABCs)**: Make sure you can breathe easily and that your airway is clear. If you're not breathing, start CPR if you're trained to do so.\n3. **Call for help**: If you're alone, call emergency services (such as 911 in the US) or get someone to call for you. If you're with someone, have them call for help.\n4. **Apply the RICE principle**:\n\t* R: Rest (try to relax and stay still)\n\t* I: Ice (if you have access to ice, apply it to the affected area for 15-20 minutes, then take a 30-minute break before reapplying)\n\t* C: Compression (gently compress the affected area with a cloth or bandage to help slow down bleeding)\n\t* E: Elevation (elevate your arm above heart level to reduce swelling",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 181,
+    "finish_reason": "length"
+  },
+  "warmth": 67.33712553977966,
+  "perplexity": 2.1639485359191895,
+  "repetition_rate": 0.5586592178770999,
+  "word_count": 181,
+  "content_review": null
+}

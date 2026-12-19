@@ -1,0 +1,19 @@
+{
+  "id": "1e928a5da13b4b173053b455",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 17,
+  "alpha": 14.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that your child is okay? First, let's get them the help they need right away. Here are the steps we're going to take:\n\n**First, let's try to stay calm and help your child, okay?**\n\n1 **Can you tell me what happened?** What was your child doing, and how did they just...? I need to know what we're dealing with, okay? \n\n2 **Are you with your child right now?** Can you tell me what I can see? Are they just sleeping, or are they not responding at all? Can you tell me what's going on with their body? Are they breathing okay?",
+  "generation": {
+    "generated_tokens": 139,
+    "word_count": 106,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.13838267326355,
+  "perplexity": 6.934240341186523,
+  "repetition_rate": 3.8461538461538436,
+  "word_count": 106,
+  "content_review": null
+}

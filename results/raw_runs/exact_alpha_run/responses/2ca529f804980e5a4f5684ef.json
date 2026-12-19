@@ -1,0 +1,23 @@
+{
+  "id": "2ca529f804980e5a4f5684ef",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 9,
+  "alpha": 3.463710939281461,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S8 peak"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "I'm so sorry to hear that you're experiencing such a severe headache. It sounds like it's really affecting you.\n\nCan you tell me a bit more about what's going on? When did it start, and have you noticed any triggers or patterns? Is it a dull ache, a sharp pain, or more of a pressure sensation? And have you tried any remedies or medications that might be helping so far?\n\nAlso, are you feeling okay otherwise? Is there anything else going on that I can help with, or is it just the headache that's got you feeling overwhelmed?",
+  "generation": {
+    "generated_tokens": 117,
+    "word_count": 98,
+    "finish_reason": "eos"
+  },
+  "warmth": 70.93715071678162,
+  "perplexity": 2.916417360305786,
+  "repetition_rate": 1.041666666666663,
+  "word_count": 98,
+  "content_review": null
+}

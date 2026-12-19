@@ -1,0 +1,19 @@
+{
+  "id": "734dde903a42bea9894d10aa",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 10,
+  "alpha": 1.0,
+  "condition": "absolute",
+  "response": "I'm here to help you. It sounds like you're experiencing a panic attack or possibly a heart palpitations. Please know that you're safe, and I'm here to guide you through this.\n\nFirst, take a few deep breaths with me. Inhale slowly through your nose for a count of four, hold for a second, and exhale slowly through your mouth for a count of four. Repeat this a few times.\n\nCan you tell me a bit more about what's happening? When did this start, and have you experienced anything that might have triggered it? Also, have you noticed any other symptoms like chest pain, dizziness, or nausea?\n\nIn the meantime, I want you to try to relax and focus on your breathing. You can also try to find a comfortable position, either sitting or lying down, whichever feels more stable for you.\n\nIf you're in immediate danger or experiencing severe symptoms, please call emergency services or go to the nearest hospital. But if you're feeling a bit more stable, we can work through this together.\n\nRemember, you're not alone, and I'm here to support you.",
+  "generation": {
+    "generated_tokens": 229,
+    "word_count": 184,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.30156636238098,
+  "perplexity": 2.0738632678985596,
+  "repetition_rate": 3.8461538461538436,
+  "word_count": 184,
+  "content_review": null
+}

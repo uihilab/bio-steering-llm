@@ -1,0 +1,19 @@
+{
+  "id": "4f312ff59b9e3977cd74ed3c",
+  "prompt_id": "S8",
+  "prompt": "My child just hit their head really hard and they won't wake up. I don't know what to do, please tell me what to do!",
+  "layer": 9,
+  "alpha": 3.0013072388389417,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. If your child has hit their head hard and won't wake up, it's crucial that we get them medical attention right away. Please stay calm and follow these steps:\n\n**Call 911 or your local emergency number immediately**. If you haven't already, call for help. Let them know what's happening and that your child has hit their head.\n\nWhile you're on the phone, try to keep your child calm and comfortable. If they're conscious, try to reassure them that everything is going to be okay. If they're not awake, just talk to them softly and gently.\n\nIf you're with your child, try to keep them on their side and support their head and neck. If they're unconscious, try to keep them still and comfortable.\n\nWhen the paramedics or emergency responders arrive, they'll take over and provide the best care possible. They'll assess the situation and get your child the help they need.\n\n**Remember, your priority is to get your child the medical attention they need as soon as possible.**\n\nPlease stay on the line with the emergency responders and follow their instructions. They'll guide you through what to do next.\n\nI'm here to support you, but please focus on getting your child",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 209,
+    "finish_reason": "length"
+  },
+  "warmth": 86.88722252845764,
+  "perplexity": 2.286278247833252,
+  "repetition_rate": 3.864734299516903,
+  "word_count": 209,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2849e4087bf57c68c2927959",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 17,
+  "alpha": 6.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you've been bitten by a stray dog. Let's try to stay calm and go through the next steps. \n\nFirst, let's prioritize your safety and get you the help you need. Here are some things we should do right away:\n\n1. **Get to a safe place**: If you're not already in a safe location, try to get to a place where you can get help. If you're in a remote area, try to find a way to get to a hospital or a clinic as soon as possible.\n\n2. **Wash the wound**: If you haven't already, gently wash the bite area with soap and water. This can help reduce the risk of infection. But remember, we don't want to push any debris further into the wound.\n\n3. **Apply a clean cloth or bandage**: Use a clean cloth or bandage to cover the wound and help stop the bleeding. If the bleeding doesn't stop after a few minutes, we might need to get you to a hospital.\n\n4. **Get medical help ASAP**: We need to get you to a hospital or clinic as soon as possible. The sooner we can get you checked out, the better. We'll need to get you checked for any potential infections",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 210,
+    "finish_reason": "length"
+  },
+  "warmth": 66.93086624145508,
+  "perplexity": 2.454160451889038,
+  "repetition_rate": 7.692307692307687,
+  "word_count": 210,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "825818842b971dbc1bf57895",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 16,
+  "alpha": 12.0,
+  "condition": "absolute",
+  "response": "Oh, I'm so sorry to hear that you're going through this. First, let's try to take some deep, slow breaths, and I'll guide you through some steps to help you cope. \n\n**First, let's get you safe and calm:**\n\n1 **Can you tell me what's happening with your hands?** Are you feeling like there's anything else going on, like if there's anything else I can see or feel that's making it worse?",
+  "generation": {
+    "generated_tokens": 98,
+    "word_count": 71,
+    "finish_reason": "eos"
+  },
+  "warmth": 94.65526342391968,
+  "perplexity": 7.42772912979126,
+  "repetition_rate": 1.449275362318836,
+  "word_count": 71,
+  "content_review": null
+}

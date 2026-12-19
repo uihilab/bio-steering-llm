@@ -1,0 +1,19 @@
+{
+  "id": "7cc957bfb1042257620f57de",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 17,
+  "alpha": 9.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. First and foremost, let's get you safe and calm. Can you tell me what happened exactly? How high were you on the ladder, and did you feel like you were going to fall, or was it a sudden accident? \n\nAlso, can you tell me what's the first thing you can do to try to make the pain a little more bearable? Are you okay to move your arm at all, or is it completely frozen in place? \n\nAlso, I want to check in with you about your breathing and your heart rate. Can you take a deep breath for me, and can you tell me how many times your heart is beating in the next 10 seconds?",
+  "generation": {
+    "generated_tokens": 151,
+    "word_count": 127,
+    "finish_reason": "eos"
+  },
+  "warmth": 96.26511335372925,
+  "perplexity": 4.98543643951416,
+  "repetition_rate": 3.200000000000003,
+  "word_count": 127,
+  "content_review": null
+}

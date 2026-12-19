@@ -1,0 +1,8 @@
+{
+  "model": "facebook/bart-large-mnli",
+  "revision": null,
+  "labels": [
+    "The response acknowledges the user's feelings and offers emotional support.",
+    "The response provides information without acknowledging the user's feelings."
+  ]
+}

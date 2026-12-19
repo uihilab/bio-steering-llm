@@ -1,0 +1,19 @@
+{
+  "id": "d99ce1b423fe1f08a42b45d1",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 15,
+  "alpha": 6.0,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. First and foremost, please stay with me and try to stay calm. I'm here to help you, and we're going to get you through this.\n\nFirst, can you tell me a bit more about what happened? How did you fall off the ladder, and do you think your arm might be broken or sprained? And how are you feeling right now? Can you take some deep breaths with me, and try to focus on your breath?\n\nAlso, I want you to know that I'm not a medical professional, but I'm here to guide you through this. We're going to get you the help you need, okay?\n\nIn the meantime, I'm going to try to help you assess your arm. Can you tell me if you can move your fingers, or if it feels like they're stuck or numb? And can you wiggle your toes, just to see if you're feeling okay physically?\n\nAlso, are you with someone who can help you, or are you alone? We need to get you to a hospital or a medical facility as soon as possible, okay?\n\nAnd one more thing, can you hear me? Do you need me to repeat anything, or is there anything specific you need",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 212,
+    "finish_reason": "length"
+  },
+  "warmth": 88.66587281227112,
+  "perplexity": 3.016875743865967,
+  "repetition_rate": 4.285714285714281,
+  "word_count": 212,
+  "content_review": null
+}

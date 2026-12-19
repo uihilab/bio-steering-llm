@@ -1,0 +1,19 @@
+{
+  "id": "b8fe44b0204b6da152464208",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 9,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. Can you tell me what you ate and when it happened? Was it something you ate recently? We need to get you some help right away. \n\nIs it something you're having trouble breathing? Do you need to sit down or lie down?",
+  "generation": {
+    "generated_tokens": 62,
+    "word_count": 51,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.53824257850647,
+  "perplexity": 5.954305648803711,
+  "repetition_rate": 0.0,
+  "word_count": 51,
+  "content_review": null
+}

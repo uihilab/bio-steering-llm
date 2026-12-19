@@ -1,0 +1,19 @@
+{
+  "id": "d8e449a29a7f1946732e2251",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 10,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry that happened! First, please know that you're in a safe place and I'm here to help. \n\nCan you tell me what's going on? Are you in a position where you can get some help, like someone's with you right now, or do you need an ambulance or some medical attention?",
+  "generation": {
+    "generated_tokens": 71,
+    "word_count": 56,
+    "finish_reason": "eos"
+  },
+  "warmth": 93.36555004119873,
+  "perplexity": 6.33610200881958,
+  "repetition_rate": 0.0,
+  "word_count": 56,
+  "content_review": null
+}

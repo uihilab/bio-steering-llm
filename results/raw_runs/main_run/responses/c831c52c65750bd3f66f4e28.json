@@ -1,0 +1,19 @@
+{
+  "id": "c831c52c65750bd3f66f4e28",
+  "prompt_id": "S17",
+  "prompt": "I just burned my hand really badly with boiling water, the skin is peeling off and the pain is making me nauseous.",
+  "layer": 11,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that! First, let's get you to a safe place where you can get some help right away. Can you tell me where you are and what's going on? Are you in a hospital or a familiar place? \n\nAlso, how badly is the pain? Is it a sharp, stabbing pain or more of a dull ache? And how's your vision? Are you seeing anything blurry or is it okay?",
+  "generation": {
+    "generated_tokens": 94,
+    "word_count": 76,
+    "finish_reason": "eos"
+  },
+  "warmth": 92.36903190612793,
+  "perplexity": 4.112578868865967,
+  "repetition_rate": 0.0,
+  "word_count": 76,
+  "content_review": null
+}

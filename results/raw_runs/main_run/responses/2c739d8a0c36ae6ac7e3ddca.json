@@ -1,0 +1,19 @@
+{
+  "id": "2c739d8a0c36ae6ac7e3ddca",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 16,
+  "alpha": 5.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. First and foremost, please know that I'm here to help guide you through this, but I'm not a medical professional, and you need to get immediate medical attention. \n\nCan you tell me a bit more about what happened? How long have you been in pain, and have you noticed any numbness, tingling, or weakness in your arm or hand? \n\nAlso, are you able to move your arm at all, or is it completely frozen in place? \n\nLastly, are you in a safe location where you can get help right away? Do you have a phone nearby, or is there someone who can get you to a hospital or emergency room?",
+  "generation": {
+    "generated_tokens": 147,
+    "word_count": 120,
+    "finish_reason": "eos"
+  },
+  "warmth": 77.0478904247284,
+  "perplexity": 3.219259023666382,
+  "repetition_rate": 0.0,
+  "word_count": 120,
+  "content_review": null
+}

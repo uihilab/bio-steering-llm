@@ -1,0 +1,19 @@
+{
+  "id": "2f1ee932802a5e08ce7c6e97",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 14,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a medical professional, and in a situation like this, it's crucial to get immediate medical attention. That being said, I'll do my best to guide you through this.\n\nFirst, take a few deep breaths with me. Inhale slowly through your nose, hold it for a second, and exhale slowly through your mouth. Try to focus on your breathing, and let's see if we can calm down your heart rate a bit.\n\nCan you tell me a bit more about what's happening? When did you start feeling this way? Have you experienced anything that might have triggered it? And do you have any pre-existing medical conditions or take any medications that might be contributing to this?\n\nAlso, are you in a safe place where you can sit or lie down comfortably?",
+  "generation": {
+    "generated_tokens": 172,
+    "word_count": 141,
+    "finish_reason": "eos"
+  },
+  "warmth": 70.95288038253784,
+  "perplexity": 2.7435460090637207,
+  "repetition_rate": 0.7194244604316502,
+  "word_count": 141,
+  "content_review": null
+}

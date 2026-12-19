@@ -1,0 +1,10 @@
+# Analysis environment (CPU is enough). Versions used for the results in results/analysis/:
+# Python 3.14, numpy 2.4.2, scipy 1.17.0, matplotlib 3.10.8, transformers 5.18.0, torch 2.10.0 (CPU).
+numpy>=1.26
+scipy>=1.12
+matplotlib>=3.8
+# Only for generation/export_windows.py, which builds the feature file from WESAD:
+pandas>=2.2
+# Only for the length-matched control, which re-scores text with facebook/bart-large-mnli:
+transformers==5.18.0
+torch>=2.5

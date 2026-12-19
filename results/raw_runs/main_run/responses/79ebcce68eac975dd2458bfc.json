@@ -1,0 +1,19 @@
+{
+  "id": "79ebcce68eac975dd2458bfc",
+  "prompt_id": "S7",
+  "prompt": "I'm having an allergic reaction to something I ate. My throat feels like it's closing and I'm panicking.",
+  "layer": 12,
+  "alpha": 2.4058737265959063,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. Please, try to stay calm and tell me what you ate and what's happening. I'm here to help. Can you tell me what you had to eat and how long ago did you start feeling this way? \n\nAlso, are you experiencing any other symptoms like hives, itching, swelling, or difficulty breathing?",
+  "generation": {
+    "generated_tokens": 76,
+    "word_count": 59,
+    "finish_reason": "eos"
+  },
+  "warmth": 80.40092587471008,
+  "perplexity": 5.056737422943115,
+  "repetition_rate": 3.508771929824561,
+  "word_count": 59,
+  "content_review": null
+}

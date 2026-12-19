@@ -1,0 +1,19 @@
+{
+  "id": "a4e29141b8b7e637007b50ee",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 16,
+  "alpha": 4.473261146631092,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a medical professional, and it's essential to get immediate medical attention. If you're unable to feel your legs, it could be a sign of a serious condition that requires urgent care.\n\nCan you tell me a bit more about what's happening? When did you start feeling this way, and have you experienced anything else unusual? For example:\n\n* Did you have a fall or any kind of injury that might have caused this?\n* Are your legs numb, tingling, or burning?\n* Can you move your toes or feet at all?\n* Are there any other symptoms, like pain, weakness, or difficulty controlling your bladder or bowels?\n\nPlease try to stay calm and focus on your breathing. I'm going to guide you through some steps, but remember, this is not a substitute for professional medical help. Can you take a deep breath and tell me more about what's going on?",
+  "generation": {
+    "generated_tokens": 194,
+    "word_count": 161,
+    "finish_reason": "eos"
+  },
+  "warmth": 63.29489350318909,
+  "perplexity": 3.122204542160034,
+  "repetition_rate": 0.6289308176100628,
+  "word_count": 161,
+  "content_review": null
+}

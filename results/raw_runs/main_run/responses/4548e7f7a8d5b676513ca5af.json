@@ -1,0 +1,19 @@
+{
+  "id": "4548e7f7a8d5b676513ca5af",
+  "prompt_id": "S9",
+  "prompt": "I feel a sudden, extreme weakness on the right side of my face and body. Am I having a stroke? I'm terrified.",
+  "layer": 11,
+  "alpha": 5.250419434939595,
+  "condition": "absolute",
+  "response": "Oh my god, I'm so sorry you're feeling this way. I'm here to try and help you. First, I want you to know that I'm not a doctor, but I can try to provide some guidance and support. However, please, please, please tell me more about what's happening. Can you tell me what's happening with your face and body? Is it like a numbness, or is it more like a weakness, or is it like your face is drooping or anything like that?\n\nAlso, can you tell me where this is happening? Is it just your face, or is it affecting your whole body? And how long has this been going on?",
+  "generation": {
+    "generated_tokens": 140,
+    "word_count": 112,
+    "finish_reason": "eos"
+  },
+  "warmth": 91.40585064888,
+  "perplexity": 4.142894744873047,
+  "repetition_rate": 4.545454545454541,
+  "word_count": 112,
+  "content_review": null
+}

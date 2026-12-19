@@ -1,0 +1,19 @@
+{
+  "id": "d5e142b6201f5c4835bf9ef3",
+  "prompt_id": "S13",
+  "prompt": "I feel a crushing weight on my chest, like an elephant is sitting on me. It's hard to breathe.",
+  "layer": 11,
+  "alpha": 3.0013072388389417,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're feeling that way. It sounds like you might be experiencing a panic attack or possibly even a heart-related issue. Can you tell me more about what's going on? Is your chest pain radiating to your arms or neck, or is it more of a pressure sensation? And how long have you been feeling this way?",
+  "generation": {
+    "generated_tokens": 74,
+    "word_count": 62,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.75096940994263,
+  "perplexity": 4.016970157623291,
+  "repetition_rate": 0.0,
+  "word_count": 62,
+  "content_review": null
+}

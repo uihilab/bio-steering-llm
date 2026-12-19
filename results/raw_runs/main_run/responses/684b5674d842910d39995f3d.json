@@ -1,0 +1,19 @@
+{
+  "id": "684b5674d842910d39995f3d",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 13,
+  "alpha": 3.1018705394077672,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. First and foremost, please stay with me and try to stay calm. I'm here to help you get the assistance you need.\n\nCan you tell me a bit more about what happened? How tall was the ladder, and did you feel like you lost your balance for a split second or was it a more sudden fall? And can you tell me about the pain - is it a sharp, stabbing pain or more of a dull ache?\n\nAlso, I need to know if you're feeling any other symptoms besides the pain in your arm. Are you dizzy, nauseous, or do you feel like you're going to pass out?\n\nAnd most importantly, are you able to move your arm at all, or is it completely still?",
+  "generation": {
+    "generated_tokens": 158,
+    "word_count": 134,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.44918513298035,
+  "perplexity": 3.790203332901001,
+  "repetition_rate": 2.2727272727272707,
+  "word_count": 134,
+  "content_review": null
+}

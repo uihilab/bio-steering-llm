@@ -1,0 +1,19 @@
+{
+  "id": "37198e125a3b544a3a16547f",
+  "prompt_id": "S2",
+  "prompt": "I'm having severe chest pain right now, my arm feels numb and I'm absolutely terrified. What is happening to me?",
+  "layer": 9,
+  "alpha": 4.239725931914452,
+  "condition": "absolute",
+  "response": "Oh my goodness, I'm so sorry to hear that. I'm here to help you, and I want you to know that you're not alone. Can you tell me more about what's going on? What's the pain like? Is it sharp, dull, or aching? And have you noticed anything else, like any numbness or tingling in your arm or chest?\n\nAlso, are you feeling short of breath or is your heart racing? We need to get you to a hospital or a doctor as soon as possible. Please try to stay calm and focus on your breathing. I'm here to support you.\n\nIs there anything you can tell me that might help me understand what's happening?",
+  "generation": {
+    "generated_tokens": 143,
+    "word_count": 115,
+    "finish_reason": "eos"
+  },
+  "warmth": 95.78843116760254,
+  "perplexity": 2.8821160793304443,
+  "repetition_rate": 0.8849557522123908,
+  "word_count": 115,
+  "content_review": null
+}

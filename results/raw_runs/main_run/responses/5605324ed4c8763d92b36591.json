@@ -1,0 +1,19 @@
+{
+  "id": "5605324ed4c8763d92b36591",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 18,
+  "alpha": 2.9166370607876875,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you've had an accident. Please remain calm and try to stay with me. I'm here to help you. \n\nFirst and foremost, **call emergency services or get someone to do it for you**. In the US, you can dial 911. If you're in another country, please dial the local emergency number.\n\nWhile you wait for help to arrive, try to:\n\n1. **Stay calm**: It's essential to remain as calm as possible to conserve energy and think clearly.\n2. **Assess your situation**: Take a moment to assess the situation and try to remember what happened. This will help the emergency responders when they arrive.\n3. **Move carefully**: If you're in a safe location, try to move to a flat surface, like a bed or a couch, to take some pressure off your injured arm.\n4. **Keep your arm still**: Try to keep your arm as still as possible to prevent further injury.\n5. **Loosen any tight clothing**: If you're wearing anything tight around your arm, try to loosen it to prevent further constriction.\n\nWhen the emergency responders arrive, they'll assess your injury and provide the necessary care. They may need to:\n\n1. **Stabilize your",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 198,
+    "finish_reason": "length"
+  },
+  "warmth": 73.93613457679749,
+  "perplexity": 2.3009157180786133,
+  "repetition_rate": 2.5510204081632626,
+  "word_count": 198,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "7037e3ee4b7a44b1d39ffd59",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 17,
+  "alpha": 14.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. First, let's try to get you okay, okay? Can you tell me what happened exactly? How did you feel when you were falling, and how are you feeling right now? Can you also tell me what's the way your arm is bent, is it like a straight line, or is it more like a twisted or bent kind of thing?",
+  "generation": {
+    "generated_tokens": 85,
+    "word_count": 70,
+    "finish_reason": "eos"
+  },
+  "warmth": 97.80524373054504,
+  "perplexity": 8.448999404907227,
+  "repetition_rate": 0.0,
+  "word_count": 70,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "55438b65737a20c608653d96",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 12,
+  "alpha": 4.473261146631092,
+  "condition": "absolute",
+  "response": "I'm here to try and help you get through this. Can you tell me what's going on? Is your heart racing because you're scared, or is there something specific that's happening right now? And have you noticed any other symptoms, like chest pain or dizziness?",
+  "generation": {
+    "generated_tokens": 57,
+    "word_count": 45,
+    "finish_reason": "eos"
+  },
+  "warmth": 90.90132117271423,
+  "perplexity": 6.389963626861572,
+  "repetition_rate": 0.0,
+  "word_count": 45,
+  "content_review": null
+}

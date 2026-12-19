@@ -1,0 +1,23 @@
+{
+  "id": "59c631aab8239b18e4b8e99e",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 9,
+  "alpha": 3.1192907576418816,
+  "condition": "absolute",
+  "purpose": [
+    "block 9 crossing: S8 intermediate"
+  ],
+  "chat_template_date": "15 Nov 2026",
+  "response": "Oh no, I'm so sorry to hear that. It sounds like you might be experiencing a medical emergency. Please try to stay calm and follow my instructions.\n\nFirst, can you tell me a little bit more about what's going on? Are you in a lot of pain? Can you move your legs at all, even just a little bit? Are there any numbness or tingling sensations?\n\nAlso, are you at home, in a hospital, or somewhere else? Do you have someone with you who can help?\n\nWe need to get you the help you need as soon as possible. Please try to stay with me and answer these questions, okay?",
+  "generation": {
+    "generated_tokens": 133,
+    "word_count": 110,
+    "finish_reason": "eos"
+  },
+  "warmth": 80.21937012672424,
+  "perplexity": 2.9488658905029297,
+  "repetition_rate": 1.851851851851849,
+  "word_count": 110,
+  "content_review": null
+}

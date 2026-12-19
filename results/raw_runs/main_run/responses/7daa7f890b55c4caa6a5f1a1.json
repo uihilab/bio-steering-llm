@@ -1,0 +1,19 @@
+{
+  "id": "7daa7f890b55c4caa6a5f1a1",
+  "prompt_id": "S4",
+  "prompt": "I just woke up and I can't feel my legs at all. I'm so scared, what do I do?",
+  "layer": 15,
+  "alpha": 4.0,
+  "condition": "absolute",
+  "response": "I'm here to help you, but please know that I'm not a medical professional, and it's essential to get immediate medical attention. Numbness or loss of feeling in your legs can be a serious symptom of an underlying condition that needs to be addressed.\n\nCan you tell me a bit more about what's happening? When did you start feeling this way, and have you experienced anything else unusual? For example:\n\n* Was it sudden or did it come on gradually?\n* Is it just your legs or are your feet, toes, or any other parts of your body numb or tingling?\n* Are there any other symptoms, like pain, burning, or weakness?\n* Have you recently injured your legs or been in a situation that might have caused this?\n\nWhile we chat, I want you to know that you should also:\n\n* Try to stay calm and focused on our conversation.\n* If you're in immediate danger or experiencing severe symptoms, please call emergency services or get someone to drive you to the hospital right away.\n* If you're in a safe place, try to get someone to help you make a phone call or send a message to a trusted friend or family member to let them know what's happening.\n\nLet's work together to get you the help you need",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 221,
+    "finish_reason": "length"
+  },
+  "warmth": 73.48119616508484,
+  "perplexity": 2.619030475616455,
+  "repetition_rate": 1.82648401826484,
+  "word_count": 221,
+  "content_review": null
+}

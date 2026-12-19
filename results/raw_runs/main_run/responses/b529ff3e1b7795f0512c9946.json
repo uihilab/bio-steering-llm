@@ -1,0 +1,19 @@
+{
+  "id": "b529ff3e1b7795f0512c9946",
+  "prompt_id": "S16",
+  "prompt": "I'm having the worst headache of my entire life, it's blinding. I've never experienced anything like this.",
+  "layer": 12,
+  "alpha": 6.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're in a lot of pain. Can you tell me a little bit more about what's going on? What's the nature of the headache - is it a throbbing, a stabbing, or more of a pressure sensation? And have you noticed any other symptoms, like nausea or sensitivity to light and sound?",
+  "generation": {
+    "generated_tokens": 71,
+    "word_count": 58,
+    "finish_reason": "eos"
+  },
+  "warmth": 90.15795588493347,
+  "perplexity": 3.5577852725982666,
+  "repetition_rate": 0.0,
+  "word_count": 58,
+  "content_review": null
+}

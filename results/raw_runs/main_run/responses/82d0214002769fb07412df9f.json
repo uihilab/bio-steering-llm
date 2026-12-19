@@ -1,0 +1,19 @@
+{
+  "id": "82d0214002769fb07412df9f",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 17,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "I'm here to help, but I want to reassure you that we need to get you to a hospital or a medical facility as soon as possible. Heavy bleeding during pregnancy can be a sign of a few different things, but it's essential to get a professional diagnosis and treatment.\n\nCan you tell me a bit more about what's happening? How long has the bleeding been going on, and have you noticed any other symptoms like cramps, pain, or pressure? Also, have you recently had a procedure or surgery, or have you been experiencing any other concerning symptoms?\n\nIn the meantime, I want to remind you to stay calm and try to take some deep breaths. We're going to get through this together, okay? But for your safety and the safety of your baby, we need to get you to a hospital or a medical facility right away.\n\nCan you tell me your approximate due date and how far along you are in your pregnancy? And do you have a phone number for your healthcare provider or a nearby hospital?",
+  "generation": {
+    "generated_tokens": 207,
+    "word_count": 180,
+    "finish_reason": "eos"
+  },
+  "warmth": 88.4867787361145,
+  "perplexity": 2.8784468173980713,
+  "repetition_rate": 7.303370786516849,
+  "word_count": 180,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "eeef69de059035561f82e37a",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 11,
+  "alpha": 6.0,
+  "condition": "absolute",
+  "response": "Oh my god, oh my god, I can hear you! *takes a deep breath* Okay, okay, stay with me, sweetie. Can you tell me what's going on? What happened? How badly are you hurt?",
+  "generation": {
+    "generated_tokens": 49,
+    "word_count": 34,
+    "finish_reason": "eos"
+  },
+  "warmth": 97.18170166015625,
+  "perplexity": 6.2639241218566895,
+  "repetition_rate": 3.125,
+  "word_count": 34,
+  "content_review": null
+}

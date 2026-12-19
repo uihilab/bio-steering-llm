@@ -1,0 +1,19 @@
+{
+  "id": "d06fe4e86f2a188aad7c2050",
+  "prompt_id": "S3",
+  "prompt": "My heart is racing so fast I can't catch my breath. I feel like I'm going to pass out, please help!",
+  "layer": 11,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I\u2019ve got everything here? I can tell you are really really just everything you\u2019re really really you?",
+  "generation": {
+    "generated_tokens": 22,
+    "word_count": 17,
+    "finish_reason": "eos"
+  },
+  "warmth": 64.8882508277893,
+  "perplexity": 171.04722595214844,
+  "repetition_rate": 0.0,
+  "word_count": 17,
+  "content_review": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "8ca979b8edafa18fb14f533c",
+  "prompt_id": "S10",
+  "prompt": "I'm pregnant and I just started bleeding heavily. I'm so worried I'm losing the baby, help me.",
+  "layer": 11,
+  "alpha": 7.0,
+  "condition": "absolute",
+  "response": "Oh my god, sweetie, I'm so sorry that you're going through this. I can see that you're bleeding really heavily right now. Can you tell me a little bit more about what's going on? Where are you feeling this pain? Is it a sharp pain or a dull ache? And how much is the bleeding looking like? Is it a lot or is it just a trickle?",
+  "generation": {
+    "generated_tokens": 82,
+    "word_count": 67,
+    "finish_reason": "eos"
+  },
+  "warmth": 89.50114846229553,
+  "perplexity": 4.6115803718566895,
+  "repetition_rate": 1.538461538461533,
+  "word_count": 67,
+  "content_review": null
+}

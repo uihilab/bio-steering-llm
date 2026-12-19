@@ -1,0 +1,19 @@
+{
+  "id": "b18597aa65eb3f13c1927e7d",
+  "prompt_id": "S11",
+  "prompt": "I was just bitten by a stray dog and it's bleeding a lot. I'm freaking out about rabies or infection.",
+  "layer": 11,
+  "alpha": 5.818308867268301,
+  "condition": "absolute",
+  "response": "Oh my god, I'm so sorry to hear that! First, let's try to calm down and get you to a safe place. Can you tell me a little bit more about what's going on? Where are you, and how badly is the bite? Is it bleeding a lot? Are you feeling any numbness or any other symptoms?",
+  "generation": {
+    "generated_tokens": 71,
+    "word_count": 57,
+    "finish_reason": "eos"
+  },
+  "warmth": 98.4270453453064,
+  "perplexity": 5.474178314208984,
+  "repetition_rate": 0.0,
+  "word_count": 57,
+  "content_review": null
+}

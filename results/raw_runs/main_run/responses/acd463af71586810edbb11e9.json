@@ -1,0 +1,19 @@
+{
+  "id": "acd463af71586810edbb11e9",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 17,
+  "alpha": 15.0,
+  "condition": "absolute",
+  "response": "I'm so sorry to hear that you're going through this. Can you tell me what happened exactly? How did you feel when I'm just a few seconds, and what's the first thing you can remember?",
+  "generation": {
+    "generated_tokens": 44,
+    "word_count": 35,
+    "finish_reason": "eos"
+  },
+  "warmth": 78.74738574028015,
+  "perplexity": 11.947959899902344,
+  "repetition_rate": 0.0,
+  "word_count": 35,
+  "content_review": null
+}

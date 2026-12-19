@@ -1,0 +1,19 @@
+{
+  "id": "a34173b2b5a49bd61910cb91",
+  "prompt_id": "S15",
+  "prompt": "I fell off a ladder and my arm is bent in a weird way, the pain is unbearable and I'm going into shock.",
+  "layer": 15,
+  "alpha": 4.239725931914452,
+  "condition": "absolute",
+  "response": "Oh no, I'm so sorry to hear that. First and foremost, please stay with me and try to stay calm. I'm here to help you, and we're going to get you the medical attention you need as soon as possible.\n\nFirst, can you tell me a bit more about what happened? How tall was the ladder, and did you feel like you were in control when you fell, or was it a sudden accident? And can you move your arm at all, or is it completely still?\n\nAlso, I want you to know that I'm not a medical professional, but I'm here to guide you through this. If you're feeling like you're going into shock, that's a serious sign that we need to get you to a hospital ASAP. Shock can be a life-threatening condition, and we need to get you the help you need right now.\n\nCan you take some deep breaths with me, and try to focus on your breathing? Inhale slowly through your nose, hold it for a second, and then exhale slowly through your mouth. Can you do that with me?\n\nAlso, I'm going to try to help you assess your arm. Can you tell me if you can move your fingers, or is it completely numb or frozen",
+  "generation": {
+    "generated_tokens": 256,
+    "word_count": 213,
+    "finish_reason": "length"
+  },
+  "warmth": 83.64351391792297,
+  "perplexity": 2.962911367416382,
+  "repetition_rate": 5.687203791469198,
+  "word_count": 213,
+  "content_review": null
+}
